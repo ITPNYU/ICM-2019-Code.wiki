@@ -1,0 +1,43 @@
+## Guidelines
+
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do the assignment.
+2. Contribute a question. 
+3. Use the homework to post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
+## Mimi O's in-class examples
+I save all of my in-class p5js examples in the web editor. You can see a full list [here](https://editor.p5js.org/mimimimimi/sketches). It also contains other examples that relate to each week's assignment and that you can consult for additional support if you like. 
+
+## How to turn in your homework assignments
+Assignments are due *the night before* class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
+
+Use [this form](https://forms.gle/YVNa2JRdh44AB6WE6) to turn in your homework assignments.
+
+The spreadsheet with everyone's responses is [here](https://docs.google.com/spreadsheets/d/1sVhzSeZ1YGSyypFH6S6gZ7u_aGVQfl4p8G5By6hVfRI/edit?usp=sharing).
+
+## Support
+If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find my office hours [here](https://calendar.google.com/calendar/selfsched?sstoken=UUl0bkJBeEw5QmpTfGRlZmF1bHR8MTVmMGJiY2ZkYjkyNWQ0NGQ1Y2YzODliMDQ0MmRlODU). 
+
+## Week 1
+### Set-up
+   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
+
+### Resources
+   - [Class 1 Notes](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/01_intro.md)
+   - [History of Programming Languages](http://www.pfnp.me/wp-content/uploads/2012/11/programming-language-history2.png)
+   - [Influence Map of Programing Languages](https://www.google.com/search?q=influence+map+of+programming+languages&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjWzoju_5TdAhVyhuAKHeuiAQMQ_AUICigB&biw=1468&bih=960#imgrc=t_LPqMzom08u_M:)
+   - [Popular Languages Today](https://www.computerscience.org/resources/computer-programming-languages/)
+   - [The Brilliance of Dwarf Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?_r=0)
+   - [Introduction to the p5 Editor](https://www.youtube.com/watch?v=x1rJJRVTpAI&feature=youtu.be)
+
+### Assignment
+   - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+   - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2019-Code/wiki/Inspiration)). In the same post, document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+
+### Read and Watch for next week
+   - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
+      - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
+   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
