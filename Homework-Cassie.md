@@ -27,7 +27,7 @@ Assignments are due _before class at 1PM_ each week. This is so I have time to l
 * SET UP:
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
+   - Log into [a p5.js web editor account](https://editor.p5js.org) with your github account.
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/15sW-mupf93Or4FzsVU1F7cp1cCafs91J5VQoTYihbCc/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
@@ -38,11 +38,3 @@ Assignments are due _before class at 1PM_ each week. This is so I have time to l
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-* ASK QUESTIONS: Contribute at least 1 question below.
-
-### Questions | [Examples](Example-Questions)
-* your question, your name
-
-### Add Your Homework
-* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
