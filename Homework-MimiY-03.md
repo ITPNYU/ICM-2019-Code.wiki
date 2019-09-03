@@ -1,6 +1,7 @@
 ## Week 1
 * RESOURCES FROM CLASS:
    - [Class 1 Notes](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/01_intro.md)
+   - [Does your language shape you?](https://www.nytimes.com/2010/08/29/magazine/29language-t.html)
    - [History of Programming Languages](http://www.pfnp.me/wp-content/uploads/2012/11/programming-language-history2.png)
    - [Influence Map of Programing Languages](https://www.google.com/search?q=influence+map+of+programming+languages&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjWzoju_5TdAhVyhuAKHeuiAQMQ_AUICigB&biw=1468&bih=960#imgrc=t_LPqMzom08u_M:)
    - [Popular Languages Today](https://www.computerscience.org/resources/computer-programming-languages/)
