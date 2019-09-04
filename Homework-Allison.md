@@ -44,6 +44,8 @@ Videos listed in [Week 2 curriculum outline](https://github.com/ITPNYU/ICM-2019-
 
 ## Week 2: Animation, variables
 
+Allison's notes:
+
 * [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 * [Interaction](https://creative-coding.decontextualize.com/interaction/) (for `mouseX` and `mouseY`)
 * [Changes over time](https://creative-coding.decontextualize.com/changes-over-time/) (for "Changing variables over time")
@@ -202,9 +204,9 @@ See also:
 
 It's up to you to figure out how to best document your project, here are some guidelines if you aren't sure what to include.
 
-    * Title
-    * Brief written description
-    * Visual Documentation: sketch running online, images, video, etc.
-    * References: links to related projects, code samples, etc.
-    * Source code (please cite your sources in the code comments)
+* Title
+* Brief written description
+* Visual Documentation: sketch running online, images, video, etc.
+* References: links to related projects, code samples, etc.
+* Source code (please cite your sources in the code comments)
 
