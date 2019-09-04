@@ -1,7 +1,7 @@
 ## Week 1
 * RESOURCES FROM CLASS:
    - [Class 1 Notes](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/01_intro.md)
-   -
+   - [Forming Questions](https://web.cs.ucdavis.edu/~rogaway/classes/188/materials/postman.pdf)
 
 * SET UP:
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
