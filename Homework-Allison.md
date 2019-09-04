@@ -16,6 +16,10 @@ Assignments are due *before class begins* each week. I will not give credit for 
 
 [Use this form](https://forms.gle/tB1mFyXAdouAwx7f8) to turn in your homework assignments.
 
+## Scratch document for in-class collaboration
+
+[This is a scratch document for in-class collaboration](https://docs.google.com/document/d/1WyaXei6NnpefHwBwBytSjxya0mLHvBx6aoJXX62s7bE/edit?usp=sharing), like sharing links to our sketches, asking questions, etc. I might ask you to add a link to your web editor sketch when we do in-class workshops and exercises.
+
 ## Week 1: Introduction and drawing
 
 Make sure to set up the following:
