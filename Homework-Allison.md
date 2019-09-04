@@ -14,7 +14,7 @@ I save all of my in-class p5js examples in the web editor. [You can see a full l
 
 Assignments are due *before class begins* each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I *infinitely* prefer inchoate or tentative work to work that is turned in late.
 
-[Use this form](TK) to turn in your homework assignments.
+[Use this form](https://forms.gle/tB1mFyXAdouAwx7f8) to turn in your homework assignments.
 
 ## Week 1: Introduction and drawing
 
