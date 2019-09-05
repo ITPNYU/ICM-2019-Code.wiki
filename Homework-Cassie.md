@@ -9,7 +9,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 [Use this form](https://docs.google.com/forms/d/e/1FAIpQLSdBQnIG1jz9gOMxdAOyJ1TolASfFgKkW1nB4b7SKlDZaNMQ5Q/viewform) to turn in your homework assignments.
 
-Assignments are due _before class at 1PM_ each week. This is so I have time to look over your assignments before class! Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
+Assignments are due _before class at 2PM_ each week. This is so I have time to look over your assignments before class! Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
