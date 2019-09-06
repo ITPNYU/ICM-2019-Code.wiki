@@ -28,6 +28,8 @@
 ### Questions | [Examples](Example-Questions)
 * your question, your name
 * How to change the position of both 'quads' and 'lines' without changing their shapes?, Dina
+* I cannot understand that Why I should write command like ‘fill(0)’ ‘noStroke()’ before the command of ‘rect()’ if I want to change the setting of the rectangle. Lu Lyu
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Lu, Lyu-- https://wp.nyu.edu/jiaolyulu/2019/09/06/icm-week1/
