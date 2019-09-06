@@ -33,3 +33,4 @@
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Lu, Lyu-- https://wp.nyu.edu/jiaolyulu/2019/09/06/icm-week1/
+* Wei Kang -- blog_week1, [self-portrait](<iframe src="https://editor.p5js.org/veronicakang059/embed/Fol3DCpcG"></iframe>)
