@@ -1,1 +1,0 @@
-I cannot understand that Why I should write command like 'fill(0)' 'noStroke()' before the command of 'rect()' if I want to change the setting of the rectangle. Lu Lyu
