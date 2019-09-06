@@ -27,7 +27,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * your question, your name
-* How to change the position of the 'quad' without changing its shape?, Dina
+* How to change the position of both 'quads' and 'lines' without changing their shapes?, Dina
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
