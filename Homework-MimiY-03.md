@@ -32,3 +32,4 @@
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Benben Fan -- [Week 1 blog](https://benbenfan.squarespace.com/blog/week-1-assignment-how-computation-applies-to-my-interests),[Sketch](https://editor.p5js.org/bf1327/sketches/z0t6zTWND)
+* Nok Jangkamolkulchai -- [Week 1 blog](https://nakamolj.wixsite.com/nokj/post/organization-inspiration-how-to-work-better-throughout-the-day),[self-portrait](https://editor.p5js.org/nj1144/sketches/BbLtX8p3j)
