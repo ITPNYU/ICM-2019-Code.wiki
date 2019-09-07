@@ -35,3 +35,4 @@
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Lu, Lyu-- https://wp.nyu.edu/jiaolyulu/2019/09/06/icm-week1/
 * Wei Kang -- [blog_week1_post](https://wp.nyu.edu/weikang/icm_week01_homework_how-computation-applies-to-your-interests/), [blog_week1_sketchnote](https://wp.nyu.edu/weikang/icm_week01_homework_sketch-note/),[self_portrait](https://editor.p5js.org/veronicakang059/sketches/Fol3DCpcG)
+* Beste Saylar -- https://www.bestesaylar.com/icm-blog -- https://editor.p5js.org/bestesaylar/sketches/lSyqxth11
