@@ -27,7 +27,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * your question, your name
-* How to change the position of both 'quads' and 'lines' without changing their shapes?, Dina
+* How to change the size of a triangle?, Dina
 * I cannot understand that Why I should write command like ‘fill(0)’ ‘noStroke()’ before the command of ‘rect()’ if I want to change the setting of the rectangle. Lu Lyu
 * How to put same elements in sequence without using copy and paste?----Wei Kang
 
