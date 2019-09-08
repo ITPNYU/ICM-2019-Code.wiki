@@ -35,5 +35,5 @@
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Benben Fan -- [Week 1 blog](https://benbenfan.squarespace.com/blog/week-1-assignment-how-computation-applies-to-my-interests),[Sketch](https://editor.p5js.org/bf1327/sketches/z0t6zTWND)
 * Nok Jangkamolkulchai -- [Week 1 blog](https://nakamolj.wixsite.com/nokj/post/organization-inspiration-how-to-work-better-throughout-the-day),[self-portrait](https://editor.p5js.org/nj1144/sketches/BbLtX8p3j)
-*Ben Moll -- [Week 1 Blog] (https://wp.nyu.edu/benjaminmoll/category/fall-2019/comp-media/), [Rick Sanchez] (https://editor.p5js.org/benjamin-moll/sketches/1Vlc1rTpz)
+* Ben Moll -- [Week 1 Blog] (https://wp.nyu.edu/benjaminmoll/category/fall-2019/comp-media/), [Rick Sanchez] (https://editor.p5js.org/benjamin-moll/sketches/1Vlc1rTpz)
 * Shannel Doshi -- [Week 1 Blog] (https://wp.nyu.edu/shanneldoshi/category/intro-to-computational-media/), [Dairo - p5js avatar] (https://editor.p5js.org/Shanneldoshi-NYU/sketches/yfCNLCxtA)
