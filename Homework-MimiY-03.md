@@ -29,6 +29,7 @@
 * your question, your name
 * How to delete a stroke for only one shape, without deleting for the whole image，Benben Fan
 * How to click and place points rather than guessing coordinates
+* How to add smaller increments to points rather than whole numbers to be exact with coordinates? - Shannel
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
