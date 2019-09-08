@@ -55,6 +55,8 @@
  * [Mary Huang Continuum](http://www.rhymeandreasoncreative.com/portfolio/index.php?project=continuum)
  * [Neri Oxman](http://www.creativeapplications.net/objects/wanderers-digitally-grown-3d-printed-wearables-that-could-embed-living-matter/)
  * [Augmented Reality Sandbox](http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/)
+ * [Madeline Gannon](http://www.madlab.cc/tactum/)
+
 
 ### Motion Graphics
 * [Robert Hodgin](http://flight404.com/)
