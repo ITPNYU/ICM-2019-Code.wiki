@@ -43,3 +43,4 @@
 * Kuan-Wen Chen - [drawing](https://editor.p5js.org/wenchen1114/sketches/UxER_Jd6q)
 * Christina Dacanay- [sketch](https://editor.p5js.org/cdacanay/sketches/Qdb3rpi1r), [blog post](http://www.cdacanay.com/itp-blog/2019/9/4/week1-pcom), [response](http://www.cdacanay.com/itp-blog/2019/9/8/response-computation)
 * Na Chen - [drawing](https://editor.p5js.org/nanachen/sketches/43zmqaH49)
+* Cy Statham [drawing](https://editor.p5js.org/cyberwitch666/sketches/aiEBBOqoP), [blog post](https://cyberwitch666.wordpress.com/2019/09/08/why-computational-media/)
