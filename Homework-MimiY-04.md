@@ -33,6 +33,7 @@
 * Is there a way to have a stroke/outline around only part of a shape? -Julia
 * Is there a way to have all elements scale in relation to the canvas size? -Christina
 * How do you rotate a shape? – Na
+* Can you do a demonstration about arc? – Na
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
