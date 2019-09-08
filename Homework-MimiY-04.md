@@ -40,4 +40,4 @@
 * Dina Khalil -- https://editor.p5js.org/dinakhalil1/sketches/aPcxkoR_6 -- https://dinashkhalil.wixsite.com/blog/post/icm-1
 * Julia Campbell - https://editor.p5js.org/notoriousblt/sketches/atWzCoje2
 * Kuan-Wen Chen - [drawing](https://editor.p5js.org/wenchen1114/sketches/UxER_Jd6q)
-* Christina Dacanay- [sketch](https://editor.p5js.org/cdacanay/sketches/Qdb3rpi1r), [blog post](http://www.cdacanay.com/itp-blog/2019/9/4/week1-pcom), [response] (http://www.cdacanay.com/itp-blog/2019/9/8/response-computation)
+* Christina Dacanay- [sketch](https://editor.p5js.org/cdacanay/sketches/Qdb3rpi1r), [blog post](http://www.cdacanay.com/itp-blog/2019/9/4/week1-pcom), [response](http://www.cdacanay.com/itp-blog/2019/9/8/response-computation)
