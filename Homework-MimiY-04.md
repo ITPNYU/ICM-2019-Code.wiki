@@ -30,6 +30,7 @@
 * How to change the size of a triangle?, Dina
 * I cannot understand that Why I should write command like ‘fill(0)’ ‘noStroke()’ before the command of ‘rect()’ if I want to change the setting of the rectangle. Lu Lyu
 * How to put same elements in sequence without using copy and paste?----Wei Kang
+* Is there a way to have a stroke/outline around only part of a shape? -Julia
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
