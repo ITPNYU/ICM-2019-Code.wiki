@@ -32,7 +32,7 @@
 * How to add smaller increments to points rather than whole numbers to be exact with coordinates? - Shannel
 * Would splice() function for the array be different from pop() function? - Mingxi
 * Is there a good website to upload photos so that I could fetch them freely without asking for permission and other barriers - Mingxi 
-
+* In the rect() function, the first two parameters determines the left-upper corner position. Can we change the left-upper corner to the center of the rectangle? - Mingxi
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
