@@ -44,4 +44,4 @@
 * Shannel Doshi -- [Week 1 Blog] (https://wp.nyu.edu/shanneldoshi/category/intro-to-computational-media/), [Dairo - p5js avatar] (https://editor.p5js.org/Shanneldoshi-NYU/sketches/yfCNLCxtA)
 * Mingxi Xu -- [Blog Post](https://wp.nyu.edu/mingximoremore/2019/09/09/week-1-icm-response/), [Franka](https://editor.p5js.org/moremoreismore/sketches/4BB64Mub-)
 * Sydney Meyers -- [blog post](https://www.sydneymeyers.works/computational-media), [pixel portrait](https://editor.p5js.org/meyerss/sketches/d9frdszhy)
-* Gil Sperling -- [blog post pt1] (http://www.gilsperling.com/why-computation/), [blog post pt2] (http://www.gilsperling.com/self-portrait-assignment/), [self-portrait?]((http://editor.p5js.org/gsper/sketches/FYU-proGU))
+* Gil Sperling -- [blog post pt1] (http://www.gilsperling.com/why-computation/), [blog post pt2] (http://www.gilsperling.com/self-portrait-assignment/), [self portrait?](http://editor.p5js.org/gsper/sketches/FYU-proGU)
