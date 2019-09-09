@@ -30,6 +30,9 @@
 * How to delete a stroke for only one shape, without deleting for the whole image，Benben Fan
 * How to click and place points rather than guessing coordinates - Ben Moll
 * How to add smaller increments to points rather than whole numbers to be exact with coordinates? - Shannel
+* Would splice() function for the array be different from pop() function? - Mingxi
+* Is there a good website to upload photos so that I could fetch them freely without asking for permission and other barriers - Mingxi 
+
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
