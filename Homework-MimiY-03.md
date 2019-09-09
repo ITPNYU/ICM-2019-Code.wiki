@@ -33,6 +33,7 @@
 * Would splice() function for the array be different from pop() function? - Mingxi
 * Is there a good website to upload photos so that I could fetch them freely without asking for permission and other barriers - Mingxi 
 * In the rect() function, the first two parameters determines the left-upper corner position. Can we change the left-upper corner to the center of the rectangle? - Mingxi
+* The code runs even without internet connection; which parts of p5.js are local to the computer and which are online? It seems to run into performance issues pretty quickly, is that the fate of using a browser-based program? Can it be tweaked? - Gil 
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -42,3 +43,4 @@
 * Shannel Doshi -- [Week 1 Blog] (https://wp.nyu.edu/shanneldoshi/category/intro-to-computational-media/), [Dairo - p5js avatar] (https://editor.p5js.org/Shanneldoshi-NYU/sketches/yfCNLCxtA)
 * Mingxi Xu -- [Blog Post](https://wp.nyu.edu/mingximoremore/2019/09/09/week-1-icm-response/), [Franka](https://editor.p5js.org/moremoreismore/sketches/4BB64Mub-)
 * Sydney Meyers -- [blog post](https://www.sydneymeyers.works/computational-media), [pixel portrait](https://editor.p5js.org/meyerss/sketches/d9frdszhy)
+* Gil Sperling -- [blog post pt1] (http://www.gilsperling.com/why-computation/), [blog post pt2] (http://www.gilsperling.com/self-portrait-assignment/), [self-portrait] (http://editor.p5js.org/gsper/sketches/FYU-proGU)
