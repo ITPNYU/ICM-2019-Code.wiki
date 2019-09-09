@@ -33,7 +33,8 @@
 * Would splice() function for the array be different from pop() function? - Mingxi
 * Is there a good website to upload photos so that I could fetch them freely without asking for permission and other barriers - Mingxi 
 * In the rect() function, the first two parameters determines the left-upper corner position. Can we change the left-upper corner to the center of the rectangle? - Mingxi
-* The code runs even without internet connection; which parts of p5.js are local to the computer and which are online? It seems to run into performance issues pretty quickly, is that the fate of using a browser-based program? Can it be tweaked? - Gil 
+* The code runs even without internet connection; which parts of p5.js are local to the computer and which are online? - Gil
+* It seems to run into performance issues pretty quickly, is that the fate of using a browser-based program? Can it be tweaked? - Gil 
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
