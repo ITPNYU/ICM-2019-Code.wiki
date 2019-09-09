@@ -28,8 +28,8 @@
 * Dan O -- [Capticalism suck](http://riquiecom), [picasso has nothing on me](https://editor.p5js.org/dano/sketches/0i1ebEGcD) -- any other comments
 * Chun Song -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Hanyi Zhang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Kevin Lee -- [Computational Media](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Hanyi Zhang -- [blog post](url to blog), [zoog](https://editor.p5js.org/Hanyi/present/oxX73ugsL) -- any other comments
+* Kevin Lee -- [Computational Media](url to blog), [smile](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
