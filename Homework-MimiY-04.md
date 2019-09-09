@@ -42,7 +42,7 @@
 * Beste Saylar -- https://www.bestesaylar.com/icm-blog -- https://editor.p5js.org/bestesaylar/sketches/lSyqxth11
 * Dina Khalil -- https://editor.p5js.org/dinakhalil1/sketches/aPcxkoR_6 -- https://dinashkhalil.wixsite.com/blog/post/icm-1
 * Julia Campbell - https://editor.p5js.org/notoriousblt/sketches/atWzCoje2
-* Kuan-Wen Chen - [drawing](https://editor.p5js.org/wenchen1114/sketches/UxER_Jd6q),[blog post](https://www.kuanwenchen.com/icm/week-1)
+* Kuan-Wen Chen - [drawing](https://editor.p5js.org/wenchen1114/sketches/UxER_Jd6q), [blog post](https://www.kuanwenchen.com/icm/week-1)
 * Christina Dacanay- [sketch](https://editor.p5js.org/cdacanay/sketches/Qdb3rpi1r), [blog post](http://www.cdacanay.com/itp-blog/2019/9/4/week1-pcom), [response](http://www.cdacanay.com/itp-blog/2019/9/8/response-computation)
 * Na Chen - [drawing](https://editor.p5js.org/nanachen/sketches/43zmqaH49), [documentation](https://nachen.info/2019/09/08/sketch/), [blog](https://nachen.info/2019/09/08/why-icm-week-1/)
 * Cy Statham [drawing](https://editor.p5js.org/cyberwitch666/sketches/aiEBBOqoP), [blog post](https://cyberwitch666.wordpress.com/2019/09/08/why-computational-media/)
