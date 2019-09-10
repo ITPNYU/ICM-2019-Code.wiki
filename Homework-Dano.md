@@ -37,4 +37,4 @@
 * Wenqing Ye -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Xiaoyun Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Xinyue Qian -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Leo Ouyang" -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
