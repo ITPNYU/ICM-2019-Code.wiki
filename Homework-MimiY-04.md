@@ -48,3 +48,34 @@
 * Na Chen - [drawing](https://editor.p5js.org/nanachen/sketches/43zmqaH49), [documentation](https://nachen.info/2019/09/08/sketch/), [blog](https://nachen.info/2019/09/08/why-icm-week-1/)
 * Cy Statham [drawing](https://editor.p5js.org/cyberwitch666/sketches/aiEBBOqoP), [blog post](https://cyberwitch666.wordpress.com/2019/09/08/why-computational-media/)
 * Lizzy Chiappini [drawing](https://editor.p5js.org/etc319/sketches/KHxaYIaYh), [blog post 1](https://www.lizzy-chiappini.com/icm/how-does-computation-apply-to-my-interests), [blog post 2](https://www.lizzy-chiappini.com/icm/sketch-drawing-experience)
+
+***
+
+## Week 2
+
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1mShOf99VIdJJ8g4fXuQZWAlDoPI7N8Rvd1vHjtlesmA/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* WATCH, READ, RUN CODE:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+
+#### Homework Links
+   * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
