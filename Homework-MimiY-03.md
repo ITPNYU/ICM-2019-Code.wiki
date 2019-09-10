@@ -35,6 +35,7 @@
 * In the rect() function, the first two parameters determines the left-upper corner position. Can we change the left-upper corner to the center of the rectangle? - Mingxi
 * The code runs even without internet connection; which parts of p5.js are local to the computer and which are online? - Gil
 * It seems to run into performance issues pretty quickly, is that the fate of using a browser-based program? Can it be tweaked? - Gil 
+* Is there a way to move or rotate a group of items collectively without displacing their placements in relation to each other? - Tina
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
