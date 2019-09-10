@@ -34,6 +34,7 @@
 * Is there a way to have all elements scale in relation to the canvas size? -Christina
 * How do you rotate a shape? – Na
 * Can you do a demonstration about arc? – Na
+* How do you fill the shape with pattern or image instead of color? - Wen
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
