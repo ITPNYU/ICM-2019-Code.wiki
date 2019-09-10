@@ -1,4 +1,4 @@
-## Giving Critique
+## Giving Criticism
 
 A short guide for offering constructive criticism, pulled from Golan Levin and Tega Brain's forthcoming book, _Code as Creative Medium: A Teacher's Manual_:
 
