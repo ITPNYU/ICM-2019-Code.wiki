@@ -9,7 +9,9 @@ A short guide for offering constructive criticism, pulled from Golan Levin and T
 
 ## Receiving Criticism
 
-In receiving criticism, it's an important skill to be able to sort what is useful for you and what is not. It can sometimes be hard and triggering to receive criticism, and that's something to be mindful of as well. Here are some  "rules of the road" for receiving criticism, adapted from _The Artist's Way_ by Julia Cameron. Warning: this list might seem a little cheesy so take what you like out of it. 
+Receiving criticism is a skill to develop alongside giving criticism. We are all giving time and energy to help each other with our work, so how can you receive critical feedback as generosity? How can you separate you, as an individual, and your identity from your work? 
+
+It's also an important skill to be able to sort what is useful for you and what is not. It can sometimes be hard and triggering to receive criticism, and that's something to be mindful of as well. Here are some  "rules of the road" for receiving criticism, adapted from _The Artist's Way_ by Julia Cameron. 
 
 1. Receive the criticism all the way through and get it over with.
 2. Jot down notes to yourself on what concepts or phrases bother you.
