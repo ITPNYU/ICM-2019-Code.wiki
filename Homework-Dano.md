@@ -37,7 +37,7 @@
 * Nicole Ginelli -- [Week 0101](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [selfie!](https://editor.p5js.org/nginelli/sketches/9FR2hlM03)
 * Caren Ye -- [So, it all starts now](https://www.carenwenqingye.com/post/so-it-all-starts-now), [some creature](https://editor.p5js.org/caren.y/sketches/NKdqPbGVu) -- any other comments
 * Xiaoyun Liu -- [First Week](https://sherryliulxy.wixsite.com/itp2019/1st-blodg), [Cup or Bowl?](https://editor.p5js.org/sherryliulxy/sketches/0a3TTxHqS) -- any other comments
-* Fanyi Pan -- [blog post](url to blog), [Russian Dancing](https://editor.p5js.org/pan-code/sketches/9JnzvxXGN) -- any other comments
+* Fanyi Pan -- [Week1](https://fanyipan.wordpress.com/2019/09/11/week-1-blog-post/), [Russian Dancing](https://editor.p5js.org/pan-code/sketches/9JnzvxXGN) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [self-portrait](https://editor.p5js.org/hyunseo100/sketches/Fdw0f6SOj) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
 ## Week 2
