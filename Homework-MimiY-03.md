@@ -49,7 +49,7 @@
 * Mingxi Xu -- [Blog Post](https://wp.nyu.edu/mingximoremore/2019/09/09/week-1-icm-response/), [Franka](https://editor.p5js.org/moremoreismore/sketches/4BB64Mub-)
 * Sydney Meyers -- [blog post](https://www.sydneymeyers.works/computational-media), [pixel portrait](https://editor.p5js.org/meyerss/sketches/d9frdszhy)
 * Gil Sperling -- [blog post pt1] (http://www.gilsperling.com/why-computation/), [blog post pt2] (http://www.gilsperling.com/self-portrait-assignment/), [self portrait?](http://editor.p5js.org/gsper/sketches/FYU-proGU)
-* Tina Rungsawang -- [Week 1 Blog pt1] (https://tina.pizza/itp/2019/9/4/why-computation), [Week 1 Blog pt2] (https://tina.pizza/itp/2019/9/11/my-first-computational-sketch), [Self Portrait] (https://editor.p5js.org/faslesugar/sketches/q3JrvW3nm)
+* Tina Rungsawang -- [Week 1 Blog pt1](https://tina.pizza/itp/2019/9/4/why-computation), [Week 1 Blog pt2](https://tina.pizza/itp/2019/9/11/my-first-computational-sketch), [Self Portrait](https://editor.p5js.org/faslesugar/sketches/q3JrvW3nm)
 
 ***
 
