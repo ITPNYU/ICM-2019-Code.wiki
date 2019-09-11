@@ -36,7 +36,7 @@
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [[smile](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Nicole Ginelli -- [Week 1!](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Nicole Ginelli -- [Week 1!](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [portrait](https://editor.p5js.org/nginelli/sketches/9FR2hlM03)
 * Ruiqi Wang -- [blog post](url to blog), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) -- any other comments
 * Wenqing Ye -- [blog post](url to blog), [some creature](https://editor.p5js.org/caren.y/sketches/NKdqPbGVu) -- any other comments
 * Xiaoyun Liu -- [First Week](https://sherryliulxy.wixsite.com/itp2019/1st-blodg), [Cup or Bowl?](https://editor.p5js.org/sherryliulxy/sketches/0a3TTxHqS) -- any other comments
