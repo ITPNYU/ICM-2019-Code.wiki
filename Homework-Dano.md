@@ -31,7 +31,7 @@
 * Chun Song -- [week01!!!](https://www.chunsongdesign.com/week01icm), [sea & bird](https://editor.p5js.org/boosong/sketches/gQkASW3Sh) -- any other comments
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hanyi Zhang -- [blog post](url to blog), [[smile](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comments
-* Kevin Lee -- [Computational Media](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Kevin Lee -- [Computational Media](url to blog), [WAWA STUDIO](https://editor.p5js.org/kevinhb92/sketches/HrFCD5K9-) 
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
