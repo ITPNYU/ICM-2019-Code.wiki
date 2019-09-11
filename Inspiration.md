@@ -48,6 +48,8 @@
 * [FIELD](https://vimeo.com/76176152), Lightscape.ie
 * [teamLab](http://www.team-lab.net/all) - [Ever Blossoming Life](http://www.team-lab.net/en/latest/exhibition/nagoyagallery2015.html), and [Ultra Subjective Space](http://ultrasubjectivespace.com/)
 * [Archive Dreaming](http://www.creativeapplications.net/vvvv/archive-dreaming/) 
+* [Zimoun](https://vimeo.com/85034898)
+* [Janet Cardiff & George Bures Miller](https://www.cardiffmiller.com/artworks/inst/opera.html#)
 
 ### Fabrication
  * [Nervous System](http://n-e-r-v-o-u-s.com/)
