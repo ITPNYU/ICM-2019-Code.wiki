@@ -24,6 +24,7 @@
 * How do I create gradient color?, Xinyue Qian
 * How can I figure out the exact coordinate of the points on my sketch?, Xinyue Qian
 * When a line starts from an object without outlines, how to avoid overlapping between the two?, Song
+* Is it possible to adjust thickness of the letter? stroke() didn't work, Kevin
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
