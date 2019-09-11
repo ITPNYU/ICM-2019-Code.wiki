@@ -59,6 +59,7 @@
 * Pablo Mahave -- [Blog Post Week 01](http://www.pablomahave.com/portfolio/icm), [p5 Mickey Mouse](https://editor.p5js.org/pablomahave/sketches/MpDBIFAVl)
 * Emily Zhao -- [blog post](https://emilyzhaoblog.wordpress.com/2019/09/11/icm-week-1/), [self-portrait](https://editor.p5js.org/madebyemily/sketches/FE4SmHUeW) 
 * Rachel Costas -- [blog post](https://www.rachelcostas.com/icm-blog/2019/9/9/week-1), [my portrait](https://editor.p5js.org/rcc428/sketches/8vHUHWAr2) -- password to blog is itpnyu
+*Sheng Zhoujian https://zs1569.wixsite.com/zhoujian-sheng
 
 ***
 
