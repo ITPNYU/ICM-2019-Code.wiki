@@ -43,6 +43,7 @@
 * How do you comment out sections/selections of code? - Emily
 * Is there a hotkey/shortcut for the "play" button? - Rachel
 * How do you go about making breakpoints so the design is responsive on mobile? - Rachel
+* How do you make a symmetrical image without doing all the math?
  
 
 ### Add Your Homework
