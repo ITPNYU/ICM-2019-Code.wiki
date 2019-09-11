@@ -27,8 +27,6 @@
 * Is it possible to adjust thickness of the letter? stroke() didn't work, Kevin
 
 ### Add Your Homework
-* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Dan O -- [Capticalism suck](http://riquiecom), [picasso has nothing on me](https://editor.p5js.org/dano/sketches/0i1ebEGcD) -- any other comments
 * Chun Song -- [week01!!!](https://www.chunsongdesign.com/week01icm), [sea & bird](https://editor.p5js.org/boosong/sketches/gQkASW3Sh) -- any other comments
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hanyi Zhang -- [blog post](url to blog), [[smile](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comments
