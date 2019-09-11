@@ -36,6 +36,7 @@
 * Can you do a demonstration about arc? – Na
 * How do you fill the shape with pattern or image instead of color? - Wen
 * How to control the size of the processing sketch when it is embedded into a website? Can it be realized through some instructions in P5.js? -Tianjun
+* Can you talk about when to use Bezier curves and when regular curve functions are better, especially when making custom shapes? - Nikhil
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -50,6 +51,7 @@
 * Cy Statham [drawing](https://editor.p5js.org/cyberwitch666/sketches/aiEBBOqoP), [blog post](https://cyberwitch666.wordpress.com/2019/09/08/why-computational-media/)
 * Lizzy Chiappini [drawing](https://editor.p5js.org/etc319/sketches/KHxaYIaYh), [blog post 1](https://www.lizzy-chiappini.com/icm/how-does-computation-apply-to-my-interests), [blog post 2](https://www.lizzy-chiappini.com/icm/sketch-drawing-experience)
 * Tianjun Wang-- https://wp.nyu.edu/vessel/2019/09/06/icm-homeworkweek1/
+* Nikhil Kumar [sketch](https://editor.p5js.org/nkumar23/sketches/JujD9a_vr), [intro blog](https://nikhilkumar.media/blog/2019/9/9/kmtj9u3hm3wsj32st2uum0np1tlqvs), [sketch process blog](https://nikhilkumar.media/blog/2019/8/30/creating-a-static-drawing-in-p5js)
 ***
 
 ## Week 2
