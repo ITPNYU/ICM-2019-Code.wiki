@@ -33,7 +33,7 @@
 * Sohaila Mosbeh -- [Hello There!](https://www.sohailamosbeh.com/blog/categories/commedia), [Trying To Save The World](https://editor.p5js.org/soh-bot/sketches/IgKSq1z2C) 
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) 
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
-* Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [[[smile](https://editor.p5js.org/Hanyi/sketches/oxX73ugsL)](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comment
+* Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [smile](https://editor.p5js.org/Hanyi/sketches/oxX73ugsL)]-- any other comment
 * Nicole Ginelli -- [Week 0101](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [selfie!](https://editor.p5js.org/nginelli/sketches/9FR2hlM03)
 * Caren Ye -- [So, it all starts now](https://www.carenwenqingye.com/post/so-it-all-starts-now), [some creature](https://editor.p5js.org/caren.y/sketches/NKdqPbGVu) -- any other comments
 * Xiaoyun Liu -- [First Week](https://sherryliulxy.wixsite.com/itp2019/1st-blodg), [Cup or Bowl?](https://editor.p5js.org/sherryliulxy/sketches/0a3TTxHqS) -- any other comments
