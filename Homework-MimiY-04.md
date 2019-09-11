@@ -37,8 +37,7 @@
 * How do you fill the shape with pattern or image instead of color? - Wen
 * How to control the size of the processing sketch when it is embedded into a website? Can it be realized through some instructions in P5.js? -Tianjun
 * Can you talk about when to use Bezier curves and when regular curve functions are better, especially when making custom shapes? - Nikhil
-How do you rotate an object? - Lizzy 
-
+* How does ellipseMode(CENTER); work? - Lizzy
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
