@@ -40,6 +40,7 @@
 * Is it possible to view the canvas with a grid like you can on the adobe programs? - Sydney
 * Is it possible to tilt an ellipse() function using a base point other than the gravitational center? - Pablo
 * Is there a way to merge two shapes into a single solid that can then be colored in? - Pablo
+* How do you comment out sections/selections of code? - Emily
  
 
 ### Add Your Homework
@@ -53,7 +54,7 @@
 * Gil Sperling -- [blog post pt1] (http://www.gilsperling.com/why-computation/), [blog post pt2] (http://www.gilsperling.com/self-portrait-assignment/), [self portrait?](http://editor.p5js.org/gsper/sketches/FYU-proGU)
 * Tina Rungsawang -- [Week 1 Blog pt1](https://tina.pizza/itp/2019/9/4/why-computation), [Week 1 Blog pt2](https://tina.pizza/itp/2019/9/11/my-first-computational-sketch), [Self Portrait](https://editor.p5js.org/faslesugar/sketches/q3JrvW3nm)
 * Pablo Mahave -- [Blog Post Week 01](http://www.pablomahave.com/portfolio/icm), [p5 Mickey Mouse](https://editor.p5js.org/pablomahave/sketches/MpDBIFAVl)
-* Emily Zhao -- [Week 1 Blog Post](https://emilyzhaoblog.wordpress.com/2019/09/11/icm-week-1/) 
+* Emily Zhao -- [blog post](https://emilyzhaoblog.wordpress.com/2019/09/11/icm-week-1/), [self-portrait](https://editor.p5js.org/madebyemily/sketches/FE4SmHUeW) 
 
 ***
 
