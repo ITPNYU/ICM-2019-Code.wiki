@@ -37,7 +37,8 @@
 * It seems to run into performance issues pretty quickly, is that the fate of using a browser-based program? Can it be tweaked? - Gil 
 * Is there a way to move or rotate a group of items collectively without displacing their placements in relation to each other? - Tina
 * How do you use mouseX/mouseY on drawings with multiple coordinate points (like a shapes made with quad or bezier curves)? - Tina  
-* Is it possible to view the canvas with a grid like you can on the adobe programs? - Sydney  
+* Is it possible to view the canvas with a grid like you can on the adobe programs? - Sydney
+* Is it possible to undo/redo when typing in code? - Nok  
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
