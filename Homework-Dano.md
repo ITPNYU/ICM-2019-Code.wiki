@@ -38,5 +38,5 @@
 * Sohaila Mosbeh -- [Hello There!](https://www.sohailamosbeh.com/blog/categories/commedia), [Trying To Save The World](https://editor.p5js.org/soh-bot/sketches/IgKSq1z2C) -- any other comments
 * Wenqing Ye -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Xiaoyun Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Xinyue Qian -- [blog post](url to blog), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) -- any other comments
+* Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) -- any other comments
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
