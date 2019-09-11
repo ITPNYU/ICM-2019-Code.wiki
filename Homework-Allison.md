@@ -53,11 +53,12 @@ Videos listed in [Week 2 curriculum outline](https://github.com/ITPNYU/ICM-2019-
 
 ## Week 2: Animation, variables
 
-Allison's notes:
+Allison's notes and examples:
 
 * [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 * [Interaction](https://creative-coding.decontextualize.com/interaction/) (for `mouseX` and `mouseY`)
 * [Changes over time](https://creative-coding.decontextualize.com/changes-over-time/) (for "Changing variables over time")
+* [Sines, cosines, radians, the unit circle](https://editor.p5js.org/allison.parrish/sketches/h6JW7hIS-)
 
 ### Assignment
 
