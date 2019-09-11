@@ -48,7 +48,7 @@
 * Na Chen - [drawing](https://editor.p5js.org/nanachen/sketches/43zmqaH49), [documentation](https://nachen.info/2019/09/08/sketch/), [blog](https://nachen.info/2019/09/08/why-icm-week-1/)
 * Cy Statham [drawing](https://editor.p5js.org/cyberwitch666/sketches/aiEBBOqoP), [blog post](https://cyberwitch666.wordpress.com/2019/09/08/why-computational-media/)
 * Lizzy Chiappini [drawing](https://editor.p5js.org/etc319/sketches/KHxaYIaYh), [blog post 1](https://www.lizzy-chiappini.com/icm/how-does-computation-apply-to-my-interests), [blog post 2](https://www.lizzy-chiappini.com/icm/sketch-drawing-experience)
-
+* Tianjun Wang-- https://wp.nyu.edu/vessel/2019/09/06/icm-homeworkweek1/
 ***
 
 ## Week 2
