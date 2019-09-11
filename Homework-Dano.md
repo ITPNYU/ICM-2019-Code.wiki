@@ -42,6 +42,34 @@
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) -- any other comments
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
 
+## Week 2
+
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1odLp6z_5cLW-B3eHI_7c-m0-t3haMAT8bgIXn9g_32Y/edit#heading=h.gjdgxs) Post a url to your answers on the Google Doc.
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* WATCH, READ, RUN CODE:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+
+#### Homework Links
+   * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 
 
-https://docs.google.com/document/d/1odLp6z_5cLW-B3eHI_7c-m0-t3haMAT8bgIXn9g_32Y/edit#heading=h.gjdgxs
+
