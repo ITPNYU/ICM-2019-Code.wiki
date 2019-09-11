@@ -55,6 +55,7 @@
 * Tina Rungsawang -- [Week 1 Blog pt1](https://tina.pizza/itp/2019/9/4/why-computation), [Week 1 Blog pt2](https://tina.pizza/itp/2019/9/11/my-first-computational-sketch), [Self Portrait](https://editor.p5js.org/faslesugar/sketches/q3JrvW3nm)
 * Pablo Mahave -- [Blog Post Week 01](http://www.pablomahave.com/portfolio/icm), [p5 Mickey Mouse](https://editor.p5js.org/pablomahave/sketches/MpDBIFAVl)
 * Emily Zhao -- [blog post](https://emilyzhaoblog.wordpress.com/2019/09/11/icm-week-1/), [self-portrait](https://editor.p5js.org/madebyemily/sketches/FE4SmHUeW) 
+* Rachel Costas -- [blog post](https://www.rachelcostas.com/icm-blog/2019/9/9/week-1), [my portrait](https://editor.p5js.org/rcc428/sketches/8vHUHWAr2) -- password to blog is itpnyu
 
 ***
 
