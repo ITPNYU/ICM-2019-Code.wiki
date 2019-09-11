@@ -38,3 +38,37 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+***
+
+## Week 2
+
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+   * [Curve (Catmull-Rom) Applet](https://www.desmos.com/calculator/552cpvzfxw)
+   * [Bezier Curve Applet](https://www.desmos.com/calculator/cahqdxeshd)
+   * [p5 Playground](http://yining1023.github.io/p5PlayGround/)
+   * [Bees and Bombs](https://twitter.com/beesandbombs)
+   * From UCLA DMA Interactivity Class
+     * [Stefanie](https://editor.p5js.org/projects/rJeiGshC)
+     * [Sara](https://editor.p5js.org/projects/rkVOQTZ1e)
+     * [Deborah](https://editor.p5js.org/projects/ByWsKUj0)
+     * [Rachel](https://editor.p5js.org/projects/Hk35-Meyg)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1AWYBS96e9tzFkoU523Xi0aZ9CYyyDXmn5479gv6HM0s/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* WATCH, READ, RUN CODE:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
