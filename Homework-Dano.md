@@ -29,7 +29,7 @@
 
 ### Add Your Homework
 * Chun Song -- [week01!!!](https://www.chunsongdesign.com/week01icm), [sea & bird](https://editor.p5js.org/boosong/sketches/gQkASW3Sh) 
-* Kevin Lee -- [WAWA STUDIO](https://www.wawastudio.design/computational-media), [LOGO](https://editor.p5js.org/kevinhb92/sketches/HrFCD5K9-) 
+* Kevin Lee -- [Week01](https://www.wawastudio.design/computational-media), [LOGO](https://editor.p5js.org/kevinhb92/sketches/HrFCD5K9-) 
 * Sohaila Mosbeh -- [Hello There!](https://www.sohailamosbeh.com/blog/categories/commedia), [Trying To Save The World](https://editor.p5js.org/soh-bot/sketches/IgKSq1z2C) 
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) 
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
