@@ -25,6 +25,7 @@
 * How can I figure out the exact coordinate of the points on my sketch?, Xinyue Qian
 * When a line starts from an object without outlines, how to avoid overlapping between the two?, Song
 * Is it possible to adjust thickness of the letter? stroke() didn't work, Kevin
+* How can I feather an object to fade out?, Nicole Ginelli
 
 ### Add Your Homework
 * Chun Song -- [week01!!!](https://www.chunsongdesign.com/week01icm), [sea & bird](https://editor.p5js.org/boosong/sketches/gQkASW3Sh) 
