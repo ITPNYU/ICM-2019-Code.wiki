@@ -21,7 +21,7 @@
 * ASK QUESTIONS: Contribute at least 1 question below.
 
 ### Questions | [Examples](Example-Questions)
-* your question, your name
+* How do I create gradient color?, Xinyue Qian
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
