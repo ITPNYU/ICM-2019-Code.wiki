@@ -38,6 +38,7 @@
 * How to control the size of the processing sketch when it is embedded into a website? Can it be realized through some instructions in P5.js? -Tianjun
 * Can you talk about when to use Bezier curves and when regular curve functions are better, especially when making custom shapes? - Nikhil
 * How does ellipseMode(CENTER); work? - Lizzy
+* How can you rotate objects and make arcs without PI? Also, why when I move different parts of my drawing around are other aspects moved? - Pippa
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -53,6 +54,7 @@
 * Lizzy Chiappini [drawing](https://editor.p5js.org/etc319/sketches/KHxaYIaYh), [blog post 1](https://www.lizzy-chiappini.com/icm/how-does-computation-apply-to-my-interests), [blog post 2](https://www.lizzy-chiappini.com/icm/sketch-drawing-experience)
 * Tianjun Wang-- https://wp.nyu.edu/vessel/2019/09/06/icm-homeworkweek1/
 * Nikhil Kumar [sketch](https://editor.p5js.org/nkumar23/sketches/JujD9a_vr), [intro blog](https://nikhilkumar.media/blog/2019/9/9/kmtj9u3hm3wsj32st2uum0np1tlqvs), [sketch process blog](https://nikhilkumar.media/blog/2019/8/30/creating-a-static-drawing-in-p5js)
+* Pippa Kelmenson - [drawing] (https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [blog post 1] (https://www.pippakelmenson.com/icm/2019/9/7/new), [blog post 2] (https://www.pippakelmenson.com/icm/2019/9/11/new)
 ***
 
 ## Week 2
