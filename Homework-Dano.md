@@ -38,7 +38,7 @@
 * Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Wenqing Ye -- [blog post](url to blog), [some creature](https://editor.p5js.org/caren.y/sketches/NKdqPbGVu) -- any other comments
-* Xiaoyun Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Xiaoyun Liu -- [First Week](https://sherryliulxy.wixsite.com/itp2019/1st-blodg), [Cup or Bowl?](https://editor.p5js.org/sherryliulxy/sketches/0a3TTxHqS) -- any other comments
 ## Week 2
 
 * LINKS FROM CLASS:
@@ -67,6 +67,5 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-
 
 
