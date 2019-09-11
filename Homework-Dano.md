@@ -33,7 +33,7 @@
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) 
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Hanyi Zhang -- [blog post](url to blog), [[smile](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comments
+* Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [[smile](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
