@@ -22,6 +22,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * How do I create gradient color?, Xinyue Qian
+* How can I figure out the exact coordinate of the points on my sketch?, Xinyue Qian
 * When a line starts from an object without outlines, how to avoid overlapping between the two?, Song
 
 ### Add Your Homework
