@@ -41,6 +41,8 @@
 * Is it possible to tilt an ellipse() function using a base point other than the gravitational center? - Pablo
 * Is there a way to merge two shapes into a single solid that can then be colored in? - Pablo
 * How do you comment out sections/selections of code? - Emily
+* Is there a hotkey/shortcut for the "play" button? - Rachel
+* How do you go about making breakpoints so the design is responsive on mobile? - Rachel
  
 
 ### Add Your Homework
