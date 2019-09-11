@@ -17,7 +17,7 @@ Use [this form](https://forms.gle/YVNa2JRdh44AB6WE6) to turn in your homework as
 The spreadsheet with everyone's responses is [here](https://docs.google.com/spreadsheets/d/1sVhzSeZ1YGSyypFH6S6gZ7u_aGVQfl4p8G5By6hVfRI/edit?usp=sharing).
 
 ## Support
-If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find my office hours [here](https://calendar.google.com/calendar/selfsched?sstoken=UUl0bkJBeEw5QmpTfGRlZmF1bHR8MTVmMGJiY2ZkYjkyNWQ0NGQ1Y2YzODliMDQ0MmRlODU). 
+If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find my office hours [here](https://calendar.google.com/calendar/selfsched?sstoken=UUl0bkJBeEw5QmpTfGRlZmF1bHR8MTVmMGJiY2ZkYjkyNWQ0NGQ1Y2YzODliMDQ0MmRlODU) and y email is cgo221@nyu.edu.
 
 ## Week 1
 ### Set-up
