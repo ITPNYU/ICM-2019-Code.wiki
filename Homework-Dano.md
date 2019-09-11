@@ -33,7 +33,7 @@
 * Sohaila Mosbeh -- [Hello There!](https://www.sohailamosbeh.com/blog/categories/commedia), [Trying To Save The World](https://editor.p5js.org/soh-bot/sketches/IgKSq1z2C) 
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) 
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
-* Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Fanyi Pan -- [blog post](url to blog), [Russian Dancing](https://editor.p5js.org/pan-code/sketches/9JnzvxXGN) -- any other comments
 * Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [[smile](https://editor.p5js.org/Hanyi/present/oxX73ugsL)] -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Nicole Ginelli -- [Week 0101](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [selfie!](https://editor.p5js.org/nginelli/sketches/9FR2hlM03)
