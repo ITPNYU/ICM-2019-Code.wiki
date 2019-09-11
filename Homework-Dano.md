@@ -39,7 +39,7 @@
 * Xiaoyun Liu -- [First Week](https://sherryliulxy.wixsite.com/itp2019/1st-blodg), [Cup or Bowl?](https://editor.p5js.org/sherryliulxy/sketches/0a3TTxHqS) -- any other comments
 * Fanyi Pan -- [Week1](https://fanyipan.wordpress.com/2019/09/11/week-1-blog-post/), [Russian Dancing](https://editor.p5js.org/pan-code/sketches/9JnzvxXGN) -- any other comments
 * Hyunseo Lee -- [Week01](https://hyunseo100.wordpress.com/2019/09/11/week01-icm/), [self-portrait](https://editor.p5js.org/hyunseo100/sketches/Fdw0f6SOj) -- any other comments
-* Ruiqi Wang -- [blog post](url to blog), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
+* Ruiqi Wang -- [week 01](https://www.ruiqi.work/itp), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
 ## Week 2
 
 * LINKS FROM CLASS:
