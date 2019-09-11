@@ -54,7 +54,7 @@
 * Lizzy Chiappini [drawing](https://editor.p5js.org/etc319/sketches/KHxaYIaYh), [blog post 1](https://www.lizzy-chiappini.com/icm/how-does-computation-apply-to-my-interests), [blog post 2](https://www.lizzy-chiappini.com/icm/sketch-drawing-experience)
 * Tianjun Wang-- https://wp.nyu.edu/vessel/2019/09/06/icm-homeworkweek1/
 * Nikhil Kumar [sketch](https://editor.p5js.org/nkumar23/sketches/JujD9a_vr), [intro blog](https://nikhilkumar.media/blog/2019/9/9/kmtj9u3hm3wsj32st2uum0np1tlqvs), [sketch process blog](https://nikhilkumar.media/blog/2019/8/30/creating-a-static-drawing-in-p5js)
-* Pippa Kelmenson - [drawing](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [reflections](https://www.pippakelmenson.com/icm/2019/9/7/new), [computation](https://www.pippakelmenson.com/icm/2019/9/11/new)
+* Pippa Kelmenson - [drawing](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [reflections & computation](https://www.pippakelmenson.com/icm/2019/9/7/new)
 * Jake Sherwood [sketch](https://editor.p5js.org/lucidprojects/sketches/z-1j6o7f3), [intro blog](https://jakesherwood.com/blog/icm/computation/), [sketch process blog](https://jakesherwood.com/blog/icm/back-side-of-the-moon/
 ),  [general icm blog](https://jakesherwood.com/blog/icm/)
 ***
