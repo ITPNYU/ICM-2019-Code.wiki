@@ -41,3 +41,7 @@
 * Xiaoyun Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) -- any other comments
 * Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
+
+
+
+https://docs.google.com/document/d/1odLp6z_5cLW-B3eHI_7c-m0-t3haMAT8bgIXn9g_32Y/edit#heading=h.gjdgxs
