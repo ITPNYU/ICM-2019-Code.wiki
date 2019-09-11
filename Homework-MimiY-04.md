@@ -40,7 +40,7 @@
 * How to control the size of the processing sketch when it is embedded into a website? Can it be realized through some instructions in P5.js? -Tianjun
 * Can you talk about when to use Bezier curves and when regular curve functions are better, especially when making custom shapes? - Nikhil
 * How does ellipseMode(CENTER); work? - Lizzy
-- It means that the coordinate point will be set on the center of the ellipse, actually I think it's an easier way to draw an ellipse! - Wen
+It means that the coordinate point will be set on the center of the ellipse, actually I think it's an easier way to draw an ellipse! - Wen
 * How can you rotate objects and make arcs without PI? Also, why when I move different parts of my drawing around are other aspects moved? - Pippa
 
 ### Add Your Homework
