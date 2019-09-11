@@ -40,3 +40,38 @@ If you find yourself struggling, remember that you have many forms of support th
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+## Week 2 
+
+
+Create a sketch that includes (all of these):
+
+- One element controlled by the mouse.
+- One element that changes over time, independently of the mouse.
+- One element that is different every time you run the sketch.
+
+For example:
+
+- You could try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random.
+- Or you could do the above but change color, alpha, and/or strokeWeight instead of position.
+- Or do something completely different!
+
+### Read and watch for next week
+
+Video:
+
+- Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code Here](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+
+Example code:
+
+- Video Examples: [3.1-3.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+- Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
+- Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js) 
+- [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
+
+Getting Started with p5.js:
+
+- Read Chapters 5 (Response).
+- If you're interested in rotation and translation, read Chapter 6 on Translate, Rotate and Scale. This is optional! 
+
+
