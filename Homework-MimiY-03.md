@@ -39,6 +39,7 @@
 * How do you use mouseX/mouseY on drawings with multiple coordinate points (like a shapes made with quad or bezier curves)? - Tina  
 * Is it possible to view the canvas with a grid like you can on the adobe programs? - Sydney
 * Is it possible to tilt an ellipse() function using a base point other than the gravitational center? - Pablo
+* Is there a way to merge two shapes into a single solid that can then be colored in? - Pablo
  
 
 ### Add Your Homework
