@@ -63,6 +63,7 @@
 
 * LINKS FROM CLASS:
    * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+   * [Rectangle with Lines](https://editor.p5js.org/icm4.0/sketches/y8Rz9lriQ)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1xsgQKKA5rJSQwWNSjIfNvaqdaVrfBn3rzT3Q7mIb2V0/edit?usp=sharing) Post a url to your answers on the Google Doc.
