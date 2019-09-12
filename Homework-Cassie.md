@@ -57,6 +57,9 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      * [Deborah](https://editor.p5js.org/projects/ByWsKUj0)
      * [Rachel](https://editor.p5js.org/projects/Hk35-Meyg)
 
+* CRITIQUE ASSIGNMENTS:
+  * Will, Erkin
+
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1AWYBS96e9tzFkoU523Xi0aZ9CYyyDXmn5479gv6HM0s/edit?usp=sharing) Post a url to your answers on the Google Doc.
 
