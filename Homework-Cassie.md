@@ -48,6 +48,8 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    * [Curve (Catmull-Rom) Applet](https://www.desmos.com/calculator/552cpvzfxw)
    * [Bezier Curve Applet](https://www.desmos.com/calculator/cahqdxeshd)
    * [p5 Playground](http://yining1023.github.io/p5PlayGround/)
+   * [Trigonometry Primer](https://processing.org/tutorials/trig/)
+   * [Trigonometry and Polar Coordinates Video](https://www.youtube.com/watch?v=znOBmOrtz_M)
    * [Bees and Bombs](https://twitter.com/beesandbombs)
    * From UCLA DMA Interactivity Class
      * [Stefanie](https://editor.p5js.org/projects/rJeiGshC)
