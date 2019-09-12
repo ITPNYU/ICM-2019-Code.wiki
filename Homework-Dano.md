@@ -1,3 +1,45 @@
+
+## Week 2
+
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1odLp6z_5cLW-B3eHI_7c-m0-t3haMAT8bgIXn9g_32Y/edit#heading=h.gjdgxs) Post a url to your answers on the Google Doc.
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+ 
+  * e.g. Maybe change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* WATCH, READ, RUN CODE:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+
+#### Homework Links
+
+* Song --[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Kevin Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Sohaila Mosbeh -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Money Qian -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Leo Ouyang -- [[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Hanyi Zhang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Caren Ye -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Xiaoyun Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Ruiqi Wang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+
 ## Week 1
 * RESOURCES FROM CLASS:
    - [Class 1 Notes](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/01_intro.md)
@@ -9,7 +51,7 @@
    - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1Mc9GlEghS1H_jiLes7VZC5p0eyTzjIEMtvOiDvSdD2o/edit). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
+   - [Complete this worksheet](https://docs.google.com/document/d/1Mc9GlEghS1H_jiLes7VZC5p0eyTzjIEMtvOiDvSdD2o/edit). Our weekly worksheet becomes the basis for the next class. You must be logged in with your NYU account to access the worksheet.
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
    - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2019-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
@@ -40,33 +82,3 @@
 * Fanyi Pan -- [Week1](https://fanyipan.wordpress.com/2019/09/11/week-1-blog-post/), [Russian Dancing](https://editor.p5js.org/pan-code/sketches/9JnzvxXGN) -- any other comments
 * Hyunseo Lee -- [Week01](https://hyunseo100.wordpress.com/2019/09/11/week01-icm/), [self-portrait](https://editor.p5js.org/hyunseo100/sketches/Fdw0f6SOj) -- any other comments
 * Ruiqi Wang -- [week 01](https://www.ruiqi.work/itp), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
-## Week 2
-
-* LINKS FROM CLASS:
-   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
-
-* TEST YOURSELF: 
-[Worksheet](https://docs.google.com/document/d/1odLp6z_5cLW-B3eHI_7c-m0-t3haMAT8bgIXn9g_32Y/edit#heading=h.gjdgxs) Post a url to your answers on the Google Doc.
-
-* DO: 
-Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
- 
-  * e.g. Maybe change color, alpha, and/or strokeWeight instead of position. 
-  * Or do something completely different!
-
-* WATCH, READ, RUN CODE:
-   * Videos
-      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Getting Started with p5: 
-      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
-
-#### Questions ([example questions](Example-Questions))
-   * Your question here.
-
-#### Homework Links
-   * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-
-
