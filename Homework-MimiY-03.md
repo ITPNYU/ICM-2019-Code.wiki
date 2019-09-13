@@ -28,6 +28,9 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+   * sydney meyers -- [blog post](url to blog), [pixel portrait week 2](https://editor.p5js.org/meyerss/sketches/P3qsiZlTt)
+
+
 
 ***
 
