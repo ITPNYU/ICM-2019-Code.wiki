@@ -29,7 +29,7 @@ Create a sketch that includes (all of these):
 #### Homework Links
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
    * sydney meyers -- [blog post](url to blog), [pixel portrait week 2](https://editor.p5js.org/meyerss/sketches/P3qsiZlTt)
-   * Ben Moll -- [https://wp.nyu.edu/benjaminmoll/week-2-sketch-redux/](https://editor.p5js.org/benjamin-moll/sketches/YryKs73-b)
+   * Ben Moll -- [https://wp.nyu.edu/benjaminmoll/week-2-sketch-redux/],(https://editor.p5js.org/benjamin-moll/sketches/YryKs73-b)
 
 
 
