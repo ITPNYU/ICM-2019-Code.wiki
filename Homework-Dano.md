@@ -4,7 +4,9 @@
 * LINKS FROM CLASS:
    * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
    * [Dist function](https://editor.p5js.org/dano/sketches/j3VqUQJoW)
-   * [Random Rain with Alpha Background](https://editor.p5js.org/dano/sketches/V_HZnr_NN)
+   * [Random Rain with Alpha Background](https://editor.p5js.org/dano/sketches/xUQuA4e7W)
+   * [Moving Ball](https://editor.p5js.org/dano/sketches/V_HZnr_NN)
+
 
 
 * TEST YOURSELF: 
