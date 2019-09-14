@@ -39,7 +39,7 @@ Create a sketch that includes (all of these):
 * Sherry Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Ruiqi Wang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Ruiqi Wang -- [blog post](url to blog), [zoog](https://editor.p5js.org/rw1693/sketches/VxwpGZfcx) -- any other comments
 
 ## Week 1
 * RESOURCES FROM CLASS:
