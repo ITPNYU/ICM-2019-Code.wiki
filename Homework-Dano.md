@@ -3,7 +3,7 @@
 
 * LINKS FROM CLASS:
    * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
-   * [Dist function](https://editor.p5js.org/dano/sketches/j3VqUQJoW);
+   * [Dist function](https://editor.p5js.org/dano/sketches/j3VqUQJoW)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1odLp6z_5cLW-B3eHI_7c-m0-t3haMAT8bgIXn9g_32Y/edit#heading=h.gjdgxs) Post a url to your answers on the Google Doc.
