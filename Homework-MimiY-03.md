@@ -24,7 +24,7 @@ Create a sketch that includes (all of these):
       * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
+   * Emily -- Can you group multiple shapes together?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
