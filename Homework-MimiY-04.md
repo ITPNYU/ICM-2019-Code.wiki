@@ -25,6 +25,8 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    * I always can't remember the meaning of my variables. Lulu
+   * Why must "let  r=random(255)" be put inside a function, not outside?
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
