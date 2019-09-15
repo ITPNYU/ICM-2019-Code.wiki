@@ -25,7 +25,7 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    * I always can't remember the meaning of my variables. Lulu
-   * Why must "let  r=random(255)" be put inside a function, not outside?
+   * Why must "let  r=random(255)" be put inside a function, not outside? – Na
 
 
 #### Homework Links
