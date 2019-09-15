@@ -34,6 +34,7 @@ Create a sketch that includes (all of these):
    * Wen -- [work post](https://editor.p5js.org/wenchen1114/sketches/JRPhDLJ-q)
    * Dina -- [work post](https://editor.p5js.org/dinakhalil1/sketches/jXBBu7Q4o)
    * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/zXJNJe2bV)
+   * Tianjun--[sketch](https://editor.p5js.org/Tianjun7777777/sketches/zyCkYqJzk)
 
 ***
 
