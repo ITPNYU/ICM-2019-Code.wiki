@@ -30,6 +30,7 @@ Create a sketch that includes (all of these):
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
    * Lulu -- [work post](https://wp.nyu.edu/jiaolyulu/2019/09/12/icm-week2/)
    * Wen -- [work post](https://editor.p5js.org/wenchen1114/sketches/JRPhDLJ-q)
+   * Dina -- [work post](https://editor.p5js.org/dinakhalil1/sketches/jXBBu7Q4o)
 
 
 ***
