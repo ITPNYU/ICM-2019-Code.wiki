@@ -28,7 +28,7 @@ Create a sketch that includes (all of these):
    * Why must "let  r=random(255)" be put inside a function, not outside? – Na
    * How to change the rate of the draw function ran per second? The eyebrow in my sketch shaked too anxiously after I put a random function into that.Maybe the problem is with the rate of the random function generate a new random number.
    * How can I embed my P5.js sketch into my squarespace blog? - Pippa
-   * What does "Script error.(:line 0)"means? It happens when I set up wrong declares.---Wei Kang
+   * What does "Script error.(:line 0)"means? It happens when I set up wrong declares. - Wei Kang
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -39,7 +39,7 @@ Create a sketch that includes (all of these):
    * Tianjun--[sketch](https://editor.p5js.org/Tianjun7777777/sketches/zyCkYqJzk)
    * Pippa -- [sketch](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [blog post]
 (https://www.pippakelmenson.com/icm/2019/9/18/new)
-   * Wei Kang [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
+   * Wei Kang -- [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
 
 ***
 
