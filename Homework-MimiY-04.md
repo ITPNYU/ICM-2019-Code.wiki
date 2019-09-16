@@ -28,6 +28,7 @@ Create a sketch that includes (all of these):
    * Why must "let  r=random(255)" be put inside a function, not outside? – Na
    * How to change the rate of the draw function ran per second? The eyebrow in my sketch shaked too anxiously after I put a random function into that.Maybe the problem is with the rate of the random function generate a new random number.
    * How can I embed my P5.js sketch into my squarespace blog? - Pippa
+   * What does "Script error.(:line 0)"means? It happens when I set up wrong declares.---Wei Kang
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -36,7 +37,9 @@ Create a sketch that includes (all of these):
    * Dina -- [work post](https://editor.p5js.org/dinakhalil1/sketches/jXBBu7Q4o)
    * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/zXJNJe2bV)
    * Tianjun--[sketch](https://editor.p5js.org/Tianjun7777777/sketches/zyCkYqJzk)
-   * Pippa -- [sketch](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [blog post](https://www.pippakelmenson.com/icm/2019/9/18/new)
+   * Pippa -- [sketch](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [blog post]
+(https://www.pippakelmenson.com/icm/2019/9/18/new)
+   * Wei Kang [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
 
 ***
 
@@ -81,7 +84,7 @@ Create a sketch that includes (all of these):
 * Can you talk about when to use Bezier curves and when regular curve functions are better, especially when making custom shapes? - Nikhil
 * How does ellipseMode(CENTER); work? - Lizzy (It means that the coordinate point will be set on the center of the ellipse, actually I think it's an easier way to draw an ellipse! - Wen)
 * How can you rotate objects and make arcs without PI? Also, why when I move different parts of my drawing around are other aspects moved? - Pippa
-* What does "Script error.(:line 0)"means? It happens when I set up wrong declares.---Wei Kang
+
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Lu, Lyu-- https://wp.nyu.edu/jiaolyulu/2019/09/06/icm-week1/
@@ -99,5 +102,4 @@ Create a sketch that includes (all of these):
 * Pippa Kelmenson - [drawing](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [reflections & computation](https://www.pippakelmenson.com/icm/2019/9/7/new)
 * Jake Sherwood [sketch](https://editor.p5js.org/lucidprojects/sketches/z-1j6o7f3), [intro blog](https://jakesherwood.com/blog/icm/computation/), [sketch process blog](https://jakesherwood.com/blog/icm/back-side-of-the-moon/
 ),  [general icm blog](https://jakesherwood.com/blog/icm/)
-* Wei Kang [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
 ***
