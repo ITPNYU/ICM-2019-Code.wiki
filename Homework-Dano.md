@@ -33,7 +33,7 @@ Create a sketch that includes (all of these):
 #### Homework Links
 
 * Boo Song --[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Kevin Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Kevin Lee -- [blog post](url to blog), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Sohaila Mosbeh -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Money Qian -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Leo Ouyang -- [[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
