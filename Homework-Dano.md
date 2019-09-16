@@ -28,13 +28,13 @@ Create a sketch that includes (all of these):
       * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
+   * Is there a way to use the mousePressed function as a play button? Restarting the animation very time I click on it- Sohaila
 
 #### Homework Links
 
 * Boo Song --[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Kevin Lee -- [blog post](url to blog), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
-* Sohaila Mosbeh -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Sohaila Mosbeh -- [Try,trip and try again](https://www.sohailamosbeh.com/post/try-trip-and-try-again), [Trip](https://editor.p5js.org/soh-bot/sketches/49OkhYBWD) -- any other comments
 * Money Qian -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Leo Ouyang -- [[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hanyi Zhang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
