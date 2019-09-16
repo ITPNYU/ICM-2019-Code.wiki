@@ -29,6 +29,7 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    * Is there a way to use the mousePressed function as a play button? Restarting the animation very time I click on it- Sohaila
+   * I noticed that writing "print()" in the code could make the print window of the browser pop up. What's the magic behind this? -- Leo
 
 #### Homework Links
 
@@ -36,7 +37,7 @@ Create a sketch that includes (all of these):
 * Kevin Lee -- [LOGOmation](wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Sohaila Mosbeh -- [Try,trip and try again](https://www.sohailamosbeh.com/post/try-trip-and-try-again), [Trip](https://editor.p5js.org/soh-bot/sketches/49OkhYBWD) -- any other comments
 * Money Qian -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Leo Ouyang -- [[blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Hanyi Zhang -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Caren Ye -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -79,7 +80,7 @@ Create a sketch that includes (all of these):
 * Kevin Lee -- [Week01](https://www.wawastudio.design/computational-media), [LOGO](https://editor.p5js.org/kevinhb92/sketches/HrFCD5K9-) 
 * Sohaila Mosbeh -- [Hello There!](https://www.sohailamosbeh.com/blog/categories/commedia), [Trying To Save The World](https://editor.p5js.org/soh-bot/sketches/IgKSq1z2C) 
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) 
-* Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
+* Leo Ouyang -- [Week 1 – Drawing](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
 * Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [smile](https://editor.p5js.org/Hanyi/sketches/oxX73ugsL)]-- any other comment
 * Nicole Ginelli -- [Week 0101](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [selfie!](https://editor.p5js.org/nginelli/sketches/9FR2hlM03)
 * Caren Ye -- [So, it all starts now](https://www.carenwenqingye.com/post/so-it-all-starts-now), [some creature](https://editor.p5js.org/caren.y/sketches/NKdqPbGVu) -- any other comments
