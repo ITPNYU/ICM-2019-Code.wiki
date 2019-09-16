@@ -80,6 +80,7 @@ Create a sketch that includes (all of these):
 * Can you talk about when to use Bezier curves and when regular curve functions are better, especially when making custom shapes? - Nikhil
 * How does ellipseMode(CENTER); work? - Lizzy (It means that the coordinate point will be set on the center of the ellipse, actually I think it's an easier way to draw an ellipse! - Wen)
 * How can you rotate objects and make arcs without PI? Also, why when I move different parts of my drawing around are other aspects moved? - Pippa
+* How can I embed my P5.js sketch into my squarespace blog? - Pippa
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
