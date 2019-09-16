@@ -102,7 +102,8 @@ Create a sketch that includes (all of these):
 * Emily Zhao -- [blog post](https://emilyzhaoblog.wordpress.com/2019/09/11/icm-week-1/), [self-portrait](https://editor.p5js.org/madebyemily/sketches/FE4SmHUeW) 
 * Rachel Costas -- [blog post](https://www.rachelcostas.com/icm-blog/2019/9/9/week-1), [my portrait](https://editor.p5js.org/rcc428/sketches/8vHUHWAr2) -- password to blog is itpnyu
 * Filmon Abraham -- [Blog Post] (https://filmon.myportfolio.com/blog), [MOOO!] (https://editor.p5js.org/filmonabraham/sketches/Yvhj8iTWS)
-* Sheng Zhoujian [sketch](https://zs1569.wixsite.com/zhoujian-sheng) 
+* Sheng Zhoujian [sketch](https://zs1569.wixsite.com/zhoujian-sheng)
+* Sarah Liriano [Blog Post] (https://sal5014.wixsite.com/itpblogs/post/icm-week-1-drawing-with-code) 
 
 ***
 
