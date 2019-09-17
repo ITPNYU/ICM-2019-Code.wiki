@@ -29,14 +29,14 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    * Is there a way to use the mousePressed function as a play button? Restarting the animation very time I click on it- Sohaila
-   * Maybe you could call the setup function again?
-`
+       * Maybe you could call the setup function again?
+````
 function mousePressed(){
  setup(); 
 }
-`
+```
    * I noticed that writing "print()" in the code could make the print window of the browser pop up. What's the magic behind this? -- Leo  
-   * yes print() with something in it like print("Hey") will bring up print options to print the screen.
+       * yes print() with something in it like print("Hey") will bring up print options to print the screen.
 
 #### Homework Links
 
