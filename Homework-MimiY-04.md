@@ -29,7 +29,7 @@ Create a sketch that includes (all of these):
    * How to change the rate of the draw function ran per second? The eyebrow in my sketch shaked too anxiously after I put a random function into that.Maybe the problem is with the rate of the random function generate a new random number.
    * How can I embed my P5.js sketch into my squarespace blog? - Pippa
    * What does "Script error.(:line 0)"means? It happens when I set up wrong declares. - Wei Kang
-   * How can I make a grid of ellipses disperse in many directions when I move the mouse rather than all moving in unison (as my sketch)?
+   * How can I make a grid of ellipses disperse in many directions when I move the mouse rather than all moving in unison (as my sketch)? - Lizzy
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
