@@ -30,7 +30,7 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
    * Is there a way to use the mousePressed function as a play button? Restarting the animation very time I click on it- Sohaila
        * Maybe you could call the setup function again?
-````
+```
 function mousePressed(){
  setup(); 
 }
