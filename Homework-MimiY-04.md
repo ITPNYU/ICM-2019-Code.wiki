@@ -42,7 +42,7 @@ Create a sketch that includes (all of these):
 (https://www.pippakelmenson.com/icm/2019/9/18/new)
    * Wei Kang -- [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/zhHXrByRo) [blog](https://www.lizzy-chiappini.com/icm/n48ykpcmvt5g4ttco1iia1dri9znnt)
-* [Julia](Julia - https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4)
+* [Julia](https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4)
 
 ***
 
