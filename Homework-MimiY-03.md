@@ -32,7 +32,7 @@ Create a sketch that includes (all of these):
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
    * sydney meyers -- [blog post](https://www.sydneymeyers.works/computational-media/2019/9/16/week-2-1), [pixel portrait week 2](https://editor.p5js.org/meyerss/sketches/P3qsiZlTt)
    * Ben Moll -- [week 2 blog](https://wp.nyu.edu/benjaminmoll/week-2-sketch-redux/)([week 2 sketch](https://editor.p5js.org/benjamin-moll/sketches/YryKs73-b))
-   * Nok Jangkamolkulchai -- [blog post](url to blog), [week 2 portrait](https://editor.p5js.org/nj1144/sketches/GUZqtXs8f)
+   * Nok Jangkamolkulchai -- [blog post](https://nakamolj.wixsite.com/nokj/post/week-2), [week 2 portrait](https://editor.p5js.org/nj1144/sketches/GUZqtXs8f)
    * Mingxi Xu - [illust](https://editor.p5js.org/moremoreismore/sketches/BtO9BxvKC)
 * Gil Sperling [blog post](http://www.gilsperling.com/animating-in-code/), [animated portrait](https://editor.p5js.org/gsper/sketches/0ZsygnClS)
 
