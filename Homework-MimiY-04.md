@@ -40,6 +40,7 @@ Create a sketch that includes (all of these):
    * Pippa -- [sketch](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [blog post]
 (https://www.pippakelmenson.com/icm/2019/9/18/new)
    * Wei Kang -- [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
+   * Lizzy -- [skethc](https://editor.p5js.org/etc319/sketches/zhHXrByRo)
 
 ***
 
