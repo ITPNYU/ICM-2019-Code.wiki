@@ -30,9 +30,11 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
    * Is there a way to use the mousePressed function as a play button? Restarting the animation very time I click on it- Sohaila
    ** Maybe you could call the setup function again?
-`function mousePressed(){
+`
+function mousePressed(){
  setup(); 
-}`
+}
+`
    * I noticed that writing "print()" in the code could make the print window of the browser pop up. What's the magic behind this? -- Leo  
    ** yes print() with something in it like print("Hey") will bring up print options to print the screen.
 
@@ -50,6 +52,33 @@ Create a sketch that includes (all of these):
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](https://editor.p5js.org/rw1693/sketches/VxwpGZfcx) -- any other comments
+
+
+
+## Week 3
+* RESOURCES FROM CLASS:
+   * Bouncing Ball
+   * Hover Effect
+   * Toggle Panel
+   * Dynamic Drawing
+   * Rotation
+   * Bezier
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zqgjJCKSF6Sy4XydP1ULh2Nojhggx9XATWcQe2IG4Xc/edit#heading=h.gjdgxs)
+
+* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+#### Questions ([example questions](Example-Questions))
+   * Your questions here.
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
 
 ## Week 1
 * RESOURCES FROM CLASS:
