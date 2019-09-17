@@ -35,6 +35,7 @@ Create a sketch that includes (all of these):
    * Nok Jangkamolkulchai -- [blog post](https://nakamolj.wixsite.com/nokj/post/week-2), [week 2 portrait](https://editor.p5js.org/nj1144/sketches/GUZqtXs8f)
    * Mingxi Xu - [illust](https://editor.p5js.org/moremoreismore/sketches/BtO9BxvKC)
 * Gil Sperling [blog post](http://www.gilsperling.com/animating-in-code/), [animated portrait](https://editor.p5js.org/gsper/sketches/0ZsygnClS)
+*Tina Rungsawang - [blog post], [week 2 portrait](https://editor.p5js.org/faslesugar/sketches/7yH78X9Y3)
 
 
 
