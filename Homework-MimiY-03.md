@@ -33,6 +33,7 @@ Create a sketch that includes (all of these):
    * Ben Moll -- [week 2 blog](https://wp.nyu.edu/benjaminmoll/week-2-sketch-redux/)([week 2 sketch](https://editor.p5js.org/benjamin-moll/sketches/YryKs73-b))
    * Nok Jangkamolkulchai -- [blog post](url to blog), [week 2 portrait](https://editor.p5js.org/nj1144/sketches/GUZqtXs8f)
    * Mingxi Xu - [illust](https://editor.p5js.org/moremoreismore/sketches/BtO9BxvKC)
+* Gil Sperling [blog post](http://www.gilsperling.com/animating-in-code/), [animated portrait](https://editor.p5js.org/gsper/sketches/0ZsygnClS)
 
 
 
