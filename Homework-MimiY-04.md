@@ -34,7 +34,7 @@ Create a sketch that includes (all of these):
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
    * Lulu -- [work post](https://wp.nyu.edu/jiaolyulu/2019/09/12/icm-week2/)
-   * Wen -- [blog post](https://www.kuanwenchen.com/icm/week2-make-it-move),[work post](https://editor.p5js.org/wenchen1114/sketches/JRPhDLJ-q)
+   * Wen -- [blog post](https://www.kuanwenchen.com/icm/week2-make-it-move), [work post](https://editor.p5js.org/wenchen1114/sketches/JRPhDLJ-q)
    * Dina -- [work post](https://editor.p5js.org/dinakhalil1/sketches/jXBBu7Q4o)
    * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/zXJNJe2bV)
    * Tianjun--[sketch](https://editor.p5js.org/Tianjun7777777/sketches/zyCkYqJzk)
