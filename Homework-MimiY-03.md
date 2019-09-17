@@ -27,6 +27,7 @@ Create a sketch that includes (all of these):
    * Emily -- Can you group multiple shapes together?
    * Sydney -- Is it possible to use noLoop() on a single shape? If not, how does a specific shape inherit a random color without flashing all the different color options?
 * Gil - When applying random to colors, it seems like the same colors repeat themselves. Are there better ways to generate randomality?
+* How to apply one function to multiple elements together?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -36,6 +37,7 @@ Create a sketch that includes (all of these):
    * Mingxi Xu - [illust](https://editor.p5js.org/moremoreismore/sketches/BtO9BxvKC)
 * Gil Sperling [blog post](http://www.gilsperling.com/animating-in-code/), [animated portrait](https://editor.p5js.org/gsper/sketches/0ZsygnClS)
 * Tina Rungsawang - [blog post], [week 2 portrait](https://editor.p5js.org/faslesugar/sketches/7yH78X9Y3)
+* Shannel Doshi - [blog post](https://wp.nyu.edu/shanneldoshi/dairo-in-motion/), [portrait week 2](https://editor.p5js.org/Shanneldoshi-NYU/sketches/N-rmo_CpG)
 
 
 
