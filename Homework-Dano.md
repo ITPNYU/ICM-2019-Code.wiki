@@ -75,7 +75,7 @@ function mousePressed(){
 
 #### Try Pair Programming 
 
-    * Boo Song Kevin Lee
+    * Boo Song -- Kevin Lee
     * Sohaila Mosbeh -- Monni Qian 
     * Leo Ouyang -- Hanyi Zhang 
     * Nicole Ginelli -- Caren Ye 
