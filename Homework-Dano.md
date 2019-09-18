@@ -67,7 +67,9 @@ function mousePressed(){
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Try to arrange to work for one-half hour, shoulder to shoulder with the partner listed below. You can continue to work together and post together or break off and complete the assignment individually. 
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+   * Have an interface element control the visual design or behavior of other elements in your sketch.
+OR
+Make an algorithmic drawing. (One example is 10 PRINT, see also: my version of 10PRINT example). Make your interface element control the appearance or behavior of the algorithmic design.
 
 * READ / WATCH
    * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
