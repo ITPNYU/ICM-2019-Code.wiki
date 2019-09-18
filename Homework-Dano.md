@@ -67,6 +67,7 @@ function mousePressed(){
    * Have an interface element control the visual design or behavior of other elements in your sketch.
 OR
 Make an algorithmic drawing. (One example is 10 PRINT, see also: my version of 10PRINT example). Make your interface element control the appearance or behavior of the algorithmic design.
+OR Do anything that pleases you that has both variables and if statements.
 
 * READ / WATCH
    * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
