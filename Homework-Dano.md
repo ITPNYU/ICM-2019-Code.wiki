@@ -46,7 +46,7 @@ function mousePressed(){
 * Monni Qian -- [Week 2](https://xinyueq.wordpress.com/portfolio/week-2-varibles/), [Kent's Live Show](https://editor.p5js.org/monniqian/sketches/MgoGslKRD)
 * Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Hanyi Zhang -- [Blog Week2](https://www.hanyizhang.com/itp-blog), [Smile Week 2](https://editor.p5js.org/Hanyi/sketches/oyC1Iu_C9)
-* Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Nicole Ginelli -- [Week 2](https://www.notion.so/nicoleginelli/Class-2-b9e498076f864d0a8d1cfed6db340deb), [color painter]https://editor.p5js.org/nginelli/sketches/kAkrBxzWg)
 * Caren Ye -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Sherry Liu -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
