@@ -49,7 +49,7 @@ function mousePressed(){
 * Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Caren Ye -- [Week2-animation](https://www.carenwenqingye.com/post/week2-animation), [color dynamics](https://editor.p5js.org/caren.y/sketches/ebydp4K4z) -- any other comments
 * Sherry Liu -- [Week22](https://sherryliulxy.wixsite.com/itp2019/week-2-flying-in-the-sky), [Flying in the sky](https://editor.p5js.org/sherryliulxy/sketches/7auZZgTzP) -- any other comments
-* Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Fanyi Pan -- [Week2:In and out of control](https://fanyipan.wordpress.com/2019/09/18/week-2-in-and-out-of-control/), [In and out of control](https://editor.p5js.org/pan-code/sketches/ra_j6NYLb) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](https://editor.p5js.org/rw1693/sketches/VxwpGZfcx) -- any other comments
 
