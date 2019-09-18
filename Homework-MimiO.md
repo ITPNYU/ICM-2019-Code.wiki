@@ -99,6 +99,6 @@ Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWI
 - Chapter 4.5-4.13 of Getting Started with p5.js book | Ebook (free with NYU Library login) | Code
 - Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
-**Note 1**: If you want to learn how to use p5.js out of the browser (aka what I was doing at the end of class), watch [this](https://www.youtube.com/watch?v=UCHzlUiDD10) video. This is not mandatory, and is just helpful for those of you who want more flexibility with saving sketches on your own local machine! Do not worry about this if it seems confusing. 
+**Note 1**: If you want to learn how to use p5.js out of the browser (aka what I was doing at the end of class), watch [this](https://www.youtube.com/watch?v=UCHzlUiDD10) video. This is not mandatory, do not worry about it if it seems confusing. 
 
 **Note 2:** This is the week where things begin to get complicated, and concepts start to build up on each other. Try to use things you've learned from the previous weeks: use variables wherever you can, when you want interaction and animation think in terms of incrementation (x++, x+=, x*=), and remember that conditionals are powerful because they allow us to perform different computations or actions depending on whether a condition evaluates to true or false.   
