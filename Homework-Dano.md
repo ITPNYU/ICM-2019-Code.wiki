@@ -73,6 +73,15 @@ function mousePressed(){
    * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
+#### Try Pair Programming 
+
+    * Boo Song Kevin Lee
+    * Sohaila Mosbeh -- Monni Qian 
+    * Leo Ouyang -- Hanyi Zhang 
+    * Nicole Ginelli -- Caren Ye 
+    * Sherry Liu --  Fanyi Pan 
+    * Hyunseo Lee ---Ruiqi Wang 
+
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
  
