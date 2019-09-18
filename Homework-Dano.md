@@ -43,11 +43,11 @@ function mousePressed(){
 * Nicole Ginelli -- [Week 2](https://www.notion.so/nicoleginelli/Class-2-b9e498076f864d0a8d1cfed6db340deb), [color painter](https://editor.p5js.org/nginelli/sketches/kAkrBxzWg)
 * Monni Qian -- [Week 2](https://xinyueq.wordpress.com/portfolio/week-2-varibles/), [Kent's Live Show](https://editor.p5js.org/monniqian/sketches/MgoGslKRD)
 * Sohaila Mosbeh -- [Try,trip and try again](https://www.sohailamosbeh.com/post/try-trip-and-try-again), [Trip](https://editor.p5js.org/soh-bot/sketches/49OkhYBWD) 
+* Caren Ye -- [Week2-animation](https://www.carenwenqingye.com/post/week2-animation), [color dynamics](https://editor.p5js.org/caren.y/sketches/ebydp4K4z) -- any other comments
 * Hanyi Zhang -- [Blog Week2](https://www.hanyizhang.com/itp-blog), [Smile Week 2](https://editor.p5js.org/Hanyi/sketches/oyC1Iu_C9)
 * Boo Song --[accidental](https://www.chunsongdesign.com/week02icm), [play with random mess](https://editor.p5js.org/boosong/sketches/ywdecZwyv) 
 * Kevin Lee -- [LOGOmation](https://wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
-* Caren Ye -- [Week2-animation](https://www.carenwenqingye.com/post/week2-animation), [color dynamics](https://editor.p5js.org/caren.y/sketches/ebydp4K4z) -- any other comments
 * Sherry Liu -- [Week22](https://sherryliulxy.wixsite.com/itp2019/week-2-flying-in-the-sky), [Flying in the sky](https://editor.p5js.org/sherryliulxy/sketches/7auZZgTzP) -- any other comments
 * Fanyi Pan -- [Week2:In and out of control](https://fanyipan.wordpress.com/2019/09/18/week-2-in-and-out-of-control/), [In and out of control](https://editor.p5js.org/pan-code/sketches/ra_j6NYLb) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
