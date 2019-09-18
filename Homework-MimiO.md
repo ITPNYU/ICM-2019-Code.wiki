@@ -74,4 +74,31 @@ Getting Started with p5.js:
 - Read Chapters 5 (Response).
 - If you're interested in rotation and translation, read Chapter 6 on Translate, Rotate and Scale. This is optional! 
 
+Review
 
+## Week 3
+[Week 3 curriculum outline](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/03_interaction.md) with links to tutorials, videos and examples.
+Mimi's examples in week 3 on p5
+
+### Assignment
+
+In general this week, you should work with rule-based animation (with conditionals), motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs as below. Can you divide an idea into two parts and combine those parts? (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+
+- Try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Later we'll look at how this compare to interface elements we'll get for free from the browser. 
+  - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+- OR
+- Continue the algorithmic design you began in class.   (One example is 10 PRINT, see: 10PRINT example). Make your interface element control the appearance or behavior of the algorithmic design.
+- When working in teams, both partners must contribute. I recommend pair programming, just like we have done in class. Sit next to each other at one keyboard and take turns coding while looking over each other's shoulder.
+
+### Read and watch for next week
+
+Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
+
+- [Videos 5.1–5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
+
+- Chapter 4.5-4.13 of Getting Started with p5.js book | Ebook (free with NYU Library login) | Code
+- Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+**Note 1**: If you want to learn how to use p5.js out of the browser (aka what I was doing at the end of class), watch [this](https://www.youtube.com/watch?v=UCHzlUiDD10) video. This is not mandatory, and is just helpful for those of you who want more flexibility with saving sketches on your own local machine! Do not worry about this if it seems confusing. 
+
+**Note 2:** This is the week where things begin to get complicated, and concepts start to build up on each other. Try to use things you've learned from the previous weeks: use variables wherever you can, when you want interaction and animation think in terms of incrementation (x++, x+=, x*=), and remember that conditionals are powerful because they allow us to perform different computations or actions depending on whether a condition evaluates to true or false.   
