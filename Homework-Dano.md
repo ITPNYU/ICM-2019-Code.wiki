@@ -58,11 +58,8 @@ function mousePressed(){
 ## Week 3
 * RESOURCES FROM CLASS:
    * Bouncing Ball
-   * Hover Effect
-   * Toggle Panel
-   * Dynamic Drawing
-   * Rotation
-   * Bezier
+   * Intersection
+
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zqgjJCKSF6Sy4XydP1ULh2Nojhggx9XATWcQe2IG4Xc/edit#heading=h.gjdgxs)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Try to arrange to work for one-half hour, shoulder to shoulder with the partner listed below. You can continue to work together and post together or break off and complete the assignment individually. 
