@@ -43,7 +43,8 @@ function mousePressed(){
 * Boo Song --[accidental](https://www.chunsongdesign.com/week02icmg), [play with random mess](https://editor.p5js.org/boosong/sketches/ywdecZwyv) 
 * Kevin Lee -- [LOGOmation](wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Sohaila Mosbeh -- [Try,trip and try again](https://www.sohailamosbeh.com/post/try-trip-and-try-again), [Trip](https://editor.p5js.org/soh-bot/sketches/49OkhYBWD) -- any other comments
-* Money Qian -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Monni Qian -- [blog post](url to blog), [Kent Would You Like To Speak Sth 
+](https://editor.p5js.org/monniqian/sketches/MgoGslKRD) -- any other comments
 * Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Hanyi Zhang -- [Blog Week2](https://www.hanyizhang.com/itp-blog), [Smile Week 2](https://editor.p5js.org/Hanyi/sketches/oyC1Iu_C9)
 * Nicole Ginelli -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
