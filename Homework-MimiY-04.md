@@ -46,7 +46,7 @@ Create a sketch that includes (all of these):
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/zhHXrByRo) [blog](https://www.lizzy-chiappini.com/icm/n48ykpcmvt5g4ttco1iia1dri9znnt)
 * [Julia](https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4)
  * Beste -- [blog](https://www.bestesaylar.com/icm-blog/2019/9/17/animating-sketch-with-p5js),[sketch](https://editor.p5js.org/bestesaylar/sketches/Fw3zPf9R5)
-* Cy Statham -- [sketch](https://editor.p5js.org/cyberwitch666/sketches/xOj9oExM-), [blog post](https://cyberwitch666.wordpress.com/2019/09/17/computation-and-me/)
+* Cy Statham -- [sketch](https://editor.p5js.org/cyberwitch666/sketches/ui-ZFnS45), [blog post](https://cyberwitch666.wordpress.com/2019/09/17/computation-and-me/)
 * Nikhil Kumar - [sketch](https://editor.p5js.org/nkumar23/sketches/TrnlhCYwT), [blog](https://nikhilkumar.media/blog/2019/9/17/variables)
 * Christina Dacanay - [sketch](https://editor.p5js.org/cdacanay/sketches/1e5CUMzLu), [blog](http://www.cdacanay.com/itp-blog)
 * Jake Sherwood - [sketch](https://editor.p5js.org/lucidprojects/sketches/EFocZmCyz), [blog](https://jakesherwood.com/blog/icm/harry-the-alien/)
