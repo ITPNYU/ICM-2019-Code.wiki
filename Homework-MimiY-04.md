@@ -42,7 +42,7 @@ Create a sketch that includes (all of these):
    * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/zXJNJe2bV)
    * Tianjun--[sketch](https://editor.p5js.org/Tianjun7777777/sketches/zyCkYqJzk)
    * Pippa -- [sketch](https://editor.p5js.org/prk247/sketches/PSyn-o7fm), [blog post](https://www.pippakelmenson.com/icm/2019/9/18/new)
-   * Wei Kang -- [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-)
+   * Wei Kang -- [sketch_week2](https://editor.p5js.org/veronicakang059/embed/6AVH0o5j-),[blog](https://wp.nyu.edu/weikang/imc_week2_conclusion/)
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/zhHXrByRo) [blog](https://www.lizzy-chiappini.com/icm/n48ykpcmvt5g4ttco1iia1dri9znnt)
 * [Julia](https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4)
  * Beste -- [blog](https://www.bestesaylar.com/icm-blog/2019/9/17/animating-sketch-with-p5js),[sketch](https://editor.p5js.org/bestesaylar/sketches/Fw3zPf9R5)
