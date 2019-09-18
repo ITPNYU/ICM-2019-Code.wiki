@@ -30,6 +30,7 @@ Create a sketch that includes (all of these):
    * How can I embed my P5.js sketch into my squarespace blog? - Pippa
    * What does "Script error.(:line 0)"means? It happens when I set up wrong declares. - Wei Kang
    * How can I make a grid of ellipses disperse in many directions when I move the mouse rather than all moving in unison (as my sketch)? - Lizzy
+* Is it possible to initialize variables at the same time? (for example, x, y, i = 0) - Christina
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
