@@ -74,9 +74,9 @@ Getting Started with p5.js:
 - Read Chapters 5 (Response).
 - If you're interested in rotation and translation, read Chapter 6 on Translate, Rotate and Scale. This is optional! 
 
-Review
 
 ## Week 3
+### Resources
 [Week 3 curriculum outline](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/03_interaction.md) with links to tutorials, videos and examples.
 Mimi's examples in week 3 on p5
 
@@ -87,7 +87,7 @@ In general this week, you should work with rule-based animation (with conditiona
 - Try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Later we'll look at how this compare to interface elements we'll get for free from the browser. 
   - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 - OR
-- Continue the algorithmic design you began in class.   (One example is 10 PRINT, see: 10PRINT example). Make your interface element control the appearance or behavior of the algorithmic design.
+- Make an algorithmic drawing.   (One example is [10 PRINT](https://editor.p5js.org/projects/rkHKL962), see also: [my version of 10PRINT example](https://editor.p5js.org/mimimimimi/sketches/o2ag4Snbw)). Make your interface element control the appearance or behavior of the algorithmic design.
 - When working in teams, both partners must contribute. I recommend pair programming, just like we have done in class. Sit next to each other at one keyboard and take turns coding while looking over each other's shoulder.
 
 ### Read and watch for next week
