@@ -42,6 +42,7 @@ Create a sketch that includes (all of these):
 * Benben Fan -- [blog](https://benbenfan.squarespace.com/week-2-sketch/week-2-sketch-2),[portrait](https://editor.p5js.org/bf1327/sketches/ySig4F12_)
 * Zhoujian Sheng - [sketch](https://editor.p5js.org/zjsheng0502/sketches/bRal_L9Rm)
 * Pablo Mahave [Disco Mickey](https://editor.p5js.org/pablomahave/sketches/enS8P2-vn)
+* Rachel Costas - [blog](https://www.rachelcostas.com/icm-blog/2019/9/9/week2-byr99), [portrait](https://editor.p5js.org/rcc428/sketches/axvTLhm7M)
 
 
 
