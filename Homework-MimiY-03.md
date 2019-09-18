@@ -38,7 +38,7 @@ Create a sketch that includes (all of these):
 * Gil Sperling [blog post](http://www.gilsperling.com/animating-in-code/), [animated portrait](https://editor.p5js.org/gsper/sketches/0ZsygnClS)
 * Tina Rungsawang - [blog post](https://tina.pizza/itp/dynamic-portrait), [week 2 portrait](https://editor.p5js.org/faslesugar/sketches/7yH78X9Y3)
 * Shannel Doshi - [blog post](https://wp.nyu.edu/shanneldoshi/dairo-in-motion/), [portrait week 2](https://editor.p5js.org/Shanneldoshi-NYU/sketches/N-rmo_CpG)
-* Benben Fan -- [blog](https://benbenfan.squarespace.com/week-2-sketch/week-2-sketch-2)[portrait](https://editor.p5js.org/bf1327/sketches/ySig4F12_)
+* Benben Fan -- [blog](https://benbenfan.squarespace.com/week-2-sketch/week-2-sketch-2),[portrait](https://editor.p5js.org/bf1327/sketches/ySig4F12_)
 
 
 
