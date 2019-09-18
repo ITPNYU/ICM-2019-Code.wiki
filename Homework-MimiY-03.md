@@ -40,6 +40,7 @@ Create a sketch that includes (all of these):
 * Shannel Doshi - [blog post](https://wp.nyu.edu/shanneldoshi/dairo-in-motion/), [portrait week 2](https://editor.p5js.org/Shanneldoshi-NYU/sketches/N-rmo_CpG)
 * Benben Fan -- [blog](https://benbenfan.squarespace.com/week-2-sketch/week-2-sketch-2),[portrait](https://editor.p5js.org/bf1327/sketches/ySig4F12_)
 * Zhoujian Sheng - [sketch](https://editor.p5js.org/zjsheng0502/sketches/bRal_L9Rm)
+* Pablo Mahave [Disco Mickey](https://editor.p5js.org/pablomahave/sketches/enS8P2-vn)
 
 
 
