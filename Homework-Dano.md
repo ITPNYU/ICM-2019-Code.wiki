@@ -50,7 +50,7 @@ function mousePressed(){
 * Kevin Lee -- [LOGOmation](https://wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Fanyi Pan -- [Week2:In and out of control](https://fanyipan.wordpress.com/2019/09/18/week-2-in-and-out-of-control/), [In and out of control](https://editor.p5js.org/pan-code/sketches/ra_j6NYLb) -- any other comments
-* Hyunseo Lee -- [blog post](url to blog), [starrynight](https://editor.p5js.org/hyunseo100/sketches/Pd7YkeKuS) -- any other comments
+* Hyunseo Lee -- [Week02](https://wordpress.com/block-editor/post/hyunseo100.wordpress.com/108), [starrynight](https://editor.p5js.org/hyunseo100/sketches/Pd7YkeKuS) -- any other comments
 * Ruiqi Wang -- [Week 02](https://www.ruiqi.work/itp), [Space](https://editor.p5js.org/rw1693/sketches/VxwpGZfcx) -- any other comments
 
 
