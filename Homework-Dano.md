@@ -36,7 +36,7 @@ function mousePressed(){
 }
 ```
    * I noticed that writing "print()" in the code could make the print window of the browser pop up. What's the magic behind this? -- Leo  
-       * yes print() without something in it like print("Hey") will bring up print options to print the screen.
+       * yes print() without something in it like print("Hey") will bring up print options to print the screen.  Some people prefer the native javascript console.log("hey") to the simplified p5 print().
 
 #### Homework Links
 
