@@ -48,7 +48,7 @@ function mousePressed(){
 * Kevin Lee -- [LOGOmation](https://wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Caren Ye -- [Week2-animation](https://www.carenwenqingye.com/post/week2-animation), [color dynamics](https://editor.p5js.org/caren.y/sketches/ebydp4K4z) -- any other comments
-* Sherry Liu -- [Week22](https://sherryliulxy.wixsite.com/itp2019/week-2-flying-in-the-sky), [Fly in the sky](https://editor.p5js.org/sherryliulxy/sketches/7auZZgTzP) -- any other comments
+* Sherry Liu -- [Week22](https://sherryliulxy.wixsite.com/itp2019/week-2-flying-in-the-sky), [Flying in the sky](https://editor.p5js.org/sherryliulxy/sketches/7auZZgTzP) -- any other comments
 * Fanyi Pan -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Hyunseo Lee -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Ruiqi Wang -- [blog post](url to blog), [zoog](https://editor.p5js.org/rw1693/sketches/VxwpGZfcx) -- any other comments
