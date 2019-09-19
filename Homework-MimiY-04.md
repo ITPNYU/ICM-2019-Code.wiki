@@ -1,3 +1,26 @@
+## Week 3
+* RESOURCES FROM CLASS:
+   * [Reverse Engineering Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/n3uYKDJFM)
+   * [Invisible Rectangle](https://editor.p5js.org/icm4.0/sketches/y6OJRnIwo)
+   * [3 Columns](https://editor.p5js.org/icm4.0/sketches/f7Jtt_ckJ)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1Guj131uH5DRrZHuKxFiMctWcR5_NO_GIvVy4TIvv_UQ/edit?usp=sharing)
+
+* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+#### Questions ([example questions](Example-Questions))
+   * Your questions here.
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
+
 ## Week 2
 
 * LINKS FROM CLASS:
@@ -116,23 +139,3 @@ Create a sketch that includes (all of these):
 
 ***
 
-## Week 3
-* RESOURCES FROM CLASS:
-   * [Reverse Engineering Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/n3uYKDJFM)
-   * [Invisible Rectangle](https://editor.p5js.org/icm4.0/sketches/y6OJRnIwo)
-   * [3 Columns](https://editor.p5js.org/icm4.0/sketches/f7Jtt_ckJ)
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1Guj131uH5DRrZHuKxFiMctWcR5_NO_GIvVy4TIvv_UQ/edit?usp=sharing)
-
-* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
-   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
-
-* READ / WATCH
-   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
-
-#### Questions ([example questions](Example-Questions))
-   * Your questions here.
- 
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
