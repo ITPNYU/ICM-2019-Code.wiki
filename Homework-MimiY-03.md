@@ -4,7 +4,7 @@
    * [Reverse Engineering Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/n3uYKDJFM)
    * [Invisible Rectangle](https://editor.p5js.org/icm4.0/sketches/y6OJRnIwo)
    * [3 Columns](https://editor.p5js.org/icm4.0/sketches/f7Jtt_ckJ)
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1Guj131uH5DRrZHuKxFiMctWcR5_NO_GIvVy4TIvv_UQ/edit?usp=sharing)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1-BHcjkxzN_y1jto_bNmh8G1X_dlF7Zu-L33hIiDfiqc/edit?usp=sharing)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
