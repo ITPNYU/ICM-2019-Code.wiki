@@ -13,6 +13,33 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
+## Week 3
+* RESOURCES FROM CLASS:
+   * [Using map() with color and rotation](https://editor.p5js.org/cassie/sketches/diDwAmMv0)
+   * [One Press Button](https://editor.p5js.org/cassie/sketches/E6UXvwUts)
+   * [mouseIsPressed Button](https://editor.p5js.org/cassie/sketches/wAIXzHevZ)
+   * [Left-Right Mouse Color](https://editor.p5js.org/cassie/sketches/zjyphTL1p)
+   * [frameCount Timing](https://editor.p5js.org/cassie/sketches/bAVFFPy8a)
+   * [mouseIsPressed Button with Bounds](https://editor.p5js.org/cassie/sketches/OV6EolbS8)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1s31JBlhR1Zwpu4cCoKThef3hv2eZ5CLHPiFW1VY9Uhg/edit)
+
+* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch
+   * **GROUPS**
+      * Ashwita and Sam
+      * Patrick and Jan
+      * Will and Neta
+      * Cy and Douglas
+      * Erkin and Lanni
+      * Ruixuan, Fernando, and Name (Atchareeya)
+
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+***
 
 ## Week 2
 
@@ -77,23 +104,3 @@ Create a sketch that includes (all of these):
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-***
-
-## Week 3
-* RESOURCES FROM CLASS:
-   * Bouncing Ball
-   * Hover Effect
-   * Toggle Panel
-   * Dynamic Drawing
-   * Rotation
-   * Bezier
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1s31JBlhR1Zwpu4cCoKThef3hv2eZ5CLHPiFW1VY9Uhg/edit)
-
-* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
-   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
-
-* READ / WATCH
-   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
