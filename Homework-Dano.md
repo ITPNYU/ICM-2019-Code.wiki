@@ -2,7 +2,9 @@
 ## Week 3
 * RESOURCES FROM CLASS:
    * [Bouncing Ball with Paddle](https://editor.p5js.org/dano/sketches/wjo-sTm-W)
-   * Intersection
+   * [A Star a Second](https://editor.p5js.org/dano/sketches/2lff2pUsE)
+   * Flag Variable
+   * For Loop
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1IoaINe_PLIpepVdF3mnVCjzx_OSXhMN0irbrHhj-fik/edit)
 
