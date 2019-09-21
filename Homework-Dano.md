@@ -1,9 +1,9 @@
 
 ## Week 3
 * RESOURCES FROM CLASS:
-   * [Bouncing Ball with Paddle](https://editor.p5js.org/dano/sketches/wjo-sTm-W)
-   * [A Star a Second](https://editor.p5js.org/dano/sketches/2lff2pUsE)
-   * [For Loop and Constant and Flag Variable](https://editor.p5js.org/dano/sketches/vJT5hkjwX)
+   * [Bouncing Ball with Paddle and a bunch of constants](https://editor.p5js.org/dano/sketches/wjo-sTm-W)
+   * [A Star a Second, millis and variable to keep track of time](https://editor.p5js.org/dano/sketches/2lff2pUsE)
+   * [Three Card Monty, For Loop and Constant and Flag Variable](https://editor.p5js.org/dano/sketches/vJT5hkjwX)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1IoaINe_PLIpepVdF3mnVCjzx_OSXhMN0irbrHhj-fik/edit)
 
