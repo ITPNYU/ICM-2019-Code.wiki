@@ -18,8 +18,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
-***
+   * Julia & Lu - [https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4](Sketch with rollovers and buttons)
 
 ## Week 2
 
