@@ -69,7 +69,7 @@ Create a sketch that includes (all of these):
 * Rachel Costas - [blog](https://www.rachelcostas.com/icm-blog/2019/9/9/week2-byr99), [portrait](https://editor.p5js.org/rcc428/sketches/axvTLhm7M)-- password to blog is itpnyu
 * Filmon Abraham - [sketch](https://editor.p5js.org/filmonabraham/sketches/Yvhj8iTWS)
 * Emily Zhao - [blog](https://emilyzhaoblog.wordpress.com/2019/09/18/02-animation/), [sketch](https://editor.p5js.org/madebyemily/sketches/CORoNBmc9)
-
+* Sarah Liriano - https://sal5014.wixsite.com/itpblogs/post/icm-week-2
 
 
 
