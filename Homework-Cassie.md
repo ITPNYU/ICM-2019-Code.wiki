@@ -21,7 +21,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    * [Left-Right Mouse Color](https://editor.p5js.org/cassie/sketches/zjyphTL1p)
    * [frameCount Timing](https://editor.p5js.org/cassie/sketches/bAVFFPy8a)
    * [mouseIsPressed Button with Bounds](https://editor.p5js.org/cassie/sketches/OV6EolbS8)
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1s31JBlhR1Zwpu4cCoKThef3hv2eZ5CLHPiFW1VY9Uhg/edit)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1s31JBlhR1Zwpu4cCoKThef3hv2eZ5CLHPiFW1VY9Uhg/edit?usp=sharing)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. 
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
