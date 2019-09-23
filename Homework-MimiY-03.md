@@ -143,7 +143,7 @@ Create a sketch that includes (all of these):
 
 ***
 
-## Week 3
+## Week 4
 * RESOURCES FROM CLASS:
 * TEST YOURSELF: Complete [Quiz 4](https://docs.google.com/document/d/1SemBVD3GRYnRdtwHPfIdlSbu-x9J3Fb_qCqXRv8n3uA/edit?usp=sharing)
 
