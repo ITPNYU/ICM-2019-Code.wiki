@@ -20,6 +20,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Julia & Lu - [Sketch with rollovers and buttons](https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4)
    * Lizzy & Wen - [Click and Button](https://editor.p5js.org/wenchen1114/sketches/6yeGa_jvh)
+* Christina & Dina - [Sketch](https://editor.p5js.org/cdacanay/sketches/W1fi5sjSu)
 
 ## Week 2
 
