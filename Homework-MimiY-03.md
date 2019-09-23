@@ -19,6 +19,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Mingxi, Nok -- [The bird](https://editor.p5js.org/moremoreismore/sketches/Qj7KMXZ4x)
 
 ***
 
