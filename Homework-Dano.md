@@ -38,7 +38,7 @@ OR Do anything that pleases you that has both variables and if statements (and m
 * Caren Ye -- [[Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Boo Song --[Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Kevin Lee -- [Title of Blog Post](Link to Blog Post), [RESCUE WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
+* Kevin Lee -- [Title of Blog Post](Link to Blog Post), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
 * Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
