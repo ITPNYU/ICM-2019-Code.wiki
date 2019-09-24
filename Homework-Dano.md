@@ -39,7 +39,7 @@ OR Do anything that pleases you that has both variables and if statements (and m
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Boo Song --[Title of Blog Post](Link to Blog Post), [spider balloon](https://editor.p5js.org/boosong/sketches/RqeyJSy2k)
 * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
-* Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Leo Ouyang -- [Week 3 – Conditionals](https://leoouyang.com/itp/icm/week3), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
 * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
