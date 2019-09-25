@@ -177,6 +177,16 @@ function mousePressed(){
    * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
+AND MAYBE
+
+## Arrays
+* [7.1 What is an array? - video tutorial](https://www.youtube.com/watch?v=VIQoUghHSxU)
+* [7.2 Arrays and loops - video tutorial](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+* [7.3 Arrays of objects - video tutorial](https://www.youtube.com/watch?v=fBqaA7zRO58)
+* [Extra video tutorial: for...of loop](https://youtu.be/Y8sMnRQYr3c?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [A Snake Following the Mouse - code](https://editor.p5js.org/icm/sketches/BkBsybb5X)
+
+AND MAYBE
 
 * READ / WATCH FOR DOM
    * [8.1: What is HTML? - video tutorial](https://youtu.be/URSH0QpxKo8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
@@ -187,6 +197,7 @@ function mousePressed(){
    * Reference Pages [p5 DOM library reference](https://p5js.org/reference/#/libraries/p5.dom)
    * Book Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
    * [Lot's more about DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+
 
 
 #### Questions ([example questions](Example-Questions))
