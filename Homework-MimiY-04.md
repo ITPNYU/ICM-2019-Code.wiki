@@ -27,6 +27,7 @@
 * Nikhil & Beste - [Sketch 1](https://editor.p5js.org/nkumar23/sketches/yRKhFCi50), [Sketch 2](https://editor.p5js.org/bestesaylar/sketches/dvxpZVtKm), [NK Blog](https://hibiscus-okra-bwzb.squarespace.com/config/pages/5d6978d0fbbeca0001143eb0), [B Blog](https://www.bestesaylar.com/icm-blog)
 * Wei & Jake-[WK blog](https://wp.nyu.edu/weikang/icm_week03_interaction-gamefight-club/), [Jake blog](https://jakesherwood.com/blog/icm/battle-royale/), [sketch](https://editor.p5js.org/undefined/present/1i8GUwZnN)
 * Na & Pippa - [Na's blog](https://nachen.info/2019/09/24/piano/)
+*CY & Tianjun - [https://editor.p5js.org/cyberwitch666/sketches/Stik2Z_7_]
 
 ## Week 2
 
