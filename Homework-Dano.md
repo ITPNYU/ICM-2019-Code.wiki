@@ -58,7 +58,7 @@ function mousePressed(){
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Bamboo Makes Panda Happy!](Link to Sketch)
+* Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Bamboo Makes Panda Happy!](https://editor.p5js.org/rw1693/sketches/UDVmXgWjX)
 
 
 
