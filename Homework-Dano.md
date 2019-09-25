@@ -29,6 +29,22 @@ OR Do anything that pleases you that has both variables and if statements (and m
 
 #### Questions ([example questions](Example-Questions))
    * How to start a new page with clicking a button? Monni.
+   ** Maybe have modes in your draw loop by inventing a mode variable.
+```
+
+let mode = "page1";
+function draw(){
+  if (mode == "page1"){
+     //draw some stuff
+  }else if (mode == "page2"){
+     //draw other page
+  }
+}
+
+function mousePressed(){
+   mode = "page2";
+}
+```
  
 #### Homework Links
 * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
