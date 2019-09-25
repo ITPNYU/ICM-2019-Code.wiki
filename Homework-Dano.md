@@ -49,15 +49,15 @@ function mousePressed(){
 #### Homework Links
 * Nicole Ginelli -- [Week 3](https://editor.p5js.org/nginelli/sketches/6kbm4shUc), [Maze Fail](https://editor.p5js.org/nginelli/sketches/6kbm4shUc)
 * Monni Qian -- [Week 3: Pair Programming](https://xinyueq.wordpress.com/portfolio/week-3-tree/), [Trees with Sohaila](https://editor.p5js.org/monniqian/sketches/0fwu7Pvde)
-* Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Sohaila Mosbeh -- [Tree_W/Monni](https://www.sohailamosbeh.com/post/_drag), [Tree_W/Monni_Group Project](https://editor.p5js.org/soh-bot/sketches/t_09tf680)
 * Caren Ye -- [Week3-bouncing-ball-game](https://www.carenwenqingye.com/post/week3-bouncing-ball-game), [Catch that egg](https://editor.p5js.org/caren.y/sketches/ENdpanNGt)
-* Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Boo Song --[week3](https://www.chunsongdesign.com/week03icm), [charging spider](https://editor.p5js.org/boosong/sketches/RqeyJSy2k)
 * Kevin Lee -- [Week3](https://www.wawastudio.design/computational-media/2019/9/25/week-3), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
 * Leo Ouyang -- [Week 3 – Conditionals](https://leoouyang.com/itp/icm/week3), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
-* Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Hyunseo Lee -- [Week03](https://wordpress.com/block-editor/post/hyunseo100.wordpress.com/122), [Pandalikesbamboo](Link to Sketch)
+* Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 
 
