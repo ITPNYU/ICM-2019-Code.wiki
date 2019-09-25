@@ -47,7 +47,7 @@ function mousePressed(){
 ```
  
 #### Homework Links
-* Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Nicole Ginelli -- [Week 3](https://editor.p5js.org/nginelli/sketches/6kbm4shUc), [Maze Fail](https://editor.p5js.org/nginelli/sketches/6kbm4shUc)
 * Monni Qian -- [Week 3: Pair Programming](https://xinyueq.wordpress.com/portfolio/week-3-tree/), [Trees with Sohaila](https://editor.p5js.org/monniqian/sketches/0fwu7Pvde)
 * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Sohaila Mosbeh -- [Tree_W/Monni](https://www.sohailamosbeh.com/post/_drag), [Tree_W/Monni_Group Project](https://editor.p5js.org/soh-bot/sketches/t_09tf680)
