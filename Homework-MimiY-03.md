@@ -22,7 +22,7 @@
    * Nok, Mingxi -- [The bird](https://editor.p5js.org/moremoreismore/sketches/-i09TNR_5)
    * Ben, Sarah -- [Partner Programming with Sarah Liriano](https://wp.nyu.edu/benjaminmoll/partner-programming-with-sarah-liriano/),["Press me!"](https://editor.p5js.org/benjamin-moll/sketches/Rl4YQchyV)
 * Tina, Sean -- [Tina's Blog Week 03](https://tina.pizza/itp/browser-pong), [Browser PONG](https://editor.p5js.org/faslesugar/sketches/5RqAtMFav)
-* Benben, Gil --  [blog](https://benbenfan.squarespace.com/week-3-sketch/week-3-icm-sketch-with-gil),[ellipses](https://editor.p5js.org/gsper/sketches/mCDG_fUAN)
+* Benben, Gil --  [Benben‘s blog](https://benbenfan.squarespace.com/week-3-sketch/week-3-icm-sketch-with-gil),[ellipses](https://editor.p5js.org/gsper/sketches/mCDG_fUAN)
 * Sydney, Rachel -- [week 3](https://www.sydneymeyers.works/computational-media/2019/9/24/week-3), [sunrise slider](https://editor.p5js.org/meyerss/sketches/iLrcBKf-m)
 ***
 
