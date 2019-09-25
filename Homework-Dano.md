@@ -5,7 +5,7 @@
    * [A Star a Second, millis and variable to keep track of time](https://editor.p5js.org/dano/sketches/2lff2pUsE)
    * [Three Card Monty, For Loop and Constant and Flag Variable](https://editor.p5js.org/dano/sketches/vJT5hkjwX)
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1IoaINe_PLIpepVdF3mnVCjzx_OSXhMN0irbrHhj-fik/edit)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Try to arrange to work for one-half hour, shoulder to shoulder with the partner listed below. You can continue to work together and post together or break off and complete the assignment individually. 
    * Make a Game
