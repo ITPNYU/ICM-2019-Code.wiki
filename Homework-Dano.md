@@ -5,7 +5,7 @@
    * [A Star a Second, millis and variable to keep track of time](https://editor.p5js.org/dano/sketches/2lff2pUsE)
    * [Three Card Monty, For Loop and Constant and Flag Variable](https://editor.p5js.org/dano/sketches/vJT5hkjwX)
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1IoaINe_PLIpepVdF3mnVCjzx_OSXhMN0irbrHhj-fik/edit#heading=h.tlq3p91juy7m)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Try to arrange to work for one-half hour, shoulder to shoulder with the partner listed below. You can continue to work together and post together or break off and complete the assignment individually. 
    * Make a Game
@@ -148,7 +148,7 @@ function mousePressed(){
 
 ## Week 4
 * RESOURCES FROM CLASS:
-* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1IEOsV4fmcgvp44W6zH2NHFJ0H3sP-r4Ojl3hgh5tt8g/edit)
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
 
 * DO: Make something with a lot of repetition, more than you want to hand-code. You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
 
