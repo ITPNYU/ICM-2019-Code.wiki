@@ -171,6 +171,18 @@ function mousePressed(){
 * READ / WATCH
    * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
+   * Maybe look at DOM Stuff
+Basics
+8.1: What is HTML? - video tutorial
+8.2: Creating HTML Elements with JavaScript - video tutorial
+8.4: Handling DOM Events with Callbacks - video tutorial
+8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial
+8.7: The Basics of CSS - video tutorial
+Reference Pages
+p5 DOM library reference
+CSS Reference
+
+
 
 * RUN CODE
    - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
