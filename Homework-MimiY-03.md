@@ -16,6 +16,7 @@
 
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
+* Can you make p5 sketches shareable and editable between 2 people? Can you define the Input/Output of the assignment? - Pippa
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
