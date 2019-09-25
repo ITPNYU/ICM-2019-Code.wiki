@@ -26,7 +26,7 @@
 * Sydney, Rachel -- [week 3](https://www.sydneymeyers.works/computational-media/2019/9/24/week-3), [sunrise slider](https://editor.p5js.org/meyerss/sketches/iLrcBKf-m)
 * Shannel, Sammy -- [Joker's Labyrinth](https://editor.p5js.org/Shanneldoshi-NYU/sketches/LByBdTfW0)
 * Emily, Filmon -- [Into the Spiderverse](https://editor.p5js.org/filmonabraham/sketches/DDm2CUD1_)
-
+* Sarah, Ben -- [Blog Post] (https://sal5014.wixsite.com/itpblogs/post/variables)
 ***
 
 ## Week 2
