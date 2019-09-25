@@ -45,6 +45,7 @@ function mousePressed(){
    mode = "page2";
 }
 ```
+   * How to start a new page when a ball falls off the screen (game over)? Caren
  
 #### Homework Links
 * Nicole Ginelli -- [Week 3](https://editor.p5js.org/nginelli/sketches/6kbm4shUc), [Maze Fail](https://editor.p5js.org/nginelli/sketches/6kbm4shUc)
