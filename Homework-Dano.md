@@ -32,7 +32,7 @@ OR Do anything that pleases you that has both variables and if statements (and m
  
 #### Homework Links
 * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Monni Qian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Monni Qian -- [Week 3: Pair Programming](https://xinyueq.wordpress.com/portfolio/week-3-tree/), [Trees with Sohaila](https://editor.p5js.org/monniqian/sketches/0fwu7Pvde)
 * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Sohaila Mosbeh -- [Tree_W/Monni](https://www.sohailamosbeh.com/post/_drag), [Tree_W/Monni_Group Project](https://editor.p5js.org/soh-bot/sketches/t_09tf680)
 * Caren Ye -- [Week3-bouncing-ball-game](https://www.carenwenqingye.com/post/week3-bouncing-ball-game), [Catch that egg](https://editor.p5js.org/caren.y/sketches/ENdpanNGt)
