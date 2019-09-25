@@ -181,7 +181,6 @@ function mousePressed(){
    * [8.2: Creating HTML Elements with JavaScript - video tutorial](https://youtu.be/lAtoaRz78I4?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
    * [8.4: Handling DOM Events with Callbacks - video tutorial](https://youtu.be/NcCEzzd9BGE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
    * [8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial](https://youtu.be/587qclhguQg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-   * [8.7: The Basics of CSS - video tutorial](https://youtu.be/zGL8q8iQSQw?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
    * [Code for videos](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
    * Reference Pages [p5 DOM library reference](https://p5js.org/reference/#/libraries/p5.dom)
    * Book Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
