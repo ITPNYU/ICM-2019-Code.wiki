@@ -1,4 +1,55 @@
 
+## Week 4
+* RESOURCES FROM CLASS:
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
+
+* DO: 
+   * Think about scaling up your project and scaling down the code.  Can you use repeat loops to turn many lines of code into a few lines.  Can you use function to hide a lot of lines of code into a single function call.  
+   * Try creating some HTML elements.  
+
+* READ / WATCH FOR FUNCTIONS
+   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
+   * Getting Started with p5.js chapters 9-10
+   * [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+   * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* AND MAYBE READ / WATCH FOR ARRAYS
+   * [7.1 What is an array? - video tutorial](https://www.youtube.com/watch?v=VIQoUghHSxU)
+   * [7.2 Arrays and loops - video tutorial](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+   * [7.3 Arrays of objects - video tutorial](https://www.youtube.com/watch?v=fBqaA7zRO58)
+   * [Extra video tutorial: for...of loop](https://youtu.be/Y8sMnRQYr3c?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   * [A Snake Following the Mouse - code](https://editor.p5js.org/icm/sketches/BkBsybb5X)
+
+* AND MAYBE READ / WATCH FOR WEB PAGE (DOM) Elements
+   * [8.1: What is HTML? - video tutorial](https://youtu.be/URSH0QpxKo8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * [8.2: Creating HTML Elements with JavaScript - video tutorial](https://youtu.be/lAtoaRz78I4?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * [8.4: Handling DOM Events with Callbacks - video tutorial](https://youtu.be/NcCEzzd9BGE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * [8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial](https://youtu.be/587qclhguQg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * [Code for videos](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * Reference Pages [p5 DOM library reference](https://p5js.org/reference/#/libraries/p5.dom)
+   * Book Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+   * [Lot's more about DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+
+
+
+#### Questions ([example questions](Example-Questions))
+   * Your questions here.
+ 
+#### Homework Links
+   * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Monni Qian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Caren Ye -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Boo Song --[Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)***
+
 ## Week 3
 * RESOURCES FROM CLASS:
    * [Bouncing Ball with Paddle and a bunch of constants](https://editor.p5js.org/dano/sketches/wjo-sTm-W)
@@ -162,54 +213,3 @@ function mousePressed(){
 * Ruiqi Wang -- [week 01](https://www.ruiqi.work/itp), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
 
 ***
-
-## Week 4
-* RESOURCES FROM CLASS:
-* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
-
-* DO: 
-   * Think about scaling up your project and scaling down the code.  Can you use repeat loops to turn many lines of code into a few lines.  Can you use function to hide a lot of lines of code into a single function call.  
-   * Try creating some HTML elements.  
-
-* READ / WATCH FOR FUNCTIONS
-   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
-   * Getting Started with p5.js chapters 9-10
-   * [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
-   * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
-
-* AND MAYBE READ / WATCH FOR ARRAYS
-   * [7.1 What is an array? - video tutorial](https://www.youtube.com/watch?v=VIQoUghHSxU)
-   * [7.2 Arrays and loops - video tutorial](https://www.youtube.com/watch?v=RXWO3mFuW-I)
-   * [7.3 Arrays of objects - video tutorial](https://www.youtube.com/watch?v=fBqaA7zRO58)
-   * [Extra video tutorial: for...of loop](https://youtu.be/Y8sMnRQYr3c?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-   * [A Snake Following the Mouse - code](https://editor.p5js.org/icm/sketches/BkBsybb5X)
-
-* AND MAYBE READ / WATCH FOR WEB PAGE (DOM) Elements
-   * [8.1: What is HTML? - video tutorial](https://youtu.be/URSH0QpxKo8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-   * [8.2: Creating HTML Elements with JavaScript - video tutorial](https://youtu.be/lAtoaRz78I4?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-   * [8.4: Handling DOM Events with Callbacks - video tutorial](https://youtu.be/NcCEzzd9BGE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-   * [8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial](https://youtu.be/587qclhguQg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-   * [Code for videos](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
-   * Reference Pages [p5 DOM library reference](https://p5js.org/reference/#/libraries/p5.dom)
-   * Book Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
-   * [Lot's more about DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
-
-
-
-#### Questions ([example questions](Example-Questions))
-   * Your questions here.
- 
-#### Homework Links
-   * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Monni Qian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Caren Ye -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Boo Song --[Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
