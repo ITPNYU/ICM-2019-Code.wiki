@@ -24,7 +24,7 @@
 * Tina, Sean -- [Tina's Blog Week 03](https://tina.pizza/itp/browser-pong), [Browser PONG](https://editor.p5js.org/faslesugar/sketches/5RqAtMFav)
 * Benben, Gil --  [Benben‘s blog](https://benbenfan.squarespace.com/week-3-sketch/week-3-icm-sketch-with-gil), [Gil's blog](http://www.gilsperling.com/week-3-shared-interactive-animation/), [ellipses](https://editor.p5js.org/gsper/sketches/mCDG_fUAN)
 * Sydney, Rachel -- [week 3](https://www.sydneymeyers.works/computational-media/2019/9/24/week-3), [sunrise slider](https://editor.p5js.org/meyerss/sketches/iLrcBKf-m)
-*Shannel, Sammy -- [Joker's Labyrinth](https://editor.p5js.org/Shanneldoshi-NYU/sketches/LByBdTfW0)
+* Shannel, Sammy -- [Joker's Labyrinth](https://editor.p5js.org/Shanneldoshi-NYU/sketches/LByBdTfW0)
 
 ***
 
