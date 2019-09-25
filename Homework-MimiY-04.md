@@ -14,7 +14,7 @@
    * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
 #### Questions ([example questions](Example-Questions))
-   * Your questions here.
+   * When I set up a bouncing ball which will change direction when it hits a moving target, the bouncing ball will stop and "shake" for a while and then moves back.Don't know how to stop the "shaking"------Wei
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -22,6 +22,7 @@
    * Lizzy & Wen - [Click and Button](https://editor.p5js.org/wenchen1114/sketches/6yeGa_jvh), [LC Blog](https://www.lizzy-chiappini.com/icm/2y2amjx6k9v0iidcpficx7wc1g2wl6)
 * Christina & Dina - [Sketch](https://editor.p5js.org/cdacanay/sketches/W1fi5sjSu)
 * Nikhil & Beste - [Sketch 1](https://editor.p5js.org/nkumar23/sketches/yRKhFCi50), [Sketch 2](https://editor.p5js.org/bestesaylar/sketches/dvxpZVtKm), [NK Blog](https://hibiscus-okra-bwzb.squarespace.com/config/pages/5d6978d0fbbeca0001143eb0)
+* Wei & Jake-[blog](https://wp.nyu.edu/weikang/icm_week03_interaction-gamefight-club/),
 
 ## Week 2
 
