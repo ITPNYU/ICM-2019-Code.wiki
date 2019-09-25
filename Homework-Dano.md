@@ -31,8 +31,6 @@
    * Book Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
    * [Lot's more about DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
 
-
-
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
  
@@ -49,6 +47,8 @@
    * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)***
+
+***
 
 ## Week 3
 * RESOURCES FROM CLASS:
