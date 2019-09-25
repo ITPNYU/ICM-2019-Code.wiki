@@ -57,7 +57,7 @@ function mousePressed(){
 * Hyunseo Lee -- [Week03](https://hyunseo100.wordpress.com/2019/09/24/week03/), [Bamboo Makes Panda Happy!](https://editor.p5js.org/hyunseo100/sketches/wwX88Pldk)
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Color Bounce](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
-* Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Sherry Liu -- [Week3](https://sherryliulxy.wixsite.com/itp2019), [Bounce Game collabrate with Fanyi](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
 * Ruiqi Wang -- [week 03](https://www.ruiqi.work/itp), [Bamboo Makes Panda Happy!](https://editor.p5js.org/rw1693/sketches/UDVmXgWjX)
 
 
