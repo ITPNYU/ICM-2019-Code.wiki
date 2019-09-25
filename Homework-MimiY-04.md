@@ -19,7 +19,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Julia & Lu - [Sketch with rollovers and buttons](https://editor.p5js.org/jiaolyulu/sketches/Pre2XQixn)
-   * Lizzy & Wen - [Click and Button](https://editor.p5js.org/wenchen1114/sketches/6yeGa_jvh), [LC Blog](https://www.lizzy-chiappini.com/icm/2y2amjx6k9v0iidcpficx7wc1g2wl6)
+   * Lizzy & Wen - [Click and Button](https://editor.p5js.org/wenchen1114/sketches/6yeGa_jvh), [LC Blog](https://www.lizzy-chiappini.com/icm/2y2amjx6k9v0iidcpficx7wc1g2wl6), [Wen Blog](https://www.kuanwenchen.com/icm/week3-collaboration)
 * Christina & Dina - [Sketch](https://editor.p5js.org/cdacanay/sketches/W1fi5sjSu)
 * Nikhil & Beste - [Sketch 1](https://editor.p5js.org/nkumar23/sketches/yRKhFCi50), [Sketch 2](https://editor.p5js.org/bestesaylar/sketches/dvxpZVtKm), [NK Blog](https://hibiscus-okra-bwzb.squarespace.com/config/pages/5d6978d0fbbeca0001143eb0)
 * Wei & Jake-[WK blog](https://wp.nyu.edu/weikang/icm_week03_interaction-gamefight-club/),
