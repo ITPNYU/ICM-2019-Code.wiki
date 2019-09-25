@@ -148,7 +148,7 @@ function mousePressed(){
 
 ## Week 4
 * RESOURCES FROM CLASS:
-* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1SemBVD3GRYnRdtwHPfIdlSbu-x9J3Fb_qCqXRv8n3uA/edit?usp=sharing)
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1IEOsV4fmcgvp44W6zH2NHFJ0H3sP-r4Ojl3hgh5tt8g/edit)
 
 * DO: Make something with a lot of repetition, more than you want to hand-code. You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
 
