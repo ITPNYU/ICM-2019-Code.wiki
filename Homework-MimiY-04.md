@@ -16,7 +16,7 @@
 #### Questions ([example questions](Example-Questions))
    * When I set up a bouncing ball which will change direction when it hits a moving target, the bouncing ball will stop and "shake" for a while and then moves back.Don't know how to stop the "shaking"------Wei
    * Is there a way to switch back to your original variable values without redefining them again?  -- Jake
-   * Also, please please please tell me there is some trick to make translate and rotate make more sense.  I keep loosing my objects when I rotate them and they end up of the canvas. -- Jake
+   * Also, please please please tell me there is some trick to make translate and rotate make more sense.  I keep loosing my objects when I rotate them and they end up off the canvas. -- Jake
 
  
 #### Homework Links
