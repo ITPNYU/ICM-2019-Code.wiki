@@ -25,7 +25,7 @@
    * Lizzy & Wen - [Click and Button](https://editor.p5js.org/wenchen1114/sketches/6yeGa_jvh), [LC Blog](https://www.lizzy-chiappini.com/icm/2y2amjx6k9v0iidcpficx7wc1g2wl6), [Wen Blog](https://www.kuanwenchen.com/icm/week3-collaboration)
 * Christina & Dina - [Sketch](https://editor.p5js.org/cdacanay/sketches/W1fi5sjSu)
 * Nikhil & Beste - [Sketch 1](https://editor.p5js.org/nkumar23/sketches/yRKhFCi50), [Sketch 2](https://editor.p5js.org/bestesaylar/sketches/dvxpZVtKm), [NK Blog](https://hibiscus-okra-bwzb.squarespace.com/config/pages/5d6978d0fbbeca0001143eb0), [B Blog](https://www.bestesaylar.com/icm-blog)
-* Wei & Jake-[WK blog](https://wp.nyu.edu/weikang/icm_week03_interaction-gamefight-club/), [Jake blog](https://jakesherwood.com/blog/icm/battle-royale/), [sketch](https://editor.p5js.org/undefined/present/1i8GUwZnN)
+* Wei & Jake-[WK blog](https://wp.nyu.edu/weikang/icm_week03_interaction-gamefight-club/), [Jake blog](https://jakesherwood.com/blog/icm/battle-royale/), [sketch](https://editor.p5js.org/veronicakang059/present/GECAG93dX)
 * Na & Pippa - [sketch](https://editor.p5js.org/nanachen/sketches/I2PSevrib), [Na's blog](https://nachen.info/2019/09/24/piano/)
 * CY & Tianjun - [https://editor.p5js.org/cyberwitch666/sketches/Stik2Z_7_]
 
