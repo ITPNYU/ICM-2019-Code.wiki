@@ -178,11 +178,11 @@ function mousePressed(){
    * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 * AND MAYBE READ / WATCH FOR ARRAYS
-* [7.1 What is an array? - video tutorial](https://www.youtube.com/watch?v=VIQoUghHSxU)
-* [7.2 Arrays and loops - video tutorial](https://www.youtube.com/watch?v=RXWO3mFuW-I)
-* [7.3 Arrays of objects - video tutorial](https://www.youtube.com/watch?v=fBqaA7zRO58)
-* [Extra video tutorial: for...of loop](https://youtu.be/Y8sMnRQYr3c?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-* [A Snake Following the Mouse - code](https://editor.p5js.org/icm/sketches/BkBsybb5X)
+   * [7.1 What is an array? - video tutorial](https://www.youtube.com/watch?v=VIQoUghHSxU)
+   * [7.2 Arrays and loops - video tutorial](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+   * [7.3 Arrays of objects - video tutorial](https://www.youtube.com/watch?v=fBqaA7zRO58)
+   * [Extra video tutorial: for...of loop](https://youtu.be/Y8sMnRQYr3c?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   * [A Snake Following the Mouse - code](https://editor.p5js.org/icm/sketches/BkBsybb5X)
 
 * AND MAYBE READ / WATCH FOR WEB PAGE (DOM) Elements
    * [8.1: What is HTML? - video tutorial](https://youtu.be/URSH0QpxKo8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
