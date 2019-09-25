@@ -21,6 +21,7 @@
    * Julia & Lu - [Sketch with rollovers and buttons](https://editor.p5js.org/notoriousblt/sketches/B7YGV7fG4)
    * Lizzy & Wen - [Click and Button](https://editor.p5js.org/wenchen1114/sketches/6yeGa_jvh)
 * Christina & Dina - [Sketch](https://editor.p5js.org/cdacanay/sketches/W1fi5sjSu)
+* Nikhil & Beste - [Sketch 1](https://editor.p5js.org/nkumar23/sketches/yRKhFCi50), [Sketch 2](https://editor.p5js.org/bestesaylar/sketches/dvxpZVtKm)
 
 ## Week 2
 
