@@ -58,7 +58,7 @@ function mousePressed(){
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Color Bounce](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
 * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Bamboo Makes Panda Happy!](https://editor.p5js.org/rw1693/sketches/UDVmXgWjX)
+* Ruiqi Wang -- [week 03](https://www.ruiqi.work/itp), [Bamboo Makes Panda Happy!](https://editor.p5js.org/rw1693/sketches/UDVmXgWjX)
 
 
 
