@@ -119,7 +119,7 @@ Allison's notes:
 
 ### Assignment
 
-Create an interactive artwork that implements the concept of repetition with variation. Use at least one for loop.
+Create an interactive artwork that implements the concept of repetition with variation. Use at least one for loop. (Note that this assignment might be easier if you consider making it non-interactive—try putting `noLoop();` in your `setup()` function.)
 
 ### Inspiration
 
@@ -133,7 +133,7 @@ Create an interactive artwork that implements the concept of repetition with var
 * [Taroko Gorge by Nick Montfort](http://nickm.com/taroko_gorge/)
 * [Repetition with variation mood
  board](https://www.google.com/search?q=repetition+with+variation&safe=off&source=lnms&tbm=isch).
-* [Vera Molnar](http://www.seniorandshopmaker.com/exhibitions/2015/3/18/vera-molnar-regarding-the-infinite)
+* [Vera Molnar](https://web.archive.org/web/20190829030707/http://www.seniorandshopmaker.com/exhibitions/2015/3/18/vera-molnar-regarding-the-infinite)
 
 ### Read and watch for next week
 
