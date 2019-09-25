@@ -56,7 +56,7 @@ function mousePressed(){
 * Leo Ouyang -- [Week 3 – Conditionals](https://leoouyang.com/itp/icm/week3), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
 * Hyunseo Lee -- [Week03](https://wordpress.com/block-editor/post/hyunseo100.wordpress.com/122), [Bamboo Makes Panda Happy!](https://editor.p5js.org/hyunseo100/sketches/wwX88Pldk)
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Color Bounce](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
 * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Bamboo Makes Panda Happy!](https://editor.p5js.org/rw1693/sketches/UDVmXgWjX)
 
