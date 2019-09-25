@@ -28,7 +28,7 @@ OR Do anything that pleases you that has both variables and if statements (and m
     * Hyunseo Lee ---Ruiqi Wang 
 
 #### Questions ([example questions](Example-Questions))
-   * Your questions here.
+   * How to start a new page with clicking a button? Monni.
  
 #### Homework Links
 * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
