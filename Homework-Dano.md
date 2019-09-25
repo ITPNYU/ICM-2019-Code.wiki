@@ -172,15 +172,52 @@ function mousePressed(){
    * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
    * Maybe look at DOM Stuff
-Basics
-8.1: What is HTML? - video tutorial
-8.2: Creating HTML Elements with JavaScript - video tutorial
-8.4: Handling DOM Events with Callbacks - video tutorial
-8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial
-8.7: The Basics of CSS - video tutorial
-Reference Pages
-p5 DOM library reference
-CSS Reference
+## Video Tutorials
+* [Code for videos below](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+
+### Basics
+* [8.1: What is HTML? - video tutorial](https://youtu.be/URSH0QpxKo8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.2: Creating HTML Elements with JavaScript - video tutorial](https://youtu.be/lAtoaRz78I4?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.4: Handling DOM Events with Callbacks - video tutorial](https://youtu.be/NcCEzzd9BGE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial](https://youtu.be/587qclhguQg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.7: The Basics of CSS - video tutorial](https://youtu.be/zGL8q8iQSQw?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+
+## Reference Pages
+* [p5 DOM library reference](https://p5js.org/reference/#/libraries/p5.dom)
+* [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+
+## Getting Started with p5.js book
+*  Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+## More Written Tutorials
+* [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+* [Tutorial: Intro to HTML/CSS basics](https://github.com/ITPNYU/ICM-2018/wiki/Intro-to-HTML-and-CSS)
+* [Mozilla: Introduction to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)
+* [Mozilla: CSS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics)
+
+### Going Further: Tutorials by Topic
+#### HTML
+* [8.1: What is HTML? - video tutorial](https://youtu.be/URSH0QpxKo8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.2: Creating HTML Elements with JavaScript - video tutorial](https://youtu.be/lAtoaRz78I4?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.3: Manipulating DOM Elements with html() and position() - video tutorial](https://youtu.be/YfaJ20vXcK8?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+
+#### Callbacks
+* [8.4: Handling DOM Events with Callbacks - video tutorial](https://youtu.be/NcCEzzd9BGE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.5: Interacting with the DOM using Sliders, Buttons and Text Inputs - video tutorial](https://youtu.be/587qclhguQg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.6: Other Events and Inputs - video tutorial](https://youtu.be/HsDVz2_Qgow?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.11: Callbacks on Multiple DOM Elements - video tutorial](https://youtu.be/KeZBpeH59Q4?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.12: parent() and child() - video tutorial](https://youtu.be/eoXLD0Aw1YI?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.15: Drag and Drop a File - video tutorial](https://youtu.be/o4UmGrPst_c?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.16: Slider Dance - video tutorial](https://youtu.be/CMsD3IigG7g?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+
+#### CSS
+* [8.7: The Basics of CSS - video tutorial](https://youtu.be/zGL8q8iQSQw?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.8: Events "changed" and "input" - video tutorial](https://youtu.be/ZEy0_NLhdSE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.9: CSS Selectors - video tutorial](https://youtu.be/sVo8Dbii8OQ?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.10: select() and selectAll() with CSS Selectors - video tutorial](https://youtu.be/sSQPLIHIzmg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.13: Assigning a CSS Class Dynamically - video tutorials](https://youtu.be/KMRgLi2TBhQ?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [8.14: parent() and child() again with variables - video tutorial](https://youtu.be/4OAG_BkQcPE?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [p5.js Sketch as Background - video tutorial](https://youtu.be/OIfEHD3KqCg?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
 
 
 
