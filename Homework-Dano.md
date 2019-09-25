@@ -41,7 +41,7 @@ OR Do anything that pleases you that has both variables and if statements (and m
 * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
 * Leo Ouyang -- [Week 3 – Conditionals](https://leoouyang.com/itp/icm/week3), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
 * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Hyunseo Lee -- [Week03](https://wordpress.com/block-editor/post/hyunseo100.wordpress.com/122), [Pandalikesbamboo](Link to Sketch)
 * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 
 
