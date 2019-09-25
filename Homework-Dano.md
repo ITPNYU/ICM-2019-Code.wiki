@@ -35,7 +35,7 @@ OR Do anything that pleases you that has both variables and if statements (and m
 * Monni Qian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Sohaila Mosbeh -- [Tree_W/Monni](https://www.sohailamosbeh.com/post/_drag), [Tree_W/Monni_Group Project](https://editor.p5js.org/soh-bot/sketches/t_09tf680)
-* Caren Ye -- [[Title of Blog Post](Link to Blog Post), [To be continued](https://editor.p5js.org/caren.y/sketches/_31a6K0nT)
+* Caren Ye -- [[Title of Blog Post](Link to Blog Post), [bouncing ball game](https://editor.p5js.org/caren.y/sketches/ENdpanNGt)
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Boo Song --[week3](https://www.chunsongdesign.com/week03icm), [charging spider](https://editor.p5js.org/boosong/sketches/RqeyJSy2k)
 * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
