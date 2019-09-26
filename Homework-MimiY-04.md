@@ -1,3 +1,30 @@
+## Week 4
+* RESOURCES FROM CLASS:
+   * [LeftIsOn Mouse Toggle](https://editor.p5js.org/icm4.0/sketches/0Bx0_CAFg)
+   * [Loop as Counter](https://editor.p5js.org/icm4.0/sketches/_J9aAQ_U3)
+   * [2 Ways to Do Loops](https://editor.p5js.org/icm4.0/sketches/XgEDSXiWr)
+   * [Modulo and Framecount to time stuff](https://editor.p5js.org/icm4.0/sketches/XnT3INK02)
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1hUmqXuLMlHfv02fF_a2N-oeaR3UxfohCvHiuZo1_mP8/edit?usp=sharing)
+
+* DO: Make something with a lot of repetition, more than you want to hand-code. You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+
+* READ / WATCH
+   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
+   * Getting Started with p5.js chapters 9-10
+
+* RUN CODE
+   - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+#### Questions ([example questions](Example-Questions))
+   * Your questions here.
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
+
 ## Week 3
 * RESOURCES FROM CLASS:
    * [Reverse Engineering Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/n3uYKDJFM)
