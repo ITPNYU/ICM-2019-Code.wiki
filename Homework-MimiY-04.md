@@ -22,7 +22,7 @@
    * Your questions here.
  
 #### Homework Links
-   * Lulu -- [The roof by lulu](https://wp.nyu.edu/jiaolyulu/2019/09/26/the-roof/)
+   * Lulu -- [The roof by lulu](https://wp.nyu.edu/jiaolyulu/2019/09/26/the-roof/)[Code](https://editor.p5js.org/jiaolyulu/sketches/Aa5mBMEh5)
 
 ***
 
