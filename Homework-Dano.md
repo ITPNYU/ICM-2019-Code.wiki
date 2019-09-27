@@ -1,6 +1,7 @@
 
 ## Week 4
 * RESOURCES FROM CLASS:
+    * [Matching Game](https://editor.p5js.org/dano/sketches/SvCLhLNYJU);
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
 
 * DO: 
