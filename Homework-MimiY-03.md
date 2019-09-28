@@ -25,6 +25,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Mingxi -- [Car Race](https://editor.p5js.org/moremoreismore/sketches/IV4zdoe1I)
    * sydney -- [10PRINT style algorithmic design](https://editor.p5js.org/meyerss/sketches/wd7Cbw-o5)
+   * Ben -- [Raving Circles](https://wp.nyu.edu/benjaminmoll/using-for-loops-to-create-repetitive-functions-in-sketches/),[click for a rave](https://editor.p5js.org/benjamin-moll/sketches/0k38dCmvh)
 ***
 
 ## Week 3
