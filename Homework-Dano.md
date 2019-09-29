@@ -3,6 +3,7 @@
 * RESOURCES FROM CLASS:
     * [Array of Weird Numbers](https://editor.p5js.org/dano/sketches/RRsJRhJxX)
     * [Matching Game](https://editor.p5js.org/dano/sketches/SvCLhLNYJU)
+    * [Array of Bouncing Balls (beware this promotes a bad habit, objects will be better)](https://editor.p5js.org/dano/sketches/g8j62nENl)
     * [Bouncing Through Multiple Targets](https://editor.p5js.org/dano/sketches/r112mcWFX)
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1FtIme6gx9eLAwxbCH-gYcQISlvz5MzASGRD1UKeMBR0/edit)
 
