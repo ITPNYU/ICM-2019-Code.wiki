@@ -26,6 +26,7 @@
    * Mingxi -- [Car Race](https://editor.p5js.org/moremoreismore/sketches/IV4zdoe1I)
    * sydney -- [10PRINT style algorithmic design](https://editor.p5js.org/meyerss/sketches/wd7Cbw-o5)
    * Ben -- [Raving Circles](https://wp.nyu.edu/benjaminmoll/using-for-loops-to-create-repetitive-functions-in-sketches/),[click for a rave](https://editor.p5js.org/benjamin-moll/sketches/0k38dCmvh)
+   * Nok -- [15 x 15](https://editor.p5js.org/nj1144/sketches/9T93Kb0kj)
 ***
 
 ## Week 3
