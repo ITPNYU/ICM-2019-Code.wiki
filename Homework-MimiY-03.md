@@ -27,6 +27,7 @@
    * sydney -- [10PRINT style algorithmic design](https://editor.p5js.org/meyerss/sketches/wd7Cbw-o5)
    * Ben -- [Raving Circles](https://wp.nyu.edu/benjaminmoll/using-for-loops-to-create-repetitive-functions-in-sketches/),[click for a rave](https://editor.p5js.org/benjamin-moll/sketches/0k38dCmvh)
    * Nok -- [15 x 15](https://editor.p5js.org/nj1144/sketches/9T93Kb0kj)
+* Shannel -- [Eyes](https://editor.p5js.org/Shanneldoshi-NYU/sketches/SGKo42Bs9)
 ***
 
 ## Week 3
