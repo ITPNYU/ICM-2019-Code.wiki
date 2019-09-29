@@ -24,6 +24,8 @@
    * How do you make shapes generate and move continuously from the side of the canvas? - Lizzy
    * Can you explain the floor() function? – Na
    * Is it possible to generate a random color inside a loop without making color blink? – Na
+   * My web editor crashes a lot and I have to start my sketch over. Any tips? – Cy
+
 * Can a variable hold a color? - Christina
 
 
