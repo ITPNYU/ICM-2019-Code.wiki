@@ -23,7 +23,7 @@
    * What's the meaning of push and pop in p5.js.
    * How do you make shapes generate and move continuously from the side of the canvas? - Lizzy
    * Can you explain the floor() function? – Na
-   * Is it possible to generate a random color inside a loop without making color blink? – Na
+   * Is it possible to generate a random color inside a loop without making the color blink? – Na
    * My web editor crashes a lot and I have to start my sketch over. Any tips? – Cy
 
 #### Homework Links
