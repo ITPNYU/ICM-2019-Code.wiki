@@ -26,15 +26,13 @@
    * Is it possible to generate a random color inside a loop without making color blink? – Na
    * My web editor crashes a lot and I have to start my sketch over. Any tips? – Cy
 
-* Can a variable hold a color? - Christina
-
-
 #### Homework Links
    * Lulu -- [The roof by lulu](https://wp.nyu.edu/jiaolyulu/2019/09/26/the-roof/),  [Code](https://editor.p5js.org/jiaolyulu/sketches/Aa5mBMEh5)
    * Wen -- [Sketch](https://editor.p5js.org/wenchen1114/sketches/tkNDhqxHR)
   * Lizzy --  [sketch](https://editor.p5js.org/etc319/sketches/x3MG3Y2Xj)
    * Tianjun -- [sketch](https://editor.p5js.org/Tianjun7777777/sketches/TEI3daxuv)
    * Na - [sketch](https://editor.p5js.org/nanachen/sketches/PShen3Bu-)
+   * Christina -- [blog post](http://cdacanay.com/itp-blog), [sketch](https://editor.p5js.org/cdacanay/sketches/OFC4Pdo49)
 
 
 ***
