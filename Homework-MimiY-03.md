@@ -28,9 +28,8 @@
    * Ben -- [Raving Circles](https://wp.nyu.edu/benjaminmoll/using-for-loops-to-create-repetitive-functions-in-sketches/),[click for a rave](https://editor.p5js.org/benjamin-moll/sketches/0k38dCmvh)
    * Nok -- [15 x 15](https://editor.p5js.org/nj1144/sketches/9T93Kb0kj)
 * Shannel -- [Eyes](https://editor.p5js.org/Shanneldoshi-NYU/sketches/SGKo42Bs9)
-
-*Benben -- [MICROCOSMOS](https://editor.p5js.org/bf1327/sketches/n0m2z-bbi)
-***
+* Benben -- [MICROCOSMOS](https://editor.p5js.org/bf1327/sketches/n0m2z-bbi)
+**
 
 ## Week 3
 * RESOURCES FROM CLASS:
