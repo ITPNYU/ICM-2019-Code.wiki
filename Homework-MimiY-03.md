@@ -29,6 +29,7 @@
    * Nok -- [15 x 15](https://editor.p5js.org/nj1144/sketches/9T93Kb0kj)
 * Shannel -- [Eyes](https://editor.p5js.org/Shanneldoshi-NYU/sketches/SGKo42Bs9)
 * Benben -- [MICROCOSMOS](https://editor.p5js.org/bf1327/sketches/n0m2z-bbi)
+* Rachel -- [Geometric Patterns](https://editor.p5js.org/rcc428/sketches/h4QrtX2Ch) pw: itpnyu
 **
 
 ## Week 3
