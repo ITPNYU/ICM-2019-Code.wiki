@@ -35,6 +35,7 @@
    * Christina -- [blog post](http://cdacanay.com/itp-blog), [sketch](https://editor.p5js.org/cdacanay/sketches/OFC4Pdo49)
 * Beste -- [blog](https://www.bestesaylar.com/icm-blog), [sketch](https://editor.p5js.org/bestesaylar/sketches/6Szo8yWtA)
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/rhpeBrAst)
+* Pippa - [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k)
 
 ***
 
