@@ -28,7 +28,7 @@
 
 #### Homework Links
    * Lulu -- [The roof by lulu](https://wp.nyu.edu/jiaolyulu/2019/09/26/the-roof/),  [Code](https://editor.p5js.org/jiaolyulu/sketches/Aa5mBMEh5)
-   * Wen -- [Sketch](https://editor.p5js.org/wenchen1114/sketches/tkNDhqxHR)
+   * Wen -- [blog post](https://www.kuanwenchen.com/icm/week4-make-it-loopy), [Sketch](https://editor.p5js.org/wenchen1114/sketches/tkNDhqxHR)
   * Lizzy --  [sketch](https://editor.p5js.org/etc319/sketches/x3MG3Y2Xj)
    * Tianjun -- [sketch](https://editor.p5js.org/Tianjun7777777/sketches/TEI3daxuv)
    * Na - [sketch](https://editor.p5js.org/nanachen/sketches/PShen3Bu-)
