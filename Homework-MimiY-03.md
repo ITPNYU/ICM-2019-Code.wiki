@@ -31,6 +31,7 @@
 * Shannel -- [Eyes](https://editor.p5js.org/Shanneldoshi-NYU/sketches/SGKo42Bs9)
 * Benben -- [MICROCOSMOS](https://editor.p5js.org/bf1327/sketches/n0m2z-bbi)
 * Rachel -- [Geometric Patterns](https://editor.p5js.org/rcc428/sketches/h4QrtX2Ch) pw: itpnyu
+* Gil -- [scanning pixelator](https://editor.p5js.org/gsper/sketches/uqq6_EKW8)
 **
 
 ## Week 3
