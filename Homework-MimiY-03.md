@@ -20,7 +20,7 @@
 
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
-   * My checkerboard code works only when rows is less than 10 and I can't figure out why?
+   * My checkerboard code works only when rows is less than 10 and I can't figure out why? -Ben
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
