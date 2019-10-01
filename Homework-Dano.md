@@ -221,7 +221,7 @@ function mousePressed(){
 * RESOURCES FROM CLASS:
 
 * TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/15v-1J3pXSpyjFE-UaSHYu5v6cbKdYkDjlcNZcd6JUvg/edit?usp=sharing)
+   - Complete the [Worksheet](https://docs.google.com/document/d/1qhnTn8LNS3K8TV_aKNfKlcHH53BqO9Tkjbj5rNK-wZQ/edit)
 
 * DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects.
