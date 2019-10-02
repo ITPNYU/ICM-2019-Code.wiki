@@ -34,7 +34,7 @@
 * Gil -- [scanning pixelator](https://editor.p5js.org/gsper/sketches/uqq6_EKW8)
 * Tina -- [Fish in Waves](https://editor.p5js.org/falsesugar/sketches/broDKl1gL)
 * Emiy -- [Plaid](https://editor.p5js.org/madebyemily/sketches/J5lB_-vVG)
-* Pablo -- [Just Another Funky Tuesday Night] (https://editor.p5js.org/pablomahave/sketches/THUOGmlvy)
+* Pablo -- [Just Another Funky Tuesday Night](https://editor.p5js.org/pablomahave/sketches/THUOGmlvy)
 
 **
 
