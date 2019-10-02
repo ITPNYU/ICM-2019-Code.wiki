@@ -40,6 +40,7 @@
 * Nikhil - [sketch](https://editor.p5js.org/nkumar23/sketches/MdCkumy35), [blog](https://nikhilkumar.media/blog/2019/10/1/loops-and-hoops)
 * Jake - [sketch](https://editor.p5js.org/lucidprojects/sketches/wRdqc3ajQ), [blog](https://jakesherwood.com/blog/icm/tripout-with-p5js/)
 * Cy - [sketch](https://editor.p5js.org/cyberwitch666/sketches/fWRWEFzu_)
+* Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/hUl6F_ap2)
 ***
 
 ## Week 3
