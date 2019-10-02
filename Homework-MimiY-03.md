@@ -32,7 +32,7 @@
 * Benben -- [MICROCOSMOS](https://editor.p5js.org/bf1327/sketches/n0m2z-bbi)
 * Rachel -- [Geometric Patterns](https://editor.p5js.org/rcc428/sketches/h4QrtX2Ch) pw: itpnyu
 * Gil -- [scanning pixelator](https://editor.p5js.org/gsper/sketches/uqq6_EKW8)
-* Tina -- [Fish in Waves](https://editor.p5js.org/falsesugar/sketches/broDKl1gL)
+* Tina -- [Fish in Waves](https://editor.p5js.org/falsesugar/sketches/broDKl1gL), [Blog Week 04](https://tina.pizza/itp/making-waves)
 * Emiy -- [Plaid](https://editor.p5js.org/madebyemily/sketches/J5lB_-vVG)
 * Pablo -- [Just Another Funky Tuesday Night](https://editor.p5js.org/pablomahave/sketches/THUOGmlvy)
 * Sheng -- [mood for icm](https://editor.p5js.org/zjsheng0502/sketches/aTi2LpZk8)
