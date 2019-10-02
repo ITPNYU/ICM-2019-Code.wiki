@@ -51,7 +51,7 @@ Look at the p5 DOM Reference (used to be external library now in core):
 * Sohaila Mosbeh -- [Week04_JJ](https://www.sohailamosbeh.com/post/you-re-more-kid), [You're more,,,](https://editor.p5js.org/soh-bot/sketches/iKc4_se8P)
 * Caren Ye -- [week4](https://www.carenwenqingye.com/post/week4-function-loops), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
 * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
-* Kevin Lee -- [week4](www.wawastudio.design/computational-media/2019/10/2/week-4), [Modularity & Reusability](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
+* Kevin Lee -- [week4](https://www.wawastudio.design/computational-media/2019/10/2/week-4), [Modularity & Reusability](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
 * Leo Ouyang -- [Week 4 – Loops](https://leoouyang.com/itp/icm/week4), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
 * Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
 * Fanyi Pan -- [Week 4](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/106), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
