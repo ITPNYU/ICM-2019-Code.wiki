@@ -39,18 +39,18 @@
    * Your questions here.
  
 #### Homework Links
-   * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Monni Qian -- [Week 4: Function and Arrays](Link to Blog Post), [Trees update](https://editor.p5js.org/monniqian/sketches/FLgyrx70J)
+* Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Monni Qian -- [Week 4: Function and Arrays](Link to Blog Post), [Trees update](https://editor.p5js.org/monniqian/sketches/FLgyrx70J)
 * Sohaila Mosbeh -- [Week04_JJ](https://www.sohailamosbeh.com/post/you-re-more-kid), [You're more,,,](https://editor.p5js.org/soh-bot/sketches/iKc4_se8P)
-   * Caren Ye -- [Title of Blog Post](Link to Blog Post), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
-   * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
-   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Cleaning Codes](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
-   * Leo Ouyang -- [Week 4 – Loops](https://leoouyang.com/itp/icm/week4), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
-   * Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
-   * Fanyi Pan -- [Week 4](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/106), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
-   * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)***
+* Caren Ye -- [Title of Blog Post](Link to Blog Post), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
+* Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
+* Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Cleaning Codes](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
+* Leo Ouyang -- [Week 4 – Loops](https://leoouyang.com/itp/icm/week4), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
+* Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
+* Fanyi Pan -- [Week 4](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/106), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
+* Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)***
 
 ***
 
