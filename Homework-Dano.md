@@ -47,7 +47,7 @@ Look at the p5 DOM Reference (used to be external library now in core):
    * Your questions here.
  
 #### Homework Links
-* Monni Qian -- [Week 4: Function and Arrays](https://xinyueq.wordpress.com/portfolio/week-4-function-and-arrays/), [Trees update](https://editor.p5js.org/monniqian/sketches/w384HrFEr)
+* Monni Qian -- [Week 4: Function and Arrays](https://xinyueq.wordpress.com/portfolio/week-4-function-and-arrays/), [Draw Trees](https://editor.p5js.org/monniqian/sketches/qEXjG-k8d)
 * Sohaila Mosbeh -- [Week04_JJ](https://www.sohailamosbeh.com/post/you-re-more-kid), [You're more,,,](https://editor.p5js.org/soh-bot/sketches/iKc4_se8P)
 * Caren Ye -- [week4](https://www.carenwenqingye.com/post/week4-function-loops), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
 * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
