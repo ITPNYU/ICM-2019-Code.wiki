@@ -35,7 +35,7 @@
    * Na - [sketch](https://editor.p5js.org/nanachen/sketches/PShen3Bu-)
    * Christina -- [blog post](http://cdacanay.com/itp-blog), [sketch](https://editor.p5js.org/cdacanay/sketches/OFC4Pdo49)
 * Beste -- [blog](https://www.bestesaylar.com/icm-blog), [sketch](https://editor.p5js.org/bestesaylar/sketches/6Szo8yWtA)
-* Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/rhpeBrAst)
+* Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/rhpeBrAst),[blog](https://wp.nyu.edu/weikang/imc_week04_nest-loop/)
 * Pippa - [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k), [blog](https://www.pippakelmenson.com/icm/2019/10/1/new)
 * Nikhil - [sketch](https://editor.p5js.org/nkumar23/sketches/MdCkumy35), [blog](https://nikhilkumar.media/blog/2019/10/1/loops-and-hoops)
 * Jake - [sketch](https://editor.p5js.org/lucidprojects/sketches/wRdqc3ajQ), [blog](https://jakesherwood.com/blog/icm/tripout-with-p5js/)
