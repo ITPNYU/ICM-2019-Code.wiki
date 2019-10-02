@@ -33,6 +33,7 @@
 * Rachel -- [Geometric Patterns](https://editor.p5js.org/rcc428/sketches/h4QrtX2Ch) pw: itpnyu
 * Gil -- [scanning pixelator](https://editor.p5js.org/gsper/sketches/uqq6_EKW8)
 * Tina -- [Fish in Waves](https://editor.p5js.org/falsesugar/sketches/broDKl1gL)
+* Emiy -- [Plaid](https://editor.p5js.org/madebyemily/sketches/J5lB_-vVG)
 
 **
 
