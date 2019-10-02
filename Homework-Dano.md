@@ -40,7 +40,7 @@
  
 #### Homework Links
    * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Monni Qian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Monni Qian -- [Week 4: Function and Arrays](Link to Blog Post), [Trees update](https://editor.p5js.org/monniqian/sketches/FLgyrx70J)
    * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Caren Ye -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
