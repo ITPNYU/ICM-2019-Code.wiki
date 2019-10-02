@@ -25,6 +25,7 @@
    * Can you explain the floor() function? – Na
    * Is it possible to generate a random color inside a loop without making the color blink? – Na
    * My web editor crashes a lot and I have to start my sketch over. Any tips? – Cy
+   * How can I work within shades of a color? Can you loop things that are individually drawn out? - Pippa
 
 #### Homework Links
    * Lulu -- [The roof by lulu](https://wp.nyu.edu/jiaolyulu/2019/09/26/the-roof/),  [Code](https://editor.p5js.org/jiaolyulu/sketches/Aa5mBMEh5)
@@ -35,7 +36,7 @@
    * Christina -- [blog post](http://cdacanay.com/itp-blog), [sketch](https://editor.p5js.org/cdacanay/sketches/OFC4Pdo49)
 * Beste -- [blog](https://www.bestesaylar.com/icm-blog), [sketch](https://editor.p5js.org/bestesaylar/sketches/6Szo8yWtA)
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/rhpeBrAst)
-* Pippa - [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k)
+* Pippa - [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k), [blog](https://www.pippakelmenson.com/icm/2019/10/1/new)
 * Nikhil - [sketch](https://editor.p5js.org/nkumar23/sketches/MdCkumy35), [blog](https://nikhilkumar.media/blog/2019/10/1/loops-and-hoops)
 * Jake - [sketch](https://editor.p5js.org/lucidprojects/sketches/wRdqc3ajQ), [blog](https://jakesherwood.com/blog/icm/tripout-with-p5js/)
 ***
