@@ -218,6 +218,7 @@ function mousePressed(){
 ***
 ## Week 5
 * RESOURCES FROM CLASS:
+   * [OOP Fish](https://editor.p5js.org/dano/sketches/HkfZ3jf9Q)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1qhnTn8LNS3K8TV_aKNfKlcHH53BqO9Tkjbj5rNK-wZQ/edit)
