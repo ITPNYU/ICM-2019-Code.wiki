@@ -39,7 +39,6 @@
    * Your questions here.
  
 #### Homework Links
-* Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Monni Qian -- [Week 4: Function and Arrays](https://xinyueq.wordpress.com/portfolio/week-4-function-and-arrays/), [Trees update](https://editor.p5js.org/monniqian/sketches/FLgyrx70J)
 * Sohaila Mosbeh -- [Week04_JJ](https://www.sohailamosbeh.com/post/you-re-more-kid), [You're more,,,](https://editor.p5js.org/soh-bot/sketches/iKc4_se8P)
 * Caren Ye -- [week4](https://www.carenwenqingye.com/post/week4-function-loops), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
