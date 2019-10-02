@@ -48,7 +48,7 @@
    * Leo Ouyang -- [Week 4 – Loops](https://leoouyang.com/itp/icm/week4), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
    * Hyunseo Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
-   * Fanyi Pan -- [Title of Blog Post](Link to Blog Post), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
+   * Fanyi Pan -- [Week 4](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/106), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
    * Sherry Liu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Ruiqi Wang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)***
 
