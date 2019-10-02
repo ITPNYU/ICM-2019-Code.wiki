@@ -36,6 +36,7 @@
 * Beste -- [blog](https://www.bestesaylar.com/icm-blog), [sketch](https://editor.p5js.org/bestesaylar/sketches/6Szo8yWtA)
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/rhpeBrAst)
 * Pippa - [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k)
+* Nikhil - [sketch](https://editor.p5js.org/nkumar23/sketches/MdCkumy35), [blog](https://nikhilkumar.media/blog/2019/10/1/loops-and-hoops)
 
 ***
 
