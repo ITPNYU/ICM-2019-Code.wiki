@@ -38,6 +38,7 @@
 * Pippa - [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k)
 * Nikhil - [sketch](https://editor.p5js.org/nkumar23/sketches/MdCkumy35), [blog](https://nikhilkumar.media/blog/2019/10/1/loops-and-hoops)
 
+* Jake - [sketch](https://editor.p5js.org/lucidprojects/sketches/wRdqc3ajQ), [blog](https://jakesherwood.com/blog/icm/tripout-with-p5js/
 ***
 
 ## Week 3
