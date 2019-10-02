@@ -42,7 +42,7 @@
 * Nicole Ginelli -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Monni Qian -- [Week 4: Function and Arrays](https://xinyueq.wordpress.com/portfolio/week-4-function-and-arrays/), [Trees update](https://editor.p5js.org/monniqian/sketches/FLgyrx70J)
 * Sohaila Mosbeh -- [Week04_JJ](https://www.sohailamosbeh.com/post/you-re-more-kid), [You're more,,,](https://editor.p5js.org/soh-bot/sketches/iKc4_se8P)
-* Caren Ye -- [Title of Blog Post](Link to Blog Post), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
+* Caren Ye -- [week4](https://www.carenwenqingye.com/post/week4-function-loops), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
 * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
 * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Cleaning Codes](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
 * Leo Ouyang -- [Week 4 – Loops](https://leoouyang.com/itp/icm/week4), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
