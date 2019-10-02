@@ -35,6 +35,14 @@
    * Book Chapters 13.4 - 13.6 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
    * [Lot's more about DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
 
+
+Look at the p5 DOM Reference (used to be external library now in core):
+   * [Create Elements](https://p5js.org/reference/#group-DOM)
+   * [Element Capabilities](https://p5js.org/reference/#/p5.Element)
+   * [Media Element Capabilities](https://p5js.org/reference/#/p5.MediaElement)
+   * [File Capabilities](https://p5js.org/reference/#/p5.File)
+   * [Tutorial](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
  
