@@ -120,7 +120,7 @@ This week, your assignment is straightforward: make something with lots of repet
 [Week 5 curriculum outline](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
 
 ### Assignment 
-The idea this week is to explore re-organizing your code. It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured. You may also choose to reorganize someone else's code——though you might want to make sure they're okay with it first ;) You may, however, choose to try a new experiment from scratch. Aim to keep setup() and draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
+The idea this week is to explore re-organizing your code. It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured. You may choose to reorganize someone else's code——though you might want to make sure they're okay with it first ;) You may, however, choose to try a new experiment from scratch. Aim to keep setup() and draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
 
 * Reorganize "groups of variables" into objects.
 * Break code out of setup() and draw() into functions.
