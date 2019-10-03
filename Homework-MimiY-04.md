@@ -26,7 +26,7 @@
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here
+   * How to combine two functions that should be functioned in setup() and draw() with same varibles into one function？
 #### Homework Links
    * Tianjun -- [Sketch](https://editor.p5js.org/Tianjun7777777/sketches/1vlR5H9QH)
 
