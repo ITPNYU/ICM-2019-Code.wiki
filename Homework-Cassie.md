@@ -13,6 +13,35 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
+
+## Week 5
+* RESOURCES FROM CLASS:
+  * [Bouncing Ball with functions](https://editor.p5js.org/cassie/sketches/cvy1VZLEw)
+  * [Transitioning Rectangles, in class](https://editor.p5js.org/cassie/sketches/31DhzXDjb)
+  * [Transitioning Rectangles, with transformations](https://editor.p5js.org/cassie/sketches/fPxmFy8TI)
+
+* TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1NNN0oP9c6Odmn3pHmW7prV3BlNDtC1agA9SBK2tnCwU/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [Week 4 Examples](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/04_functions.md)
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+***
 ## Week 4
 * RESOURCES FROM CLASS:
   * [Ellipse Button](https://editor.p5js.org/cassie/sketches/na2S2JrOk)
@@ -130,30 +159,4 @@ Create a sketch that includes (all of these):
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-***
-
-## Week 5
-* RESOURCES FROM CLASS:
-
-* TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1NNN0oP9c6Odmn3pHmW7prV3BlNDtC1agA9SBK2tnCwU/edit?usp=sharing)
-
-* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
-     - Reorganize "groups of variables" into objects.
-     - Break code out of `setup()` and `draw()` into functions.
-     - Use a function to draw a complex design multiple times with different arguments.
-     - If you are feeling ambitious, try embedding a function into an object.
-
-* READ / WATCH
-   - [Videos 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
-   - Getting Started with p5.js chapters 10-11
-
-* Examples
-   - [Week 4 Examples](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/04_functions.md)
-   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
-   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
