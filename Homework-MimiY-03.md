@@ -232,11 +232,10 @@ Create a sketch that includes (all of these):
 
 ***
 
-## Week 5
+## Week 6
 ### RESOURCES FROM CLASS
-   * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
+   * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * [balls that can sense](https://editor.p5js.org/mimi/sketches/SkfhdQZ57)
 
 ### TEST YOURSELF
    * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
@@ -269,22 +268,16 @@ function draw() {
 ```
 
 ### READ / WATCH
-   * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
-   * p5.dom section of Chapter 13 in Getting Started with P5.js
-   * Additional Resources
-      * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
-      * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
-      * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
 
 ### Examples
    * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
-   * why is there no mention of the `constructor` in either the Getting Started with P5.js text or the object-related Examples on the P5.js website? is using `constructor` in a Class a stylistic choice? - Noah
-   * In Dan's videos, it says `for (b of bubbles){ b.show();}`, but Mimi says `for (let b in bubbles){ bubbles[b].show();}`. Has the syntax changed? - Jenny
-   * When making the balls and deleting them if they collide with each other, how could the code successfully run half way, then an error appears? Also, how to delete both balls instead of just one of them when two balls collide? - Jenny
-   * Is `' '` the same as `" "` for DOM elements? I tried both to create text in both buttons and paragraphs and the result seemed to be the same. - Jenny
+   * Your question here.
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
