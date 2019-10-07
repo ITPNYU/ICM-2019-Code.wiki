@@ -1,5 +1,6 @@
 ## Week 5
 * RESOURCES FROM CLASS:
+   * [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
    * [notBot()](https://editor.p5js.org/icm4.0/sketches/y3grUnV6O)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/CuLYCYjKA)
    * [rotate()](https://editor.p5js.org/icm4.0/sketches/1BKNALUtf)
@@ -40,6 +41,7 @@
 
 ## Week 4
 * RESOURCES FROM CLASS:
+   * [Loops](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/04_loops.md)
    * [LeftIsOn Mouse Toggle](https://editor.p5js.org/icm4.0/sketches/0Bx0_CAFg)
    * [Loop as Counter](https://editor.p5js.org/icm4.0/sketches/_J9aAQ_U3)
    * [2 Ways to Do Loops](https://editor.p5js.org/icm4.0/sketches/XgEDSXiWr)
@@ -85,6 +87,7 @@
 
 ## Week 3
 * RESOURCES FROM CLASS:
+   * [Conditionals](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/03_interaction.md)
    * [Reverse Engineering Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/n3uYKDJFM)
    * [Invisible Rectangle](https://editor.p5js.org/icm4.0/sketches/y6OJRnIwo)
    * [3 Columns](https://editor.p5js.org/icm4.0/sketches/f7Jtt_ckJ)
@@ -117,7 +120,7 @@
 ## Week 2
 
 * LINKS FROM CLASS:
-   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+   * [Variables](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
    * [Rectangle with Lines](https://editor.p5js.org/icm4.0/sketches/y8Rz9lriQ)
    * [Start to Bouncing Ball](https://editor.p5js.org/mimi/sketches/7Jxl6lJOn)
 
