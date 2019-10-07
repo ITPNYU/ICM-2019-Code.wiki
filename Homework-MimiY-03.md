@@ -30,6 +30,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Filmon Abraham -- [Waterfall w/ functions](https://editor.p5js.org/filmonabraham/sketches/kzMmSOZN0k)
+* Tina - [Fish in Waves with Functions](https://editor.p5js.org/falsesugar/sketches/ytK_sAC2B), [Interactive Self Portrait with Functions](https://editor.p5js.org/falsesugar/sketches/DPLCHztdF)
 
 ***
 
