@@ -28,7 +28,8 @@
 #### Questions ([example questions](Example-Questions))
    * Your question here
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
+* Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 ***
 
