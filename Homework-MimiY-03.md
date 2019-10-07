@@ -32,6 +32,7 @@
 * Filmon Abraham -- [Waterfall w/ functions](https://editor.p5js.org/filmonabraham/sketches/kzMmSOZN0k)
 * Tina - [Fish in Waves with Functions](https://editor.p5js.org/falsesugar/sketches/ytK_sAC2B), [Interactive Self Portrait with Functions](https://editor.p5js.org/falsesugar/sketches/DPLCHztdF)
 * Emily -- [Plaid with Functions](https://editor.p5js.org/madebyemily/sketches/K-SbuFAbc)
+* Sydney -- [sunrise slider with functions](https://editor.p5js.org/meyerss/sketches/U_c40ySJv)
 
 ***
 
