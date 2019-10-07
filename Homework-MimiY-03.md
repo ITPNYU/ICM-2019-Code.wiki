@@ -238,7 +238,7 @@ Create a sketch that includes (all of these):
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 ### TEST YOURSELF
-   * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
+   * Complete the [Worksheet](https://docs.google.com/document/d/1LDlacrMSbLuFoeU8hsNCnCrKo5QGLkYlDcfXqB4zR5U/edit?usp=sharing)
 
 ### DO: 
    * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
