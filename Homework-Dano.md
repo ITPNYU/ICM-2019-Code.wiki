@@ -29,6 +29,7 @@
    * Your question here
 #### Homework Links
    * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
+* Your Name -- [Week 5](https://leoouyang.com/itp/icm/week-5-misty-glass-window), [Misty Glass Window](https://editor.p5js.org/leoyouyang/sketches/9tEhajH7D)
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 ***
@@ -86,7 +87,7 @@ Look at the p5 DOM Reference (used to be external library now in core):
 * Caren Ye -- [week4](https://www.carenwenqingye.com/post/week4-function-loops), [flashing patterns](https://editor.p5js.org/caren.y/sketches/MG6TNsEcm)
 * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
 * Kevin Lee -- [week4](https://www.wawastudio.design/computational-media/2019/10/2/week-4), [Modularity & Reusability](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
-* Leo Ouyang -- [Week 4 – Loops](https://leoouyang.com/itp/icm/week4), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
+* Leo Ouyang -- [Week 4](https://leoouyang.com/itp/icm/week-4-simple-pattern-generator), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
 * Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
 * Fanyi Pan -- [Week 4](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/106), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
 * Hyunseo Lee -- [Week4](https://hyunseo100.wordpress.com/2019/10/02/week04-icm/), [update_bamboo](https://editor.p5js.org/hyunseo100/sketches/jruOkeNYt)
@@ -150,7 +151,7 @@ function mousePressed(){
 * Caren Ye -- [Week3-bouncing-ball-game](https://www.carenwenqingye.com/post/week3-bouncing-ball-game), [Catch that egg](https://editor.p5js.org/caren.y/sketches/ENdpanNGt)
 * Boo Song --[week3](https://www.chunsongdesign.com/week03icm), [charging spider](https://editor.p5js.org/boosong/sketches/RqeyJSy2k)
 * Kevin Lee -- [Week3](https://www.wawastudio.design/computational-media/2019/9/25/week-3), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
-* Leo Ouyang -- [Week 3 – Conditionals](https://leoouyang.com/itp/icm/week3), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
+* Leo Ouyang -- [Week 3](https://leoouyang.com/itp/icm/week-3-feed-gumball), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
 * Hyunseo Lee -- [Week03](https://hyunseo100.wordpress.com/2019/09/24/week03/), [Bamboo Makes Panda Happy!](https://editor.p5js.org/hyunseo100/sketches/wwX88Pldk)
 * Hanyi Zhang -- [Title of Blog Post](Link to Blog Post),[Feed Gumball!](https://editor.p5js.org/Hanyi/sketches/2Ezajwspn)
 * Fanyi Pan -- [Week 3](https://fanyipan.wordpress.com/2019/09/25/week-3-2/), [Color Bounce](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
@@ -208,7 +209,7 @@ function mousePressed(){
 * Hanyi Zhang -- [Blog Week2](https://www.hanyizhang.com/itp-blog), [Smile Week 2](https://editor.p5js.org/Hanyi/sketches/oyC1Iu_C9)
 * Boo Song --[accidental](https://www.chunsongdesign.com/week02icm), [play with random mess](https://editor.p5js.org/boosong/sketches/ywdecZwyv) 
 * Kevin Lee -- [LOGOmation](https://wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
-* Leo Ouyang -- [Week 2 – Variables](https://leoouyang.com/itp/icm/week2), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
+* Leo Ouyang -- [Week 2](https://leoouyang.com/itp/icm/week-2-gumballs-happiness-score), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
 * Fanyi Pan -- [Week2:In and out of control](https://fanyipan.wordpress.com/2019/09/18/week-2-in-and-out-of-control/), [In and out of control](https://editor.p5js.org/pan-code/sketches/ra_j6NYLb) -- any other comments
 * Hyunseo Lee -- [Week02](https://wordpress.com/block-editor/post/hyunseo100.wordpress.com/108), [starrynight](https://editor.p5js.org/hyunseo100/sketches/Pd7YkeKuS) -- any other comments
 * Ruiqi Wang -- [Week 02](https://www.ruiqi.work/itp), [Space](https://editor.p5js.org/rw1693/sketches/VxwpGZfcx) -- any other comments
@@ -248,7 +249,7 @@ function mousePressed(){
 * Kevin Lee -- [Week01](https://www.wawastudio.design/computational-media), [LOGO](https://editor.p5js.org/kevinhb92/sketches/HrFCD5K9-) 
 * Sohaila Mosbeh -- [Hello There!](https://www.sohailamosbeh.com/blog/categories/commedia), [Trying To Save The World](https://editor.p5js.org/soh-bot/sketches/IgKSq1z2C) 
 * Xinyue Qian -- [Week 1](https://xinyueq.wordpress.com/portfolio/week-1-how-computation-apply-to-my-interests/), [Kent's Emoji](https://editor.p5js.org/monniqian/sketches/aNftaivSO) 
-* Leo Ouyang -- [Week 1 – Drawing](https://leoouyang.com/itp/icm/week1), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
+* Leo Ouyang -- [Week 1](https://leoouyang.com/itp/icm/week-1-draw-gumball-watterson), [Gumball Watterson](https://editor.p5js.org/leoyouyang/sketches/JEMjgqYhS)
 * Hanyi Zhang -- [[Blog](https://www.hanyizhang.com/itp-blog), [smile](https://editor.p5js.org/Hanyi/sketches/oxX73ugsL)]-- any other comment
 * Nicole Ginelli -- [Week 0101](https://www.notion.so/nicoleginelli/Class-1-a26a3b80190d45f28baf36bd5401722d), [selfie!](https://editor.p5js.org/nginelli/sketches/9FR2hlM03)
 * Caren Ye -- [So, it all starts now](https://www.carenwenqingye.com/post/so-it-all-starts-now), [some creature](https://editor.p5js.org/caren.y/sketches/NKdqPbGVu) -- any other comments
