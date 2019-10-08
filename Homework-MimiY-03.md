@@ -37,6 +37,7 @@
 * Ben -- [Redrawing Rick](https://wp.nyu.edu/benjaminmoll/redrawing-rick-sanchez-with-objects-arrays-and-functions/),[Rick with Objects](https://editor.p5js.org/benjamin-moll/sketches/UAWVxlzxC)
 * Nok -- [Moon](https://editor.p5js.org/nj1144/sketches/DFom7uHk8)
 * Shannel -- [eye re-draw](https://editor.p5js.org/Shanneldoshi-NYU/sketches/SGKo42Bs9)
+* Sarah -- [Blog: Patterns and Functions] (https://sal5014.wixsite.com/itpblogs/post/icm-week-5-patterns-and-functions)
 
 ***
 
