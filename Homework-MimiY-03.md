@@ -38,6 +38,7 @@
 * Nok -- [Moon](https://editor.p5js.org/nj1144/sketches/DFom7uHk8)
 * Shannel -- [eye re-draw](https://editor.p5js.org/Shanneldoshi-NYU/sketches/SGKo42Bs9)
 * Sarah -- [Blog: Patterns and Functions] (https://sal5014.wixsite.com/itpblogs/post/icm-week-5-patterns-and-functions)
+* Benben -- [pink wave](https://editor.p5js.org/bf1327/sketches/xBqBfrl2d)
 
 ***
 
