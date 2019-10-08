@@ -30,6 +30,7 @@
    * How to combine two functions that should be functioned in setup() and draw() with same variables into one function？
    * can we set up function which returns values with parameters, then it can be used many times in different functions?()----Wei
    * I made a rollover moustache into a function, and drawing a head to put the moustache on a separate function, but no matter how I order these two things - call moustache function before/after draw head function, define moustache function before/after define draw head function - the moustache always seems to be drawing behind the head. How do I get it to draw in front of the head?? -Julia
+   * How can I make 4 mouse sensitive 3-d rectangles made up of lines (like my sketch but with 4 3-d squares instead of 1) - Lizzy 
 
 #### Homework Links
    * Tianjun -- [Sketch](https://editor.p5js.org/Tianjun7777777/sketches/1vlR5H9QH)
