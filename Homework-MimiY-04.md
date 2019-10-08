@@ -39,6 +39,8 @@
    * Lulu--[sketch](https://editor.p5js.org/jiaolyulu/sketches/Aa5mBMEh5)
    * Pippa-- [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k)
    * Julia -- [Sketch](https://editor.p5js.org/notoriousblt/sketches/81nIHVyrG)
+   * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/OV2YAWGjs)
+  
 
 ***
 
