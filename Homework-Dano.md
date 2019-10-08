@@ -31,15 +31,15 @@
    * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
 * Leo Ouyang -- [Week 5](https://leoouyang.com/itp/icm/week-5-misty-glass-window), [Misty Glass Window](https://editor.p5js.org/leoyouyang/sketches/9tEhajH7D)
 * Sohaila Mosbeh -- [Week05_Screaming Females](https://www.sohailamosbeh.com/post/screaming-females), [Screaming Females](https://editor.p5js.org/soh-bot/sketches/HJ_3-DUD4) -- any other comments
-* Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Caren Ye -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+* Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Caren Ye -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
+* Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
+* Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 
 ***
 
