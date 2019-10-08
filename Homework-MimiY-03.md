@@ -246,6 +246,7 @@ Create a sketch that includes (all of these):
    * Complete the [Worksheet](https://docs.google.com/document/d/1LDlacrMSbLuFoeU8hsNCnCrKo5QGLkYlDcfXqB4zR5U/edit?usp=sharing)
 
 ### DO: 
+   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
    * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
       1. Make one single object with just variables.
       1. Put one or more functions in the object.
