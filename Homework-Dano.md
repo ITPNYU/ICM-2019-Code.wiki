@@ -29,7 +29,7 @@
    * Your question here
 #### Homework Links
    * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
-* Your Name -- [Week 5](https://leoouyang.com/itp/icm/week-5-misty-glass-window), [Misty Glass Window](https://editor.p5js.org/leoyouyang/sketches/9tEhajH7D)
+* Leo Ouyang -- [Week 5](https://leoouyang.com/itp/icm/week-5-misty-glass-window), [Misty Glass Window](https://editor.p5js.org/leoyouyang/sketches/9tEhajH7D)
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 ***
