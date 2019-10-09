@@ -41,7 +41,7 @@
    * Fanyi Pan -- [Week 5](https://fanyipan.wordpress.com/2019/10/09/week-5-2/), [Draw Something](https://editor.p5js.org/pan-can-code/sketches/WRH90U1tj)
    * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
    * Sherry Liu -- Title of Blog Post](Link to Blog Post), [SSG2](https://editor.p5js.org/sherryliulxy/sketches/DkT5Vo2nN)
-   * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [So Many Balls](https://editor.p5js.org/rw1693/sketches/BqsvxKqBd)
 
 ***
 
