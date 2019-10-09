@@ -43,7 +43,7 @@
 * Rachel -- [pizza time](https://editor.p5js.org/rcc428/sketches/L-v0ldTcz) 
 * Pablo --[bouncing snake](https://editor.p5js.org/pablomahave/sketches/t70Bq-etv)
 * Mingxi --[Drums](https://editor.p5js.org/moremoreismore/sketches/NKXXfEhrx)
-* Sheng --[bouncing]https://editor.p5js.org/zjsheng0502/sketches/YZhDp19ba
+* Sheng --[bouncing](https://editor.p5js.org/zjsheng0502/sketches/YZhDp19ba)
 
 ***
 
