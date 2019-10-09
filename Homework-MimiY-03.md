@@ -40,6 +40,7 @@
 * Sarah -- [Blog: Patterns and Functions] (https://sal5014.wixsite.com/itpblogs/post/icm-week-5-patterns-and-functions)
 * Benben -- [pink wave](https://editor.p5js.org/bf1327/sketches/xBqBfrl2d)
 * Gil -- [organized face](https://editor.p5js.org/gsper/sketches/Mwc66h96_)
+* Rachel -- [pizza time](https://editor.p5js.org/rcc428/sketches/L-v0ldTcz) 
 
 ***
 
