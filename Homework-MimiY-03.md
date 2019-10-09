@@ -156,7 +156,7 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-   * Samuel Sords -- [self portrait](https://editor.p5js.org/SamuelSords/sketches/1ZMQN9itT)
+   * Samuel Sords -- [ghost face](https://editor.p5js.org/SamuelSords/sketches/BnZEPkhOX)
    * sydney meyers -- [blog post](https://www.sydneymeyers.works/computational-media/2019/9/16/week-2-1), [pixel portrait week 2](https://editor.p5js.org/meyerss/sketches/P3qsiZlTt)
    * Ben Moll -- [week 2 blog](https://wp.nyu.edu/benjaminmoll/week-2-sketch-redux/)([week 2 sketch](https://editor.p5js.org/benjamin-moll/sketches/YryKs73-b))
    * Nok Jangkamolkulchai -- [blog post](https://nakamolj.wixsite.com/nokj/post/week-2), [week 2 portrait](https://editor.p5js.org/nj1144/sketches/GUZqtXs8f)
@@ -241,6 +241,7 @@ Create a sketch that includes (all of these):
 * Filmon Abraham -- [Blog Post] (https://filmon.myportfolio.com/blog), [MOOO!] (https://editor.p5js.org/filmonabraham/sketches/Yvhj8iTWS)
 * Sheng Zhoujian [sketch](https://zs1569.wixsite.com/zhoujian-sheng)
 * Sarah Liriano [Blog Post] (https://sal5014.wixsite.com/itpblogs/post/icm-week-1-drawing-with-code) 
+* Samuel Sords -- [self portrait](https://editor.p5js.org/SamuelSords/sketches/1ZMQN9itT)
 
 ***
 
