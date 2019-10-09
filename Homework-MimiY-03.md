@@ -42,6 +42,7 @@
 * Gil -- [organized face](https://editor.p5js.org/gsper/sketches/Mwc66h96_)
 * Rachel -- [pizza time](https://editor.p5js.org/rcc428/sketches/L-v0ldTcz) 
 * Pablo --[bouncing snake](https://editor.p5js.org/pablomahave/sketches/t70Bq-etv)
+* Mingxi --[Drums](https://editor.p5js.org/moremoreismore/sketches/NKXXfEhrx)
 
 ***
 
