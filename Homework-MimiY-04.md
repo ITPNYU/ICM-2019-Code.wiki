@@ -47,7 +47,8 @@
    * Nikhil -- [Sketch] (https://editor.p5js.org/nkumar23/sketches/ZMkvb8N4b)
   * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/1e5CUMzLu)
    * Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/4yqlwS4Pd)
-   *Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/dO8vURp0s)
+  
+ * Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/dO8vURp0s)
 
 ***
 
