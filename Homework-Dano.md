@@ -26,7 +26,9 @@
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here
+   * Can we go over how to repeat/ draw multiples of a function without repeating the function (ex naming it function2 and calling it in draw again? - Nicole 
+   * How can I use complex shapes as masks/ clipping masks? - Nicole 
+
 #### Homework Links
    * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
    * Leo Ouyang -- [Week 5](https://leoouyang.com/itp/icm/week-5-misty-glass-window), [Misty Glass Window](https://editor.p5js.org/leoyouyang/sketches/9tEhajH7D)
