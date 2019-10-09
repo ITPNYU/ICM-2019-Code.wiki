@@ -283,7 +283,7 @@ function mousePressed(){
    * Go further with a current project or pick up on something that you thought of before but were unable to do yet.  To show in class.  
 
 ### READ / WATCH
-   * [Review any videos you find intersting](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
+   * [Review any videos you find intersting](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) 
 
 ### Examples
    * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
