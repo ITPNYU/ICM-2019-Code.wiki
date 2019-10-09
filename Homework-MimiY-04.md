@@ -48,6 +48,7 @@
   * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/1e5CUMzLu), [blog](http://cdacanay.com/itp-blog)
    * Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/4yqlwS4Pd)
  * Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/dO8vURp0s)
+* Cy -- [sketch](https://editor.p5js.org/cyberwitch666/sketches/ZsHsBimqG)
 
 ***
 
