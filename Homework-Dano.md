@@ -33,7 +33,7 @@
    * Sohaila Mosbeh -- [Week05_Screaming Females](https://www.sohailamosbeh.com/post/screaming-females), [Screaming Females](https://editor.p5js.org/soh-bot/sketches/HJ_3-DUD4) -- any other comments
    *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Caren Ye -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Caren Ye -- Title of Blog Post](Link to Blog Post), [clicking face](https://editor.p5js.org/caren.y/sketches/VMOByX19E)
    * Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
    * Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
