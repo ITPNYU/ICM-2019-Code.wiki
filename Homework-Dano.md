@@ -39,7 +39,7 @@
    * Boo Song -- [week05](https://www.chunsongdesign.com/week05icm), [balloon#03](https://editor.p5js.org/boosong/sketches/6JOFDEfG9) 
    * Hanyi Zhang -- [week 5](https://www.hanyizhang.com/icm-blog),[flies all over the place](https://editor.p5js.org/Hanyi/sketches/VAlHkJ419)
    * Fanyi Pan -- [Week 5](https://fanyipan.wordpress.com/2019/10/09/week-5-2/), [Draw Something](https://editor.p5js.org/pan-can-code/sketches/WRH90U1tj)
-   * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
+   * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Doors](https://editor.p5js.org/hyunseo100/sketches/PHAHxWki9) 
    * Sherry Liu -- [Week5](https://sherryliulxy.wixsite.com/itp2019/week-4-snake-game-2), [SSG2](https://editor.p5js.org/sherryliulxy/sketches/DkT5Vo2nN)
    * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [So Many Balls](https://editor.p5js.org/rw1693/sketches/BqsvxKqBd)
 
