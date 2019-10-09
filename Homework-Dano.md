@@ -280,14 +280,10 @@ function mousePressed(){
 
 ### DO: 
    * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
-   * Go further with a current project or pick up on something that you thought of before but were unable to do yet.  To show in class.  
+   * Go further with a current project or pick up on something that you thought of before but were unable to do yet. Try to have some fun.
 
 ### READ / WATCH
    * [Review any videos you find intersting](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) 
-
-### Examples
-   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
-   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
