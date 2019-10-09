@@ -26,7 +26,7 @@
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Can we go over how to repeat/ draw multiples of a function without repeating the function (ex naming it function2 and calling it in draw again? - Nicole 
+   * Can we go over how to repeat/ draw multiples of a function without repeating the function (ex. naming it function2 and calling it in draw again?) - Nicole 
    * How can I use complex shapes as masks/ clipping masks? - Nicole 
 
 #### Homework Links
