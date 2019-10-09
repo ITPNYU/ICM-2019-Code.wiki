@@ -30,7 +30,7 @@
    * How can I use complex shapes as masks/ clipping masks? - Nicole 
 
 #### Homework Links
-   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
+   * Kevin Lee -- [2nd part failed....](https://www.wawastudio.design/computational-media/2019/10/9/fidget-spinning), [fidget spinner](https://editor.p5js.org/kevinhb92/sketches/jgTcYL75T) -- any other comments
    * Leo Ouyang -- [Week 5](https://leoouyang.com/itp/icm/week-5-misty-glass-window), [Misty Glass Window](https://editor.p5js.org/leoyouyang/sketches/9tEhajH7D)
    * Sohaila Mosbeh -- [Week05_Screaming Females](https://www.sohailamosbeh.com/post/screaming-females), [Screaming Females](https://editor.p5js.org/soh-bot/sketches/HJ_3-DUD4) -- any other comments
    *  Nicole Ginelli -- [Week 5 Masks/Gradients](https://www.notion.so/nicoleginelli/Class-5-0572b82acedf406884247427c93073ba), [Orbs](https://editor.p5js.org/nginelli/sketches/bHPnv_D1k), [Gradient](https://editor.p5js.org/nginelli/sketches/MUDOpoHLp) -- I don't fully understand how the gradient's color is working
