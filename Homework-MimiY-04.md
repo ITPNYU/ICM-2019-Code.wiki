@@ -46,6 +46,7 @@
    * Beste -- [skecth](https://editor.p5js.org/bestesaylar/sketches/n-czMWrlY)
    * Nikhil -- [Sketch] (https://editor.p5js.org/nkumar23/sketches/ZMkvb8N4b)
   * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/1e5CUMzLu)
+   * Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/4yqlwS4Pd)
 
 ***
 
