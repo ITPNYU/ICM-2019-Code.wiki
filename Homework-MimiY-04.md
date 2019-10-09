@@ -40,7 +40,7 @@
    * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/PShen3Bu-)
    * Wei--[sketch](https://editor.p5js.org/veronicakang059/sketches/udDKjTVhf)
    * Lulu--[sketch](https://editor.p5js.org/jiaolyulu/sketches/Aa5mBMEh5)
-   * Pippa-- [sketch](https://editor.p5js.org/prk247/sketches/hfzeVTB1k)
+   * Pippa-- [sketch](https://editor.p5js.org/prk247/sketches/LgQy8RnIp)
    * Julia -- [Sketch](https://editor.p5js.org/notoriousblt/sketches/81nIHVyrG)
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/OV2YAWGjs)
    * Beste -- [skecth](https://editor.p5js.org/bestesaylar/sketches/n-czMWrlY)
