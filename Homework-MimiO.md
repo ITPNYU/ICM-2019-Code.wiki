@@ -138,3 +138,41 @@ The idea this week is to explore re-organizing your code. It is 100% legitimate 
 * Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
 * [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
 * [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+
+## Week 6
+
+Next week will be your final week of class with me! We'll have a brief lesson, you'll get a chance to present your work, and then we will wrap up your half semester of ICM Code and prepare you to move on to ICM: Media! 
+
+### Assignment 
+Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+1. Make one single object with just variables.
+2. Put one or more functions in the object.
+3. Try manually making two objects.
+4. Duplicate the object using an array and make as many as you like!
+If you are already working with classes/objects and arrays:
+1. Re-organize / break-down your classes into the "smallest functional units" possible.
+2. Try different ways to have your objects "communicate" with each other in some way.
+In the end the goal is to have code in draw() that only makes calls to objects. Something like:
+
+`function draw() {`
+  `background(0);`
+  
+  `// A single object`
+  `apple.chop();`
+  `// Another object`
+  `orange.peel();`
+  
+  `// Calling a function on all of the objects in an array`
+  `for (var i = 0; i < grapes.length; i++) {`
+    `grapes[i].pluck();`
+  `}`
+`}`
+
+### Read and Watch for Next Week 
+Videos 8.1-8.10
+More resources from syllabus
+p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+Examples
+Video Examples
+Getting Started with p5.js Chapters 13_05 + 13_06
