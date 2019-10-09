@@ -1,3 +1,36 @@
+
+## Week 6
+### RESOURCES FROM CLASS
+   * 
+
+### TEST YOURSELF
+   * Complete the [Worksheet](https://docs.google.com/document/d/1q5clU-yyqaDq3S2yOnY8o1wrEMIzgcR2iRqs8XK-Y-A/edit)
+
+### DO: 
+   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
+   * Go further with a current project or pick up on something that you thought of before but were unable to do yet. Try to have some fun.
+
+### READ / WATCH
+   * [Review any videos you find intersting](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) 
+   * [Look over the schedule for second half of the semester](https://github.com/ITPNYU/ICM-2019-Media)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+    
+#### Homework Links
+   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Caren Ye -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
+   * Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
+   * Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Array of Bouncing Balls (beware this promotes a bad habit, objects will be better)](https://editor.p5js.org/dano/sketches/U5kMnO0Ti)
@@ -270,35 +303,3 @@ function mousePressed(){
 * Ruiqi Wang -- [week 01](https://www.ruiqi.work/itp), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
 
 ***
-
-## Week 6
-### RESOURCES FROM CLASS
-   * 
-
-### TEST YOURSELF
-   * Complete the [Worksheet](https://docs.google.com/document/d/1q5clU-yyqaDq3S2yOnY8o1wrEMIzgcR2iRqs8XK-Y-A/edit)
-
-### DO: 
-   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
-   * Go further with a current project or pick up on something that you thought of before but were unable to do yet. Try to have some fun.
-
-### READ / WATCH
-   * [Review any videos you find intersting](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) 
-   * [Look over the schedule for second half of the semester](https://github.com/ITPNYU/ICM-2019-Media)
-
-#### Questions ([example questions](Example-Questions))
-   * Your question here.
-    
-#### Homework Links
-   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Caren Ye -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
-   * Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
-   * Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
