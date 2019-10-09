@@ -45,7 +45,7 @@
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/OV2YAWGjs)
    * Beste -- [skecth](https://editor.p5js.org/bestesaylar/sketches/n-czMWrlY)
    * Nikhil -- [Sketch] (https://editor.p5js.org/nkumar23/sketches/ZMkvb8N4b)
-  
+  * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/1e5CUMzLu)
 
 ***
 
