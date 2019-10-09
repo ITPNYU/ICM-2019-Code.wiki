@@ -142,8 +142,6 @@ The idea this week is to explore re-organizing your code. It is 100% legitimate 
 
 ## Week 6
 
-Next week will be your final week of class with me! We'll have a brief lesson, you'll get a chance to present your work, and then we will wrap up your half semester of ICM Code and prepare you to move on to ICM: Media! 
-
 ### Assignment 
 Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
 1. Make one single object with just variables.
@@ -154,25 +152,30 @@ If you are already working with classes/objects and arrays:
 1. Re-organize / break-down your classes into the "smallest functional units" possible.
 2. Try different ways to have your objects "communicate" with each other in some way.
 In the end the goal is to have code in draw() that only makes calls to objects. Something like:
-
-`function draw() {`
-  `background(0);`
+```
+function draw() {
+  background(0);
   
-  `// A single object`
-  `apple.chop();`
-  `// Another object`
-  `orange.peel();`
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
   
-  `// Calling a function on all of the objects in an array`
-  `for (var i = 0; i < grapes.length; i++) {`
-    `grapes[i].pluck();`
-  `}`
-`}`
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
 
 ### Read and Watch for Next Week 
 Videos 8.1-8.10
-More resources from syllabus
+
+###More resources from syllabus
 p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
 Examples
 Video Examples
 Getting Started with p5.js Chapters 13_05 + 13_06
+
+### A Final Note 
+Next week will be your final week of class with me! We'll have a brief lesson, you'll get a chance to present your work, and then we will wrap up your half semester of ICM Code and prepare you to move on to ICM: Media! 
