@@ -284,10 +284,11 @@ function mousePressed(){
 
 ### READ / WATCH
    * [Review any videos you find intersting](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw) 
+   * [Look over the schedule for second half of the semester](https://github.com/ITPNYU/ICM-2019-Media)
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
- 
+    
 #### Homework Links
    * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Leo Ouyang -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
