@@ -171,7 +171,7 @@ function draw() {
 ### Read and Watch for Next Week 
 Videos 8.1-8.10
 
-###More resources from syllabus
+### More resources from syllabus
 p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
 Examples
 Video Examples
