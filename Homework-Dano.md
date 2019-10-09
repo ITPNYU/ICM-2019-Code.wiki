@@ -35,7 +35,7 @@
    * Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Caren Ye -- Title of Blog Post](Link to Blog Post), [clicking face](https://editor.p5js.org/caren.y/sketches/VMOByX19E)
    * Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
-   * Hanyi Zhang -- [week 5](https://www.hanyizhang.com/icm-blog)[flies all over the place](https://editor.p5js.org/Hanyi/sketches/VAlHkJ419)
+   * Hanyi Zhang -- [week 5](https://www.hanyizhang.com/icm-blog),[flies all over the place](https://editor.p5js.org/Hanyi/sketches/VAlHkJ419)
    * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
    * Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
