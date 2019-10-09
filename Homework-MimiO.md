@@ -169,12 +169,11 @@ function draw() {
 ```
 
 ### Read and Watch for Next Week 
-Videos 8.1-8.10
+[Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
 
 ### More resources from syllabus
 p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
-Examples
-Video Examples
+[Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
 Getting Started with p5.js Chapters 13_05 + 13_06
 
 ### A Final Note 
