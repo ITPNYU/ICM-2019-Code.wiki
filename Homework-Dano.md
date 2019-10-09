@@ -36,7 +36,7 @@
    * Caren Ye -- Title of Blog Post](Link to Blog Post), [clicking face](https://editor.p5js.org/caren.y/sketches/VMOByX19E)
    * Boo Song -- [week05](https://www.chunsongdesign.com/week05icm), [balloon#03](https://editor.p5js.org/boosong/sketches/6JOFDEfG9) 
    * Hanyi Zhang -- [week 5](https://www.hanyizhang.com/icm-blog),[flies all over the place](https://editor.p5js.org/Hanyi/sketches/VAlHkJ419)
-   * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Draw Something](https://editor.p5js.org/pan-can-code/sketches/WRH90U1tj)
    * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
    * Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
