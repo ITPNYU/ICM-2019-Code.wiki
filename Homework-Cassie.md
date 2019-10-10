@@ -166,6 +166,8 @@ Create a sketch that includes (all of these):
 ### RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+   * [Array of Numbers](https://editor.p5js.org/cassie/sketches/H1qYjUb5m)
+   * [Array of Objects](https://editor.p5js.org/cassie/sketches/qcQ1TcAPW)
 
 ### TEST YOURSELF
    * Complete the [Worksheet](https://docs.google.com/document/d/18d42OQSbtOrqKNKLThMNtqwRM6QzNMFPEfnA0SkxSek/edit?usp=sharing)
