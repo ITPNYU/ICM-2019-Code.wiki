@@ -166,8 +166,11 @@ Create a sketch that includes (all of these):
 ### RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * [Array of Numbers](https://editor.p5js.org/cassie/sketches/H1qYjUb5m)
-   * [Array of Objects](https://editor.p5js.org/cassie/sketches/qcQ1TcAPW)
+   * [Worksheet 4, Q1](https://editor.p5js.org/cassie/sketches/o1BNxvSyJ)
+   * [Random Lines](https://editor.p5js.org/cassie/sketches/j7V1BpuFf)
+   * [Storing Mouse Positions](https://editor.p5js.org/cassie/sketches/tFL7wI5-N)
+   * [Bouncing balls, with arrays](https://editor.p5js.org/cassie/sketches/ck4ZvnpQJ)
+   * [Bouncing balls, with classes](https://editor.p5js.org/cassie/sketches/i00yWkK18)
 
 ### TEST YOURSELF
    * Complete the [Worksheet](https://docs.google.com/document/d/18d42OQSbtOrqKNKLThMNtqwRM6QzNMFPEfnA0SkxSek/edit?usp=sharing)
