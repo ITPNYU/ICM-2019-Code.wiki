@@ -7,7 +7,7 @@
    * Complete the [Worksheet](https://docs.google.com/document/d/1q5clU-yyqaDq3S2yOnY8o1wrEMIzgcR2iRqs8XK-Y-A/edit)
 
 ### DO: 
-   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
+   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Please have a sentence or two at the beginning talking about your process of why you ended up doing what you did.  Then what you did, and finally how you did it.  Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
    * Go further with a current project or pick up on something that you thought of before but were unable to do yet. Try to have some fun.
 
 ### READ / WATCH
