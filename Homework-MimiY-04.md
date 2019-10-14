@@ -51,6 +51,8 @@ function draw() {
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Lulu -- [MY BLOG POST](https://jiaolyuluwebsite.netlify.com/course/icm/post.4/), [CODE OF SKETCH](https://editor.p5js.org/jiaolyulu/sketches/hNSwYbjB5)
+
 
 ***
 
