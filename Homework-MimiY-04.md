@@ -47,12 +47,14 @@ function draw() {
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
-   * What is the difference between array and arrayList? --Lulu
+   * What is the difference between array and arrayList? --Lulu 
+   * How do you make multiple classes, for example, I wanted to make another type of shape that falls from the tops of the screen but wasn't sure how I could use multiple classes without getting all of the variable mixed up? 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Lulu -- [MY BLOG POST](https://jiaolyuluwebsite.netlify.com/course/icm/post.4/), [CODE OF SKETCH](https://editor.p5js.org/jiaolyulu/sketches/hNSwYbjB5)
    * Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/yE2RQOihm)
+   * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/Gf7BDbdBz)
 
 
 ***
