@@ -58,6 +58,7 @@ function draw() {
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/Gf7BDbdBz)
 * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/kvBuIHi__), [blog](http://cdacanay.com/itp-blog)
 * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/eOXXDKMmc)
+* Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
 
 
 ***
