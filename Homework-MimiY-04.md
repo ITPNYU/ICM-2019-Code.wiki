@@ -49,6 +49,7 @@ function draw() {
 #### Questions ([example questions](Example-Questions))
    * What is the difference between array and arrayList? --Lulu 
    * How do you make multiple classes, for example, I wanted to make another type of shape that falls from the tops of the screen but wasn't sure how I could use multiple classes without getting all of the variable mixed up? -- Lizzy 
+   * Can we go over the 'Extend' chapter? I can't figure out how to get BrowserSync working on my computer. - Pippa
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
