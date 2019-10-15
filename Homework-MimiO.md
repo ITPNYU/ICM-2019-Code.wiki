@@ -178,3 +178,8 @@ Getting Started with p5.js Chapters 13_05 + 13_06
 
 ### A Final Note 
 Next week will be your final week of class with me! We'll have a brief lesson, you'll get a chance to present your work, and then we will wrap up your half semester of ICM Code and prepare you to move on to ICM: Media! 
+
+
+## Week 7 
+### Assignment
+Prepare yourselves for ICM Media by watching the first 2 video tutorials listed on this page under the heading [Basics](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md). You may also receive more instructions from Lisa.  
