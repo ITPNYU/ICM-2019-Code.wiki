@@ -56,7 +56,7 @@ function draw() {
    * Lulu -- [MY BLOG POST](https://jiaolyuluwebsite.netlify.com/course/icm/post.4/), [CODE OF SKETCH](https://editor.p5js.org/jiaolyulu/sketches/hNSwYbjB5)
    * Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/yE2RQOihm)
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/Gf7BDbdBz)
-* Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/kvBuIHi__)
+* Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/kvBuIHi__), [blog](http://cdacanay.com/itp-blog)
 * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/eOXXDKMmc)
 
 
