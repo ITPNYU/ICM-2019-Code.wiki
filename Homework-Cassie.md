@@ -14,6 +14,57 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
 
+## Week 6
+### RESOURCES FROM CLASS
+   * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+   * [Worksheet 4, Q1](https://editor.p5js.org/cassie/sketches/o1BNxvSyJ)
+   * [Random Lines](https://editor.p5js.org/cassie/sketches/j7V1BpuFf)
+   * [Storing Mouse Positions](https://editor.p5js.org/cassie/sketches/tFL7wI5-N)
+   * [Bouncing balls, with arrays](https://editor.p5js.org/cassie/sketches/ck4ZvnpQJ)
+   * [Bouncing balls, with classes](https://editor.p5js.org/cassie/sketches/i00yWkK18)
+
+### TEST YOURSELF
+   * Complete the [Worksheet](https://docs.google.com/document/d/18d42OQSbtOrqKNKLThMNtqwRM6QzNMFPEfnA0SkxSek/edit?usp=sharing)
+
+### DO: 
+   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
+   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+      1. Make one single object with just variables.
+      1. Put one or more functions in the object.
+      1. Try manually making two objects.
+      1. Duplicate the object using an array and make as many as you like!
+   * If you are already working with classes/objects and arrays:
+      1. Re-organize / break-down your classes into the "smallest functional units" possible.
+      1. Try different ways to have your objects "communicate" with each other in some way.
+   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+### READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+### Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+***
+
 ## Week 5
 * RESOURCES FROM CLASS:
   * [Bouncing Ball with functions](https://editor.p5js.org/cassie/sketches/cvy1VZLEw)
@@ -159,56 +210,4 @@ Create a sketch that includes (all of these):
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-***
-
-## Week 6
-### RESOURCES FROM CLASS
-   * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
-   * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * [Worksheet 4, Q1](https://editor.p5js.org/cassie/sketches/o1BNxvSyJ)
-   * [Random Lines](https://editor.p5js.org/cassie/sketches/j7V1BpuFf)
-   * [Storing Mouse Positions](https://editor.p5js.org/cassie/sketches/tFL7wI5-N)
-   * [Bouncing balls, with arrays](https://editor.p5js.org/cassie/sketches/ck4ZvnpQJ)
-   * [Bouncing balls, with classes](https://editor.p5js.org/cassie/sketches/i00yWkK18)
-
-### TEST YOURSELF
-   * Complete the [Worksheet](https://docs.google.com/document/d/18d42OQSbtOrqKNKLThMNtqwRM6QzNMFPEfnA0SkxSek/edit?usp=sharing)
-
-### DO: 
-   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
-   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
-      1. Make one single object with just variables.
-      1. Put one or more functions in the object.
-      1. Try manually making two objects.
-      1. Duplicate the object using an array and make as many as you like!
-   * If you are already working with classes/objects and arrays:
-      1. Re-organize / break-down your classes into the "smallest functional units" possible.
-      1. Try different ways to have your objects "communicate" with each other in some way.
-   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
-
-```javascript
-function draw() {
-  background(0);
-  
-  // A single object
-  apple.chop();
-  // Another object
-  orange.peel();
-  
-  // Calling a function on all of the objects in an array
-  for (var i = 0; i < grapes.length; i++) {
-    grapes[i].pluck();
-  }
-}
-```
-
-### READ / WATCH
-   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
-   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
-   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
-
-### Examples
-   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
-   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
