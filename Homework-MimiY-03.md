@@ -87,7 +87,7 @@ function draw() {
    * Your question here
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Samuel Sords -- [coin face observing the abstrack](https://editor.p5js.org/SamuelSords/sketches/1ZMQN9itT)
+* Samuel Sords -- [coin face observing the abstract](https://editor.p5js.org/SamuelSords/sketches/1ZMQN9itT)
 * Filmon Abraham -- [Waterfall w/ functions](https://editor.p5js.org/filmonabraham/sketches/kzMmSOZN0k)
 * Tina - [Fish in Waves with Functions](https://editor.p5js.org/falsesugar/sketches/ytK_sAC2B), [Interactive Self Portrait with Functions](https://editor.p5js.org/falsesugar/sketches/DPLCHztdF)
 * Emily -- [Plaid with Functions](https://editor.p5js.org/madebyemily/sketches/K-SbuFAbc)
