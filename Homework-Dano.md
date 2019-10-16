@@ -18,7 +18,7 @@
    * Your question here.
     
 #### Homework Links
-   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Kevin Lee -- [Title of Blog Post](Link to Blog Post), [3D Pipe](https://editor.p5js.org/kevinhb92/sketches/5cXm2fNZ8)
    * Leo Ouyang -- [Week 6](https://leoouyang.com/itp/icm/week-6-profile-picture-generator), [Profile Picture Maker](https://editor.p5js.org/leoyouyang/sketches/mvEbQO5r7)
    * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
