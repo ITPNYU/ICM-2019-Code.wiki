@@ -21,7 +21,6 @@
    * Kevin Lee -- [week 6](https://www.wawastudio.design/computational-media), [3D Pipe](https://editor.p5js.org/kevinhb92/sketches/5cXm2fNZ8)
    * Leo Ouyang -- [Week 6](https://leoouyang.com/itp/icm/week-6-profile-picture-generator), [Profile Picture Maker](https://editor.p5js.org/leoyouyang/sketches/mvEbQO5r7)
    * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Monni Qian -- Title of Blog Post](Link to Blog Post), [Let's make some noise](https://editor.p5js.org/monniqian/sketches/GZc6CxjNM)
    * Nicole Ginelli -- [Week 6](https://www.notion.so/nicoleginelli/Class-6-f75d5ea9f2684f0f9a217cf8a1a81c54), [Cloud Talk](https://editor.p5js.org/nginelli/sketches/lPPTs7xrs)
    * Caren Ye -- [Week6](https://www.carenwenqingye.com/post/week-6-ghosty-interactive-video-part1), [Ghosty Audiovisual](https://editor.p5js.org/caren.y/sketches/fFzliAbae)
