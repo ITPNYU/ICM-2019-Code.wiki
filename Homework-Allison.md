@@ -210,6 +210,10 @@ See also:
 * [CSS reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 * [Learn Layout](http://learnlayout.com/): a great guide to writing CSS
 
+### Read and watch for next week
+
+* [Curriculum for ICM: Media Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
+
 ## Final Project Documentation
 
 It's up to you to figure out how to best document your project, here are some guidelines if you aren't sure what to include.
