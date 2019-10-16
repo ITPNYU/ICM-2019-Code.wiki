@@ -65,6 +65,7 @@ function draw() {
 * Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/qmd25CBCH) [blog](https://nikhilkumar.media/blog/2019/10/16/icm-midterm-and-the-never-ending-music-machine)
 * Beste -- [sketch](https://editor.p5js.org/bestesaylar/sketches/KrhI9XGGr)
 * Cy -- [sketch](https://editor.p5js.org/cyberwitch666/sketches/E8CVwJ_-r)
+* Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/Cvhy1js_S)
 
 
 ***
