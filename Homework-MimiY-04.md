@@ -60,6 +60,7 @@ function draw() {
 * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/eOXXDKMmc)
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
 * Julia -- [sketch](https://editor.p5js.org/notoriousblt/sketches/jESTXS1Nx)
+* Wen -- [sketch](https://editor.p5js.org/wenchen1114/sketches/sYwxyjA8a)
 
 
 ***
