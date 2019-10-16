@@ -1,5 +1,6 @@
 ## Week 7
 ### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
    - [HTML Elements and CSS]
    - [element.position()]
    - [input() callback]
