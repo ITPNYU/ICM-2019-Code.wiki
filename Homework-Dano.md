@@ -23,7 +23,7 @@
    * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Nicole Ginelli -- [Week 6](https://www.notion.so/nicoleginelli/Class-6-f75d5ea9f2684f0f9a217cf8a1a81c54), [Title of Sketch](Link to Sketch)
+   * Nicole Ginelli -- [Week 6](https://www.notion.so/nicoleginelli/Class-6-f75d5ea9f2684f0f9a217cf8a1a81c54), [Cloud Talk](https://editor.p5js.org/nginelli/sketches/lPPTs7xrs)
    * Caren Ye -- [Week6](https://www.carenwenqingye.com/post/week-6-ghosty-interactive-video-part1), [Ghosty Audiovisual](https://editor.p5js.org/caren.y/sketches/fFzliAbae)
    * Boo Song --[week06](https://www.chunsongdesign.com/week06icm), [TV](https://editor.p5js.org/boosong/sketches/w9BsWVm3e) 
    * Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
