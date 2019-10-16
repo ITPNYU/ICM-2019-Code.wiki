@@ -50,6 +50,7 @@ function draw() {
    * What is the difference between array and arrayList? --Lulu 
    * How do you make multiple classes, for example, I wanted to make another type of shape that falls from the tops of the screen but wasn't sure how I could use multiple classes without getting all of the variable mixed up? -- Lizzy 
    * Can we go over the 'Extend' chapter? I can't figure out how to get BrowserSync working on my computer. - Pippa
+  * How can you make text (or something in general) only appear for a particular interval of time? Use case: have instructions appear for 10 seconds then go away. --Nikhil
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -61,6 +62,7 @@ function draw() {
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
 * Julia -- [sketch](https://editor.p5js.org/notoriousblt/sketches/jESTXS1Nx)
 * Wen -- [sketch](https://editor.p5js.org/wenchen1114/sketches/sYwxyjA8a)
+* Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/qmd25CBCH) [blog](https://nikhilkumar.media/blog/2019/10/16/icm-midterm-and-the-never-ending-music-machine)
 
 
 ***
