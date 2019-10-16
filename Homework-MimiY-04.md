@@ -55,7 +55,7 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Lulu -- [MY BLOG POST](https://jiaolyuluwebsite.netlify.com/course/icm/post.4/), [CODE OF SKETCH](https://editor.p5js.org/jiaolyulu/sketches/hNSwYbjB5)
    * Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/yE2RQOihm)
-   * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/Gf7BDbdBz)
+   * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/Gf7BDbdBz) [blog](https://www.lizzy-chiappini.com/icm/b7gxcga03di70rdhk61jgx89eqngpp)
 * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/kvBuIHi__), [blog](http://cdacanay.com/itp-blog)
 * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/eOXXDKMmc)
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
