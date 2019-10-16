@@ -23,7 +23,7 @@
    * Sohaila Mosbeh -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    *  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Monni Qian -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-   * Caren Ye -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Caren Ye -- Title of Blog Post](Link to Blog Post), [Ghosty Audiovisual](https://editor.p5js.org/caren.y/sketches/fFzliAbae)
    * Boo Song --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
    * Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
