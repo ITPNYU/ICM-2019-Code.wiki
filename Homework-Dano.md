@@ -27,7 +27,7 @@
    * Caren Ye -- [Week6](https://www.carenwenqingye.com/post/week-6-ghosty-interactive-video-part1), [Ghosty Audiovisual](https://editor.p5js.org/caren.y/sketches/fFzliAbae)
    * Boo Song --[week06](https://www.chunsongdesign.com/week06icm), [TV](https://editor.p5js.org/boosong/sketches/w9BsWVm3e) 
    * Hanyi Zhang -- [Week 6](https://www.hanyizhang.com/icm-blog), [Spanning Dots](https://editor.p5js.org/Hanyi/sketches/bEzMfk10R)
-   * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Draw some shapes](https://editor.p5js.org/pan-can-code/sketches/b4x5sCU3D)
    * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
    * Sherry Liu -- [Week6](https://sherryliulxy.wixsite.com/itp2019/week-7-impression-of-nyc), [:)](https://editor.p5js.org/sherryliulxy/sketches/y2JFJUDPn)
    * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
