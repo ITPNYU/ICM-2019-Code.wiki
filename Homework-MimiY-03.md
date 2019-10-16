@@ -1,8 +1,11 @@
 ## Week 7
 ### RESOURCES FROM CLASS
+   - [HTML Elements and CSS]
+   - [element.position()]
+   - [input() callback]
 
 #### Questions ([example questions](Example-Questions))
- - Your questions here
+   - Your questions here
 
 ### READ / WATCH
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
