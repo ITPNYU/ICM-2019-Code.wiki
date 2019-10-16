@@ -52,8 +52,8 @@ function draw() {
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Samuel Sords -- [coin face observing the abstract](https://editor.p5js.org/SamuelSords/sketches/1ZMQN9itT)
-   * Ben Moll -- [Creating Frogger.js](https://wp.nyu.edu/benjaminmoll/creating-frogger-js-midterm-icm-project/),[frogger](https://editor.p5js.org/benjamin-moll/sketches/L46g13nrD)
-   * Sydney -- [drawing tool](https://editor.p5js.org/meyerss/sketches/lcA9XxmlB)
+* Ben Moll -- [Creating Frogger.js](https://wp.nyu.edu/benjaminmoll/creating-frogger-js-midterm-icm-project/),[frogger](https://editor.p5js.org/benjamin-moll/sketches/L46g13nrD)
+* Sydney -- [drawing tool](https://editor.p5js.org/meyerss/sketches/lcA9XxmlB)
 * Emily -- [Drink Conveyor Belt](https://editor.p5js.org/madebyemily/sketches/sj6SNWexo), [Blog](https://emilyzhaoblog.wordpress.com/2019/10/16/06-objects-arrays/)
 * Nok -- [dots](https://editor.p5js.org/nj1144/sketches/XENfEclT2)
 * Benben -- [duck hero](https://editor.p5js.org/bf1327/sketches/9ZGMSBX1H)
