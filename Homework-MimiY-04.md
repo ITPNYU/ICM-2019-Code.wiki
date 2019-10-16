@@ -67,6 +67,7 @@ function draw() {
 * Cy -- [sketch](https://editor.p5js.org/cyberwitch666/sketches/E8CVwJ_-r)
 * Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/Cvhy1js_S)
 * Tianjun -- [sketch](https://editor.p5js.org/Tianjun7777777/sketches/csnKZYeCf)
+* Pippa --[sketch](https://editor.p5js.org/prk247/sketches/nuZGJJOYS)
 
 
 ***
