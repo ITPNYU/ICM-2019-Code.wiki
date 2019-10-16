@@ -60,6 +60,7 @@ function draw() {
 * Sarah -- [Feed Pizza Rat] (https://editor.p5js.org/sarahliriano/sketches/OqmtKCmwd)
 * Sheng -- [Don't forget your umbrella](https://editor.p5js.org/zjsheng0502/sketches/yauKkKUYM)
 * Tina -- [Blow Some Kisses](https://editor.p5js.org/falsesugar/sketches/WL8lXV6hh), [Blog Week 06](https://tina.pizza/itp/blow-some-kisses)
+* Pablo -- [the most frustrating eraser tool](https://editor.p5js.org/pablomahave/sketches/ifnGuUDlX)
 ***
 
 ## Week 5
@@ -310,4 +311,3 @@ Create a sketch that includes (all of these):
 * Samuel Sords -- [self portrait](https://editor.p5js.org/SamuelSords/sketches/1ZMQN9itT)
 
 ***
-
