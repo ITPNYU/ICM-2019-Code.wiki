@@ -64,6 +64,7 @@ function draw() {
 * Rachel -- [Biscuit Time](https://editor.p5js.org/rcc428/sketches/pxfvfegEC)
 * Filmon -- [Day&Night](https://editor.p5js.org/filmonabraham/sketches/dSaKCAbco)
 * Shannel -- [The Piggy Bank Game](https://editor.p5js.org/Shanneldoshi-NYU/sketches/ILcgN_PCk)
+* Mingxi -- [Drum + Serial](https://editor.p5js.org/moremoreismore/sketches/52sb58u5o)
 ***
 
 ## Week 5
