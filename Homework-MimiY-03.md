@@ -61,6 +61,7 @@ function draw() {
 * Sheng -- [Don't forget your umbrella](https://editor.p5js.org/zjsheng0502/sketches/yauKkKUYM)
 * Tina -- [Blow Some Kisses](https://editor.p5js.org/falsesugar/sketches/WL8lXV6hh), [Blog Week 06](https://tina.pizza/itp/blow-some-kisses)
 * Pablo -- [the most frustrating eraser tool](https://editor.p5js.org/pablomahave/sketches/ifnGuUDlX)
+* Rachel -- [Biscuit Time](https://editor.p5js.org/rcc428/sketches/wrsWBYHuD)
 ***
 
 ## Week 5
