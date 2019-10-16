@@ -302,4 +302,8 @@ function mousePressed(){
 * Hyunseo Lee -- [Week01](https://hyunseo100.wordpress.com/2019/09/11/week01-icm/), [self-portrait](https://editor.p5js.org/hyunseo100/sketches/Fdw0f6SOj) -- any other comments
 * Ruiqi Wang -- [week 01](https://www.ruiqi.work/itp), [shapes](https://editor.p5js.org/rw1693/sketches/MFSYxkl4r) 
 
-***
+## [On To the Next Half](https://github.com/ITPNYU/ICM-2019-Media)
+For Week 1, please watch the first 2 video tutorials listed on this page under the heading Basics:
+https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
+
+If you’re really into it, you can check out the additional videos listed below.
