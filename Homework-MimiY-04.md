@@ -59,7 +59,7 @@ function draw() {
    * Lizzy -- [sketch](https://editor.p5js.org/etc319/sketches/Gf7BDbdBz) [blog](https://www.lizzy-chiappini.com/icm/b7gxcga03di70rdhk61jgx89eqngpp)
 * Christina -- [sketch](https://editor.p5js.org/cdacanay/sketches/kvBuIHi__), [blog](http://cdacanay.com/itp-blog)
 * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/eOXXDKMmc)
-* Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
+* Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT),[blog](https://wp.nyu.edu/weikang/icm_week07_midterm-project_-posenet-and-array/)
 * Julia -- [sketch](https://editor.p5js.org/notoriousblt/sketches/jESTXS1Nx)
 * Wen -- [sketch](https://editor.p5js.org/wenchen1114/sketches/sYwxyjA8a), [BLOG](https://www.kuanwenchen.com/icm/week6-make-the-midterm)
 * Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/qmd25CBCH) [blog](https://nikhilkumar.media/blog/2019/10/16/icm-midterm-and-the-never-ending-music-machine)
