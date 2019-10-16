@@ -59,6 +59,7 @@ function draw() {
 * Gil -- [click for butterflies](https://editor.p5js.org/gsper/sketches/4paauXy7o)
 * Sarah -- [Feed Pizza Rat] (https://editor.p5js.org/sarahliriano/sketches/OqmtKCmwd)
 * Sheng -- [Don't forget your umbrella](https://editor.p5js.org/zjsheng0502/sketches/yauKkKUYM)
+* Tina -- [Blow Some Kisses](https://editor.p5js.org/falsesugar/sketches/WL8lXV6hh), [Blog Week 06](https://tina.pizza/itp/blow-some-kisses)
 ***
 
 ## Week 5
