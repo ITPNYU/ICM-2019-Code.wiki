@@ -29,7 +29,7 @@
    * Fanyi Pan -- [week6](https://fanyipan.wordpress.com/2019/10/16/week-6/), [Draw some shapes](https://editor.p5js.org/pan-can-code/sketches/b4x5sCU3D)
    * Hyunseo Lee -- [week06](https://hyunseo100.wordpress.com/2019/10/16/week06-icm/), [ Moon of the city](https://editor.p5js.org/hyunseo100/sketches/d60qV1ys7) 
    * Sherry Liu -- [Week6](https://sherryliulxy.wixsite.com/itp2019/week-7-impression-of-nyc), [:)](https://editor.p5js.org/sherryliulxy/sketches/y2JFJUDPn)
-   * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Sound Generator](https://editor.p5js.org/rw1693/sketches/NgfazDRZ8)
+   * Ruiqi Wang --[Week06](https://www.ruiqi.work/itp), [Sound Generator](https://editor.p5js.org/rw1693/sketches/NgfazDRZ8)
 
 ## Week 5
 * RESOURCES FROM CLASS:
