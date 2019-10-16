@@ -1,4 +1,25 @@
 
+## Week 7
+### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+   - [HTML Elements and CSS]
+   - [element.position()]
+   - [input() callback]
+
+### DO: 
+   - Write a blog post.
+   - Generic Benefits/Perils of Computation
+   - Benefits/Perils of Computation for Your Creativity
+   - 
+#### Questions ([example questions](Example-Questions))
+   - Your questions here
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
+
+
 ## Week 6
 ### RESOURCES FROM CLASS
    * 
