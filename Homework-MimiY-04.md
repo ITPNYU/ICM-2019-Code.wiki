@@ -61,7 +61,7 @@ function draw() {
 * Na -- [sketch](https://editor.p5js.org/nanachen/sketches/eOXXDKMmc)
 * Wei -- [sketch](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
 * Julia -- [sketch](https://editor.p5js.org/notoriousblt/sketches/jESTXS1Nx)
-* Wen -- [sketch](https://editor.p5js.org/wenchen1114/sketches/sYwxyjA8a)
+* Wen -- [sketch](https://editor.p5js.org/wenchen1114/sketches/sYwxyjA8a), [BLOG](https://www.kuanwenchen.com/icm/week6-make-the-midterm)
 * Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/qmd25CBCH) [blog](https://nikhilkumar.media/blog/2019/10/16/icm-midterm-and-the-never-ending-music-machine)
 
 
