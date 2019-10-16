@@ -64,6 +64,7 @@ function draw() {
 * Wen -- [sketch](https://editor.p5js.org/wenchen1114/sketches/sYwxyjA8a), [BLOG](https://www.kuanwenchen.com/icm/week6-make-the-midterm)
 * Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/qmd25CBCH) [blog](https://nikhilkumar.media/blog/2019/10/16/icm-midterm-and-the-never-ending-music-machine)
 * Beste -- [sketch](https://editor.p5js.org/bestesaylar/sketches/KrhI9XGGr)
+* Cy -- [sketch](https://editor.p5js.org/cyberwitch666/sketches/E8CVwJ_-r)
 
 
 ***
