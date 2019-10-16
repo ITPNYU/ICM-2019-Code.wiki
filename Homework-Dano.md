@@ -28,7 +28,7 @@
    * Hanyi Zhang -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Fanyi Pan -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
    * Hyunseo Lee -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) 
-   * Sherry Liu -- Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+   * Sherry Liu -- [Week6](https://sherryliulxy.wixsite.com/itp2019/week-7-impression-of-nyc), [:)](https://editor.p5js.org/sherryliulxy/sketches/y2JFJUDPn)
    * Ruiqi Wang --Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 
 ## Week 5
