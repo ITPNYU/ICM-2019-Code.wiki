@@ -1,12 +1,14 @@
 
 ## Week 7
 ### RESOURCES FROM CLASS
-   - [The DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
-   - [HTML Elements and CSS]
-   - [element.position()]
-   - [input() callback]
+   - [Pixels](https://editor.p5js.org/dano/sketches/CUmc9kMoy)
+   - [Meaning In The Pixesl (tracking) ](https://editor.p5js.org/dano/sketches/H17tpE0jm)
+   - [Meaning In The Pixesl (better tracking) ](https://editor.p5js.org/dano/sketches/rJR9QBRp-)
+  
+
 
 ### DO: 
+   - Go see a performance, some art or go out into nature or just stop at odd moments and ask how computation could attach to those experiences.
    - Write a blog post.
    - Generic Benefits/Perils of Computation
    - Benefits/Perils of Computation for Your Creativity
@@ -18,6 +20,7 @@
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
    - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
    - [Full Resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
+   - [Dano's Explanation of Pixels etc...](https://itp.nyu.edu/classes/cc-f19-do/vision/)
 
 
 ## Week 6
