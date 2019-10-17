@@ -226,4 +226,10 @@ Create a sketch that includes (all of these):
    - [Full Resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
 
 ### DO
-   - No assignment this week, besides watching the videos :)
+   - Spend some time cleaning up and documenting your midterm project. This will probably include:
+      - Title
+      - Brief written description
+      - Visual Documentation: sketch running online, images, video, etc.
+      - References: links to related projects, code samples, etc.
+      - Source code (please cite your sources in the code comments)
+   - Write a blog post exploring what you've learned about computation in the first half of ICM. Revisit your first blog post for ICM about how computation applies to your interests. Spend some time thinking about computation can be applied in other ways. Can computation be harmful to you? Can it help you be more creative?
