@@ -9,9 +9,10 @@
 
 ### DO: 
    - Go see a performance, some art or go out into nature or just stop at odd moments and ask how computation could attach to those experiences.
-   - Write a blog post.
-   - Generic Benefits/Perils of Computation
-   - Benefits/Perils of Computation for Your Creativity
+   - Write a blog post about anything.
+   - Possible Topics
+   - Generic Benefits/Perils of Computation for Society
+   - Personal Benefits/Perils of Computation for Your Creativity
    - 
 #### Questions ([example questions](Example-Questions))
    - Your questions here
@@ -21,6 +22,20 @@
    - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
    - [Full Resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
    - [Dano's Explanation of Pixels etc...](https://itp.nyu.edu/classes/cc-f19-do/vision/)
+
+#### Blog Posts
+   * Kevin Lee -- [Blog Post](your address)
+   * Leo Ouyang -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Monni Qian -- [Blog Post](your address)
+   * Nicole Ginelli -- [Blog Post](your address)
+   * Caren Ye -- [Blog Post](your address)
+   * Boo Song --[Blog Post](your address)
+   * Hanyi Zhang -- [Blog Post](your address)
+   * Fanyi Pan -- [Blog Post](your address)
+   * Hyunseo Lee -- [Blog Post](your address)
+   * Sherry Liu -- [Blog Post](your address)
+   * Ruiqi Wang --[Blog Post](your address)
 
 
 ## Week 6
