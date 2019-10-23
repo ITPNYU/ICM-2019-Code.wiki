@@ -1,3 +1,4 @@
+## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
 
 ## Week 7
 ### RESOURCES FROM CLASS
