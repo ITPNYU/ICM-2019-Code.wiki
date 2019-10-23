@@ -31,7 +31,7 @@
    * Leo Ouyang -- [Week 7](https://leoouyang.com/itp/icm/week-7-food-for-thought-computation)
    * Caren Ye -- [week7](https://www.carenwenqingye.com/post/week7-thoughts)
    * Kevin Lee -- [Blog Post](your address)
-   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [Week_07 Whats the big picture?](https://www.sohailamosbeh.com/post/what-s-the-big-picture)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
