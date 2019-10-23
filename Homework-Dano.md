@@ -35,7 +35,7 @@
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [Blog Post](your address)
-   * Ruiqi Wang --[Blog Post](your address)
+   * Ruiqi Wang --[WEEK 07](https://www.ruiqi.work/itp)
 
 
 ## Week 6
