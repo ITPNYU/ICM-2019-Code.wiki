@@ -31,7 +31,7 @@
    * Kevin Lee -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
-   * Caren Ye -- [Blog Post](your address)
+   * Caren Ye -- [week7](https://www.carenwenqingye.com/post/week7-thoughts)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
