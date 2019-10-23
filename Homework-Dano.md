@@ -367,7 +367,7 @@ If you’re really into it, you can check out the additional videos listed below
    - [Complete this worksheet](https://docs.google.com/document/d/1ZjadY9nj8-O60YcGdxkAVkMTx8AbVqMiX3Yz7VkO0s8/edit?usp=sharing).
    - Think about working in pairs. You can look at this as a two week assignment to explore the creation and anaysis of visual/spatial media (but you have to post progress after this first week).  
    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) and  ( [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md) or  Posenet);
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) and  ( [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md) or  [Posenet](https://learn.ml5js.org/docs/#/reference/posenet) and [BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix));
 
 * READ AND WATCH:
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
