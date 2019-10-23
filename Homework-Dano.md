@@ -5,9 +5,11 @@
 ## Week 8
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
-   - [Pixels](https://editor.p5js.org/dano/sketches/CUmc9kMoy)
-   - [Meaning In The Pixesl (tracking) ](https://editor.p5js.org/dano/sketches/H17tpE0jm)
-   - [Meaning In The Pixesl (better tracking) ](https://editor.p5js.org/dano/sketches/rJR9QBRp-)
+   - [Pixels of Canvas](https://editor.p5js.org/dano/sketches/i4qmsHQ_A)
+   - [Image Manipulation](https://editor.p5js.org/dano/sketches/CUmc9kMoy)
+   - [Edges](https://editor.p5js.org/dano/sketches/EbnDh25Hd)
+   - [Meaning In The Pixels (tracking) ](https://editor.p5js.org/dano/sketches/H17tpE0jm)
+   - [Meaning In The Pixel (better tracking through averaging) ](https://editor.p5js.org/dano/sketches/rJR9QBRp-)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1ZjadY9nj8-O60YcGdxkAVkMTx8AbVqMiX3Yz7VkO0s8/edit?usp=sharing).
