@@ -27,7 +27,7 @@
    * Kevin Lee -- [Blog Post](your address)
    * Leo Ouyang -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
-   * Monni Qian -- [Blog Post](your address)
+   * Monni Qian -- [Week 7](https://xinyueq.wordpress.com/portfolio/week-7-computation/)
    * Nicole Ginelli -- [Blog Post](your address)
    * Caren Ye -- [Blog Post](your address)
    * Boo Song --[week07](https://www.chunsongdesign.com/week07icm)
