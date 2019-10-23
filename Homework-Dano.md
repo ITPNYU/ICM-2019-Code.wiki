@@ -35,7 +35,7 @@
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Spacial and Digital](https://fanyipan.wordpress.com/2019/10/23/exploring-relationship-between-the-digital-image-and-space/)
-   * Hyunseo Lee -- [week7](https://wordpress.com/block-editor/post/hyunseo100.wordpress.com/236)
+   * Hyunseo Lee -- [week7](https://hyunseo100.wordpress.com/2019/10/23/icm-week-07/)
    * Sherry Liu -- [week7](https://sherryliulxy.wixsite.com/itp2019/week-7-computation-and-musical)
 
 
