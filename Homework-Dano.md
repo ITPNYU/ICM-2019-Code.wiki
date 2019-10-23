@@ -24,18 +24,19 @@
    - [Dano's Explanation of Pixels etc...](https://itp.nyu.edu/classes/cc-f19-do/vision/)
 
 #### Blog Posts
+   * Ruiqi Wang --[WEEK 07](https://www.ruiqi.work/itp)
+   * Boo Song --[week07](https://www.chunsongdesign.com/week07icm)
+   * Monni Qian -- [Week 7](https://xinyueq.wordpress.com/portfolio/week-7-computation/)
    * Kevin Lee -- [Blog Post](your address)
    * Leo Ouyang -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
-   * Monni Qian -- [Week 7](https://xinyueq.wordpress.com/portfolio/week-7-computation/)
    * Nicole Ginelli -- [Blog Post](your address)
    * Caren Ye -- [Blog Post](your address)
-   * Boo Song --[week07](https://www.chunsongdesign.com/week07icm)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [Blog Post](your address)
-   * Ruiqi Wang --[WEEK 07](https://www.ruiqi.work/itp)
+
 
 
 ## Week 6
