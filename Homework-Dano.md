@@ -28,7 +28,7 @@
    * Boo Song --[week07](https://www.chunsongdesign.com/week07icm)
    * Monni Qian -- [Week 7](https://xinyueq.wordpress.com/portfolio/week-7-computation/)
    * Kevin Lee -- [Blog Post](your address)
-   * Leo Ouyang -- [Blog Post](your address)
+   * Leo Ouyang -- [Week 7](https://leoouyang.com/itp/icm/week-7-food-for-thought-computation)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Caren Ye -- [Blog Post](your address)
