@@ -30,7 +30,7 @@
    * Monni Qian -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Caren Ye -- [Blog Post](your address)
-   * Boo Song --[Blog Post](your address)
+   * Boo Song --[week07](https://www.chunsongdesign.com/week07icm)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
