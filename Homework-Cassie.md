@@ -13,6 +13,29 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
+## Week 7
+### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+   - [HTML Elements and CSS](https://editor.p5js.org/icm4.0/sketches/tpjJuI7GF)
+   - [element.position()](https://editor.p5js.org/icm4.0/sketches/P0S5JQR9M)
+   - [input() callback](https://editor.p5js.org/icm4.0/sketches/d8XSq0iK4)
+
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
+
+### DO
+   - Spend some time cleaning up and documenting your midterm project. This will probably include:
+      - Title
+      - Brief written description
+      - Visual Documentation: sketch running online, images, video, etc.
+      - References: links to related projects, code samples, etc.
+      - Source code (please cite your sources in the code comments)
+   - Write a blog post exploring what you've learned about computation in the first half of ICM. Revisit your first blog post for ICM about how computation applies to your interests. Spend some time thinking about computation can be applied in other ways. Can computation be harmful to you? Can it help you be more creative?
+
+***
 
 ## Week 6
 ### RESOURCES FROM CLASS
@@ -211,25 +234,3 @@ Create a sketch that includes (all of these):
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
-***
-## Week 7
-### RESOURCES FROM CLASS
-   - [The DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
-   - [HTML Elements and CSS](https://editor.p5js.org/icm4.0/sketches/tpjJuI7GF)
-   - [element.position()](https://editor.p5js.org/icm4.0/sketches/P0S5JQR9M)
-   - [input() callback](https://editor.p5js.org/icm4.0/sketches/d8XSq0iK4)
-
-
-### READ / WATCH
-   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
-   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
-   - [Full Resources](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
-
-### DO
-   - Spend some time cleaning up and documenting your midterm project. This will probably include:
-      - Title
-      - Brief written description
-      - Visual Documentation: sketch running online, images, video, etc.
-      - References: links to related projects, code samples, etc.
-      - Source code (please cite your sources in the code comments)
-   - Write a blog post exploring what you've learned about computation in the first half of ICM. Revisit your first blog post for ICM about how computation applies to your interests. Spend some time thinking about computation can be applied in other ways. Can computation be harmful to you? Can it help you be more creative?
