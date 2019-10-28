@@ -395,3 +395,5 @@ https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 
 If you’re really into it, you can check out the additional videos listed below.
 
+## WEEK 9
+    - https://editor.p5js.org/ml5/sketches/PoseNet_webcam
