@@ -37,7 +37,7 @@
    * Monni Qian -- [Blog Post](your address)
    * Leo Ouyang -- [Blog Post](your address)
    * Caren Ye -- [Blog Post](your address)
-   * Kevin Lee -- [Blog Post](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
+   * Kevin Lee -- [In process](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
