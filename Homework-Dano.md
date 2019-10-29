@@ -35,7 +35,7 @@
    * Ruiqi Wang --[Blog Post](your address)
    * Boo Song --[Blog Post](your address)
    * Monni Qian -- [Blog Post](your address)
-   * Leo Ouyang -- [Blog Post](your address)
+   * Leo Ouyang -- [A Million Little Cubes](https://leoouyang.com/itp/icm/week-8-a-million-little-cubes)
    * Caren Ye -- [Blog Post](your address)
    * Kevin Lee -- [In process](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
    * Sohaila Mosbeh -- [Blog Post](your address)
