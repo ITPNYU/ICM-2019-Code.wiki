@@ -33,7 +33,7 @@
 * Your question here
 
    * Ruiqi Wang --[Blog Post](your address)
-   * Boo Song --[Blog Post](your address)
+   * Boo Song --[week08](https://www.chunsongdesign.com/week08icm)
    * Monni Qian -- [Blog Post](your address)
    * Leo Ouyang -- [A Million Little Cubes](https://leoouyang.com/itp/icm/week-8-a-million-little-cubes)
    * Caren Ye -- [Pixels and Dissimilation](https://www.carenwenqingye.com/post/week8-video-and-pixels)
