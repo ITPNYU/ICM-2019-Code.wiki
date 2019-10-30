@@ -40,7 +40,7 @@
    * Caren Ye -- [Pixels and Dissimilation](https://www.carenwenqingye.com/post/week8-video-and-pixels)
    * Kevin Lee -- [In process](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
    * Sohaila Mosbeh -- [Blog Post](your address)
-   * Nicole Ginelli -- [Blog Post](your address)
+   * Nicole Ginelli -- [Week8](https://www.notion.so/nicoleginelli/Class-8-42a29edaa91f437395f0069e82dfeaee)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
