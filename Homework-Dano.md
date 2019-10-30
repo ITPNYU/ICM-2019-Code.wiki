@@ -408,12 +408,9 @@ If you’re really into it, you can check out the additional videos listed below
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
 
 * DO:
-   - Work in pairs. Due next week. Create a 1 minute experience of color by manipulating an image or video at the pixel level.  
-   - Create a blog post documenting your work. Address / include the following:
-      - 5-10 words that describe the experience.
-      - 2-3 words to describe each "section" of your piece. Your piece should have at least 2 sections (beginning, end). But can have as many sections as you want.
-      - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+   - Consider working in pairs. Due next week. Create a storytelling mirror.
+   - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) and  ( [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md) or  [Posenet](https://learn.ml5js.org/docs/#/reference/posenet) and [BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix));
 
 * READ AND WATCH:
    * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
