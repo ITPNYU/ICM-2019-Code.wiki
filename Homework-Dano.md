@@ -43,7 +43,7 @@
    * Nicole Ginelli -- [Week8](https://www.notion.so/nicoleginelli/Class-8-42a29edaa91f437395f0069e82dfeaee)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Week 8: Another Mirror](https://fanyipan.wordpress.com/2019/10/30/week-8-playing-with-pixel/)
-   * Hyunseo Lee -- [Blog Post](your address)
+   * Hyunseo Lee -- [week8](https://hyunseo100.wordpress.com/2019/10/30/icm-week-08/)
    * Sherry Liu -- [week8](https://sherryliulxy.wixsite.com/itp2019/week-8-pixel)
    * Yongkun Li -- [Data Figure](http://www.jonysandyk.com/2019/10/30/icm.html)
 
