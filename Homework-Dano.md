@@ -35,7 +35,7 @@
 
    * Ruiqi Wang --[Blog Post](your address)
    * Boo Song --[week08](https://www.chunsongdesign.com/week08icm)
-   * Monni Qian -- [Blog Post](your address)
+   * Monni Qian -- [Week 8](https://xinyueq.wordpress.com/portfolio/week-8-pixels/)
    * Leo Ouyang -- [A Million Little Cubes](https://leoouyang.com/itp/icm/week-8-a-million-little-cubes)
    * Caren Ye -- [Pixels and Dissimilation](https://www.carenwenqingye.com/post/week8-video-and-pixels)
    * Kevin Lee -- [In process](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
