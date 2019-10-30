@@ -403,6 +403,7 @@ If you’re really into it, you can check out the additional videos listed below
 # Week 9
 
 * RESOURCES FROM CLASS:
+   - [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD)
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
 
 * DO:
