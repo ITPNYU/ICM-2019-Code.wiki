@@ -397,3 +397,30 @@ If you’re really into it, you can check out the additional videos listed below
 
 ## WEEK 9
     - https://editor.p5js.org/ml5/sketches/PoseNet_webcam
+
+
+# Week 9
+
+* RESOURCES FROM CLASS:
+   - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+
+* DO:
+   - Work in pairs. Due next week. Create a 1 minute experience of color by manipulating an image or video at the pixel level.  
+   - Create a blog post documenting your work. Address / include the following:
+      - 5-10 words that describe the experience.
+      - 2-3 words to describe each "section" of your piece. Your piece should have at least 2 sections (beginning, end). But can have as many sections as you want.
+      - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+   * [Videos 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+   * [More sound stuff](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+
+ 
+
+* ASK QUESTIONS: Contribute at least 1 question below.
+
+### Questions | [Examples](Example-Questions)
+* Your question here
