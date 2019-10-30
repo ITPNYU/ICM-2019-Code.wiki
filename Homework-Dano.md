@@ -405,6 +405,7 @@ If you’re really into it, you can check out the additional videos listed below
 
 * RESOURCES FROM CLASS:
    - [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD)
+   - [BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp)
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
 
 * DO:
