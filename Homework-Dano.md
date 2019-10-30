@@ -5,6 +5,7 @@
 ## Week 8
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
+   - [Dano Pixel Notes](https://itp.nyu.edu/classes/cc-f19-do/vision/)
    - [Many Videos](https://editor.p5js.org/dano/sketches/PBFbhwxbW)
    - [Pixels of Canvas](https://editor.p5js.org/dano/sketches/i4qmsHQ_A)
    - [Color Noise](https://editor.p5js.org/dano/sketches/AanQdjOBl)
