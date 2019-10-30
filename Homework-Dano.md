@@ -30,6 +30,21 @@
 ### Questions | [Examples](Example-Questions)
 * Your question here
 
+
+   * Ruiqi Wang --[Blog Post](your address)
+   * Boo Song --[Blog Post](your address)
+   * Monni Qian -- [Blog Post](your address)
+   * Leo Ouyang -- [Blog Post](your address)
+   * Caren Ye -- [Blog Post](your address)
+   * Kevin Lee -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Nicole Ginelli -- [Blog Post](your address)
+   * Hanyi Zhang -- [Blog Post](your address)
+   * Fanyi Pan -- [Blog Post](your address)
+   * Hyunseo Lee -- [Blog Post](your address)
+   * Sherry Liu -- [Blog Post](your address)
+   * Yongkun Li -- [Blog Post](your address)
+
 ## Week 8
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
