@@ -39,7 +39,7 @@
    * Leo Ouyang -- [A Million Little Cubes](https://leoouyang.com/itp/icm/week-8-a-million-little-cubes)
    * Caren Ye -- [Pixels and Dissimilation](https://www.carenwenqingye.com/post/week8-video-and-pixels)
    * Kevin Lee -- [In process](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
-   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [Week_08_What's going on?](https://www.sohailamosbeh.com/post/what-is-going-on)
    * Nicole Ginelli -- [Week8](https://www.notion.so/nicoleginelli/Class-8-42a29edaa91f437395f0069e82dfeaee)
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
