@@ -45,6 +45,7 @@
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [week8](https://sherryliulxy.wixsite.com/itp2019/week-8-pixel)
+   * Yongkun Li -- [Data Figure](http://www.jonysandyk.com/2019/10/30/icm.html)
 
 
 ## Week 7
