@@ -1,22 +1,18 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
 
 
-## WEEK 9
-    - https://editor.p5js.org/ml5/sketches/PoseNet_webcam
-
-
 # Week 9
 
 * RESOURCES FROM CLASS:
-   - [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD)
-   - [BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp) and [Video For Similar UNet Library](https://youtu.be/IgP67byNy4s) 
+   - [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD) and [General Posenet](https://learn.ml5js.org/docs/#/reference/posenet) 
+   - [BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp) and [General BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix) and [Video For Similar UNet Library](https://youtu.be/IgP67byNy4s) 
    - [Pixels Part 2: Computational Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
    - [Rescources for Choose Your Own Adventure](https://drive.google.com/drive/folders/18TGGvHIpu8nRe3rTh_-PoWFmVudl50lJ?usp=sharing)
 
 * DO:
    - Consider working in pairs. Due next week. Create a storytelling mirror.
    - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) and  ( [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md) or  [Posenet](https://learn.ml5js.org/docs/#/reference/posenet) and [BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix));
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) and [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md) 
 
 * READ AND WATCH:
    * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
