@@ -7,7 +7,7 @@
    - [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD) and [General Posenet](https://learn.ml5js.org/docs/#/reference/posenet) 
    - [BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp) and [General BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix) and [Video For Similar UNet Library](https://youtu.be/IgP67byNy4s) 
    - [Pixels Part 2: Computational Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
-   - [Rescources for Choose Your Own Adventure](https://drive.google.com/drive/folders/18TGGvHIpu8nRe3rTh_-PoWFmVudl50lJ?usp=sharing)
+   - [Recources for Choose Your Own Adventure](https://drive.google.com/drive/folders/18TGGvHIpu8nRe3rTh_-PoWFmVudl50lJ?usp=sharing)
 
 * DO:
    - Consider working in pairs. Due next week. Create a storytelling mirror.
