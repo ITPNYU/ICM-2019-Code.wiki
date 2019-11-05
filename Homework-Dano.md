@@ -450,7 +450,7 @@ If you’re really into it, you can check out the additional videos listed below
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/16bZHN0tu6QpCnyeTbKNn1PKriJ76pl7f5WrF8tq1-IU/edit?usp=sharing).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
-   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
+   - Consider working in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
       - Prepare 5-10 words to describe the piece. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
