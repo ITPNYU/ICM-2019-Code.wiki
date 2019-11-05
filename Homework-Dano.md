@@ -31,7 +31,7 @@
    * Ruiqi Wang --[Blog Post](your address)
    * Boo Song --[Blog Post](your address)
    * Monni Qian -- [Blog Post](your address)
-   * Leo Ouyang -- [Blog Post](your address)
+   * Leo Ouyang -- [A Million Little Cubes with PoseNet](https://leoouyang.com/itp/icm/week-9-a-million-little-cubes-with-posenet)
    * Caren Ye -- [Blog Post](your address)
    * Kevin Lee -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
@@ -148,7 +148,7 @@
     
 #### Homework Links
    * Kevin Lee -- [week 6](https://www.wawastudio.design/computational-media), [3D Pipe](https://editor.p5js.org/kevinhb92/sketches/5cXm2fNZ8)
-   * Leo Ouyang -- [Week 6](https://leoouyang.com/itp/icm/week-6-profile-picture-generator), [Profile Picture Maker](https://editor.p5js.org/leoyouyang/sketches/mvEbQO5r7)
+   * Leo Ouyang -- [Week 6](https://leoouyang.com/itp/icm/week-6-profile-picture-maker), [Profile Picture Maker](https://editor.p5js.org/leoyouyang/sketches/mvEbQO5r7)
    * Sohaila Mosbeh -- [Week06_Pull Yourself Together](https://www.sohailamosbeh.com/post/pull-yourself-together), [Pull Yourself Together](https://editor.p5js.org/soh-bot/sketches/H_SfKwgnD)
    * Monni Qian -- [Week 6](https://xinyueq.wordpress.com/portfolio/week-6-mid-term-project/), [Let's make some noise](https://editor.p5js.org/monniqian/sketches/GZc6CxjNM)
    * Nicole Ginelli -- [Week 6](https://www.notion.so/nicoleginelli/Class-6-f75d5ea9f2684f0f9a217cf8a1a81c54), [Cloud Talk](https://editor.p5js.org/nginelli/sketches/lPPTs7xrs)
