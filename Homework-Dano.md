@@ -35,7 +35,7 @@
    * Caren Ye -- [Week9: Release your expressions](https://www.carenwenqingye.com/post/week9-release-expressions)
    * Kevin Lee -- [Visualizer](https://www.wawastudio.design/computational-media/2019/11/5/week-9)
    * Sohaila Mosbeh -- [Week09_What's going on?](https://www.sohailamosbeh.com/post/what-is-going-on)
-   * Nicole Ginelli -- [Blog Post](your address)
+   * Nicole Ginelli -- [Nose Painter](https://editor.p5js.org/nginelli/sketches/LI6CANc-n)
    * Hanyi Zhang -- [Week 9, earthquake](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [Week 9](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/234)
    * Hyunseo Lee -- [week9](https://hyunseo100.wordpress.com/2019/11/06/icm-week09/)
