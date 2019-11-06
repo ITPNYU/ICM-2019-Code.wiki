@@ -443,7 +443,7 @@ If you’re really into it, you can check out the additional videos listed below
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [p5.SoundFile]()
+   - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
    - [Mic Level](https://editor.p5js.org/icm/sketches/SkiKjDTaZ)
    - [p5.FFT()](https://editor.p5js.org/dano/sketches/ojreM3DK9)
    - [Free Sound](https://freesound.org/)
