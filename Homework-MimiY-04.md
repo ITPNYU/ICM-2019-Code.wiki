@@ -1,3 +1,5 @@
+### Responses | [Link](https://docs.google.com/spreadsheets/d/1O-___AWWF4ik5FmBwu7fw3psj71H1ldFTLycCkxY4kw/edit?usp=sharing)
+
 ## Week 7
 ### RESOURCES FROM CLASS
    - [The DOM](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
