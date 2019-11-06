@@ -30,7 +30,7 @@
 
    * Ruiqi Wang --[Blog Post](your address)
    * Boo Song --[Week9: Release your expressions](https://www.chunsongdesign.com/week09icm)
-   * Monni Qian -- [Blog Post](your address)
+   * Monni Qian -- [Week 9: Shake your head](https://xinyueq.wordpress.com/portfolio/week-9-ml5/)
    * Leo Ouyang -- [A Million Little Cubes with PoseNet](https://leoouyang.com/itp/icm/week-9-a-million-little-cubes-with-posenet)
    * Caren Ye -- [Week9: Release your expressions](https://www.carenwenqingye.com/post/week9-release-expressions)
    * Kevin Lee -- [Visualizer](https://www.wawastudio.design/computational-media/2019/11/5/week-9)
