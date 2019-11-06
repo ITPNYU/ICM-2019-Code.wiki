@@ -454,6 +454,13 @@ If you’re really into it, you can check out the additional videos listed below
        * [Scribble Audio](http://scribble.audio/)
        * [Learning Music](https://learningmusic.ableton.com/)
        * [How Generative Music Works](https://teropa.info/loop/#/title)
+
+- Allison Class
+   * [Drum loop with framecount](https://editor.p5js.org/allison.parrish/sketches/cP-hNSC2D)
+   * [Controlling an oscillator](https://editor.p5js.org/allison.parrish/sketches/LGfVxOUFs)
+   * [Lots of random sines](https://editor.p5js.org/allison.parrish/sketches/0ATI2VqH6)
+
+
   
 
 * DO:
