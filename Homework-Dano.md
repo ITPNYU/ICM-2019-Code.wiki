@@ -34,7 +34,7 @@
    * Leo Ouyang -- [A Million Little Cubes with PoseNet](https://leoouyang.com/itp/icm/week-9-a-million-little-cubes-with-posenet)
    * Caren Ye -- [Week9: Release your expressions](https://www.carenwenqingye.com/post/week9-release-expressions)
    * Kevin Lee -- [Visualizer](https://www.wawastudio.design/computational-media/2019/11/5/week-9)
-   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [Week09_What's going on?](https://www.sohailamosbeh.com/post/what-is-going-on)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Week 9, earthquake](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [Blog Post](your address)
