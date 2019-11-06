@@ -446,6 +446,15 @@ If you’re really into it, you can check out the additional videos listed below
    - [p5.SoundFile]()
    - [Mic Level](https://editor.p5js.org/icm/sketches/SkiKjDTaZ)
    - [p5.FFT()](https://editor.p5js.org/dano/sketches/ojreM3DK9)
+   - [Free Sound](https://freesound.org/)
+
+- Inspiration and Reference from [Cassie](https://github.com/ITPNYU/ICM-2019-Media/wiki/Homework-Cassie):
+       * [jazz.computer](http://jazz.computer/)
+       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+       * [Scribble Audio](http://scribble.audio/)
+       * [Learning Music](https://learningmusic.ableton.com/)
+       * [How Generative Music Works](https://teropa.info/loop/#/title)
+  
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
