@@ -38,7 +38,7 @@
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Week 9, earthquake](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [Week 9](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/234)
-   * Hyunseo Lee -- [Blog Post](your address)
+   * Hyunseo Lee -- [Blog Post](https://hyunseo100.wordpress.com/2019/11/06/icm-week09/)
    * Sherry Liu -- [Week9](https://sherryliulxy.wixsite.com/itp2019/week-9-color-shadow)
    * Yongkun Li -- [Shadow Figure](http://www.jonysandyk.com/2019/11/02/icm.html)
 
