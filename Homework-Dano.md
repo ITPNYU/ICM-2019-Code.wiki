@@ -37,7 +37,7 @@
    * Sohaila Mosbeh -- [Week09_What's going on?](https://www.sohailamosbeh.com/post/what-is-going-on)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Week 9, earthquake](https://www.hanyizhang.com/icm-blog)
-   * Fanyi Pan -- [Blog Post](your address)
+   * Fanyi Pan -- [Week 9](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/234)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [Week9](https://sherryliulxy.wixsite.com/itp2019/week-9-color-shadow)
    * Yongkun Li -- [Shadow Figure](http://www.jonysandyk.com/2019/11/02/icm.html)
