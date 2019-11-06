@@ -40,7 +40,7 @@
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [Blog Post](your address)
-   * Yongkun Li -- [Blog Post](your address)
+   * Yongkun Li -- [Shadow Figure](http://www.jonysandyk.com/2019/11/02/icm.html)
 
 ## Week 8
 * RESOURCES FROM CLASS:
