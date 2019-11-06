@@ -36,7 +36,7 @@
    * Kevin Lee -- [Visualizer](https://www.wawastudio.design/computational-media/2019/11/5/week-9)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
-   * Hanyi Zhang -- [Blog Post](your address)
+   * Hanyi Zhang -- [Week 9, earthquake](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [Blog Post](your address)
