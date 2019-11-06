@@ -442,10 +442,10 @@ If you’re really into it, you can check out the additional videos listed below
 
 ## Week 10
 * RESOURCES FROM CLASS:
-   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
    - [p5.SoundFile]()
-   - [Mic Level]()
-   - [p5.FFT()]()
+   - [Mic Level](https://editor.p5js.org/icm/sketches/SkiKjDTaZ)
+   - [p5.FFT()](https://editor.p5js.org/dano/sketches/ojreM3DK9)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
