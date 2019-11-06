@@ -446,7 +446,9 @@ If you’re really into it, you can check out the additional videos listed below
    - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
    - [Mic Level](https://editor.p5js.org/icm/sketches/SkiKjDTaZ)
    - [p5.FFT()](https://editor.p5js.org/dano/sketches/ojreM3DK9)
-   - [Free Sound](https://freesound.org/)
+   - [Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
+
+   
 
 - Inspiration and Reference from [Cassie](https://github.com/ITPNYU/ICM-2019-Media/wiki/Homework-Cassie):
        * [jazz.computer](http://jazz.computer/)
@@ -454,11 +456,13 @@ If you’re really into it, you can check out the additional videos listed below
        * [Scribble Audio](http://scribble.audio/)
        * [Learning Music](https://learningmusic.ableton.com/)
        * [How Generative Music Works](https://teropa.info/loop/#/title)
+       * [Free Sound](https://freesound.org/)
 
 - Allison Class
    * [Drum loop with framecount](https://editor.p5js.org/allison.parrish/sketches/cP-hNSC2D)
    * [Controlling an oscillator](https://editor.p5js.org/allison.parrish/sketches/LGfVxOUFs)
    * [Lots of random sines](https://editor.p5js.org/allison.parrish/sketches/0ATI2VqH6)
+
 
 
   
