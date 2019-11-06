@@ -448,7 +448,7 @@ If you’re really into it, you can check out the additional videos listed below
    - [p5.FFT()]()
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/16bZHN0tu6QpCnyeTbKNn1PKriJ76pl7f5WrF8tq1-IU/edit?usp=sharing).
+   - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
    - Consider working in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
       - Prepare 5-10 words to describe the piece. 
