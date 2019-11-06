@@ -32,7 +32,7 @@
    * Boo Song --[Blog Post](your address)
    * Monni Qian -- [Blog Post](your address)
    * Leo Ouyang -- [A Million Little Cubes with PoseNet](https://leoouyang.com/itp/icm/week-9-a-million-little-cubes-with-posenet)
-   * Caren Ye -- [Blog Post](https://editor.p5js.org/caren.y/sketches/PQs1E-H6B)
+   * Caren Ye -- [week9: release expressions](https://www.carenwenqingye.com/post/week9-release-expressions)
    * Kevin Lee -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
