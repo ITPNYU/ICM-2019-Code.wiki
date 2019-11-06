@@ -39,7 +39,7 @@
    * Hanyi Zhang -- [Week 9, earthquake](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
-   * Sherry Liu -- [Blog Post](your address)
+   * Sherry Liu -- [Week9](https://sherryliulxy.wixsite.com/itp2019/week-9-color-shadow)
    * Yongkun Li -- [Shadow Figure](http://www.jonysandyk.com/2019/11/02/icm.html)
 
 ## Week 8
