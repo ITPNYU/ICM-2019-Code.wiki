@@ -11,15 +11,6 @@
    - [p5.FFT()](https://editor.p5js.org/dano/sketches/j0WTK0z_j)
    - [Drum Machine](https://editor.p5js.org/dano/sketches/5KNYilFgF) control click to download:[Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
 
-   
-- Inspiration and Reference from [Cassie](https://github.com/ITPNYU/ICM-2019-Media/wiki/Homework-Cassie):
-       * [jazz.computer](http://jazz.computer/)
-       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
-       * [Scribble Audio](http://scribble.audio/)
-       * [Learning Music](https://learningmusic.ableton.com/)
-       * [How Generative Music Works](https://teropa.info/loop/#/title)
-       * [Free Sound](https://freesound.org/)
-
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
@@ -28,6 +19,13 @@
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 * READ AND WATCH:
+- Inspiration and Reference from [Cassie](https://github.com/ITPNYU/ICM-2019-Media/wiki/Homework-Cassie):
+       * [jazz.computer](http://jazz.computer/)
+       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+       * [Scribble Audio](http://scribble.audio/)
+       * [Learning Music](https://learningmusic.ableton.com/)
+       * [How Generative Music Works](https://teropa.info/loop/#/title)
+       * [Free Sound](https://freesound.org/)
    * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
       * Is the project successful?
       * Did you learn anything surprising about music through the data analysis?
