@@ -5,7 +5,6 @@
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-
    - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
    - [Mic Level](https://editor.p5js.org/dano/sketches/cH0s_Z6ra)
    - [Random Sine](https://editor.p5js.org/dano/sketches/M4AH8oUfM)
@@ -24,8 +23,8 @@
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
-   - Consider working in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
-      - Prepare 5-10 words to describe the piece  OR use sound for a week combined with some visuals.
+   - Consider working in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound. OR use sound for a week combined with some visuals.
+      - Prepare 5-10 words to describe the piece  
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 * READ AND WATCH:
@@ -40,6 +39,23 @@
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
+
+#### Blog Posts
+
+   * Ruiqi Wang -- [Blog Post](your address)
+   * Boo Song -- [Blog Post](your address)
+   * Monni Qian -- [Blog Post](your address)
+   * Leo Ouyang -- [Blog Post](your address)
+   * Caren Ye -- [Blog Post](your address)
+   * Kevin Lee -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Nicole Ginelli -- [Blog Post](your address)
+   * Hanyi Zhang -- [Blog Post](your address)
+   * Fanyi Pan -- [Blog Post](your address)
+   * Hyunseo Lee -- [Blog Post](your address)
+   * Sherry Liu -- [Blog Post](your address)
+   * Yongkun Li -- [Blog Post](your address)
+
 # Week 9
 
 * RESOURCES FROM CLASS:
