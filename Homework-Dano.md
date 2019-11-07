@@ -1,6 +1,43 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
 
+***
 
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+   - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
+   - [Mic Level](https://editor.p5js.org/icm/sketches/SkiKjDTaZ)
+   - [p5.FFT()](https://editor.p5js.org/dano/sketches/ojreM3DK9)
+   - [Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
+
+   
+- Inspiration and Reference from [Cassie](https://github.com/ITPNYU/ICM-2019-Media/wiki/Homework-Cassie):
+       * [jazz.computer](http://jazz.computer/)
+       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+       * [Scribble Audio](http://scribble.audio/)
+       * [Learning Music](https://learningmusic.ableton.com/)
+       * [How Generative Music Works](https://teropa.info/loop/#/title)
+       * [Free Sound](https://freesound.org/)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
+   - Consider working in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
+      - Prepare 5-10 words to describe the piece  OR use sound for a week combined with some visuals.
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * Is the project successful?
+      * Did you learn anything surprising about music through the data analysis?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+
+### Questions | [Examples](Example-Questions)
+* Your question here
 # Week 9
 
 * RESOURCES FROM CLASS:
@@ -438,51 +475,3 @@ https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 If you’re really into it, you can check out the additional videos listed below.
 
 
-***
-
-## Week 10
-* RESOURCES FROM CLASS:
-   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
-   - [Mic Level](https://editor.p5js.org/icm/sketches/SkiKjDTaZ)
-   - [p5.FFT()](https://editor.p5js.org/dano/sketches/ojreM3DK9)
-   - [Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
-
-   
-
-- Inspiration and Reference from [Cassie](https://github.com/ITPNYU/ICM-2019-Media/wiki/Homework-Cassie):
-       * [jazz.computer](http://jazz.computer/)
-       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
-       * [Scribble Audio](http://scribble.audio/)
-       * [Learning Music](https://learningmusic.ableton.com/)
-       * [How Generative Music Works](https://teropa.info/loop/#/title)
-       * [Free Sound](https://freesound.org/)
-
-- Allison Class
-   * [Drum loop with framecount](https://editor.p5js.org/allison.parrish/sketches/cP-hNSC2D)
-   * [Controlling an oscillator](https://editor.p5js.org/allison.parrish/sketches/LGfVxOUFs)
-   * [Lots of random sines](https://editor.p5js.org/allison.parrish/sketches/0ATI2VqH6)
-
-
-
-  
-
-* DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
-   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
-   - Consider working in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
-      - Prepare 5-10 words to describe the piece  OR use sound for a week combined with some visuals.
-      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-
-* READ AND WATCH:
-   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
-      * Is the project successful?
-      * Did you learn anything surprising about music through the data analysis?
-   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
-   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
-   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
-   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
-
-
-### Questions | [Examples](Example-Questions)
-* Your question here
