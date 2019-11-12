@@ -43,7 +43,7 @@
    * Ruiqi Wang -- [Blog Post](your address)
    * Boo Song -- [Blog Post](your address)
    * Monni Qian -- [Blog Post](your address)
-   * Leo Ouyang -- [Blog Post](your address)
+   * Leo Ouyang -- [Remix Taylor Swift](https://leoouyang.com/itp/icm/week-10-remix-taylor-swift)
    * Caren Ye -- [Blog Post](your address)
    * Kevin Lee -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
