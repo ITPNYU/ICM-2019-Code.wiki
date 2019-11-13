@@ -498,7 +498,6 @@ If you’re really into it, you can check out the additional videos listed below
     * Media/blob/master/weeks/05_text.md#tutorials)
     * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
     * [Project Guttenberg](https://www.gutenberg.org/) — [Moby Dick From Class](https://editor.p5js.org/dano/sketches/IOMFeerBZ)
-    * 
     * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
     * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
     * [Regular Expressions](https://regexr.com/)
@@ -507,13 +506,15 @@ If you’re really into it, you can check out the additional videos listed below
 
 * DO:
    - Consider working in pairs. 
+   - Start Playing with Text and Data
+   - OR
    - Continue with Sound
       - Random Ideas
           - Record bits of spoken word and loop them to create music.
           - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
           - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
           - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc. 
-   - Start Playing with Text
+
    
 
 * READ AND WATCH:
