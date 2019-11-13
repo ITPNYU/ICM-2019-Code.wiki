@@ -508,14 +508,15 @@ If you’re really into it, you can check out the additional videos listed below
       * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
 
 * DO:
-   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound.
-      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. 
-      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Random Ideas
-      - Record bits of spoken word and loop them to create music.
-      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
-      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
-      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+   - Consider working in pairs. 
+   - Continue with Sound
+      - Random Ideas
+          - Record bits of spoken word and loop them to create music.
+          - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+          - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+          - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc. 
+   - Start Playing with Text
+   
 
 * READ AND WATCH:
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
