@@ -494,18 +494,9 @@ If you’re really into it, you can check out the additional videos listed below
 
 ## Week 11
 * RESOURCES FROM CLASS:
-   - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [SoundFile and rate()]()
-   - [Random Melodies]()
-   - [Random Diatonic Melodies]()
-   - [Random and Noisy Diatonic Melodies]()
-   - [Random Diatonic Harmonies]()
-   - Modulo Drums: [Downbeats]() | [2 v 3]() | [Syncopation]() | [Phasing]() | [Shifting Syncopation]()
-   - [Building a Polyrhythm]()
-   - [SoundRecorder() Looper]()
-   - Listening Examples
-      * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
-      * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
+    * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
+    * [Text and type](http://creative-coding.decontextualize.com/text-and-type/)
+    * [Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
 
 * DO:
    - Consider working in pairs. 
@@ -519,10 +510,16 @@ If you’re really into it, you can check out the additional videos listed below
    
 
 * READ AND WATCH:
-   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
+   - https://itp.nyu.edu/classes/cc-f19-do/automation/
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+
+
+
+
+
+
