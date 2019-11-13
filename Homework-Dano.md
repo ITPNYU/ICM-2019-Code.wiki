@@ -41,7 +41,7 @@
 #### Blog Posts
 
    * Ruiqi Wang -- [Blog Post](your address)
-   * Boo Song -- [Blog Post](your address)
+   * Boo Song -- [week10](https://www.chunsongdesign.com/week10icm)
    * Monni Qian -- [Blog Post](your address)
    * Leo Ouyang -- [Remix Taylor Swift](https://leoouyang.com/itp/icm/week-10-remix-taylor-swift)
    * Caren Ye -- [Blog Post](your address)
