@@ -4,6 +4,15 @@
 
 ## Week 10
 
+* FROM CLASS
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md) 
+   - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
+   - [Mic Level](https://editor.p5js.org/dano/sketches/cH0s_Z6ra)
+   - [Random Sine](https://editor.p5js.org/dano/sketches/M4AH8oUfM)
+   - [p5.FFT()](https://editor.p5js.org/dano/sketches/j0WTK0z_j)
+   - [Drum Machine](https://editor.p5js.org/dano/sketches/5KNYilFgF) control click to download:[Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
+
+
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
