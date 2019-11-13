@@ -1,4 +1,43 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
+## Week 11
+* RESOURCES FROM CLASS:
+    * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)  
+    * [Project Guttenberg](https://www.gutenberg.org/) — [Moby Dick From Class](https://editor.p5js.org/dano/sketches/IOMFeerBZ)
+    * [Allison's Text and type](http://creative-coding.decontextualize.com/text-and-type/)
+    * [Allison's Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
+    * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
+    * [Data Curriculum](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_text.md) 
+    * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
+    * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+    * [Regular Expressions](https://regexr.com/)
+
+
+
+* DO:
+   - Consider working in pairs. 
+   - Start Playing with Text and Data
+   - OR
+   - Continue with Sound
+      - Random Ideas
+          - Record bits of spoken word and loop them to create music.
+          - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+          - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+          - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc. 
+
+   
+
+* READ AND WATCH:
+   - https://itp.nyu.edu/classes/cc-f19-do/automation/
+
+### Questions | [Examples](Example-Questions)
+* Your question here
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+
+
+
+
 
 ***
 
@@ -494,43 +533,6 @@ https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 If you’re really into it, you can check out the additional videos listed below.
 
 ***
-## Week 11
-* RESOURCES FROM CLASS:
-    * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)  
-    * [Project Guttenberg](https://www.gutenberg.org/) — [Moby Dick From Class](https://editor.p5js.org/dano/sketches/IOMFeerBZ)
-    * [Allison's Text and type](http://creative-coding.decontextualize.com/text-and-type/)
-    * [Allison's Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
-    * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
-    * [Data Curriculum](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_text.md) 
-    * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
-    * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
-    * [Regular Expressions](https://regexr.com/)
-
-
-
-* DO:
-   - Consider working in pairs. 
-   - Start Playing with Text and Data
-   - OR
-   - Continue with Sound
-      - Random Ideas
-          - Record bits of spoken word and loop them to create music.
-          - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
-          - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
-          - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc. 
-
-   
-
-* READ AND WATCH:
-   - https://itp.nyu.edu/classes/cc-f19-do/automation/
-
-### Questions | [Examples](Example-Questions)
-* Your question here
-
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
-
-
 
 
 
