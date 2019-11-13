@@ -33,7 +33,7 @@
 
 #### Blog Posts
 
-   * Ruiqi Wang -- [Blog Post](your address)
+   * Ruiqi Wang -- [Week10](https://editor.p5js.org/rw1693/sketches/FSoCi7SYt)
    * Boo Song -- [week10](https://www.chunsongdesign.com/week10icm)
    * Monni Qian -- [Week 10: Sound Test](https://xinyueq.wordpress.com/portfolio/week-10-sound/)
    * Leo Ouyang -- [Remix Taylor Swift](https://leoouyang.com/itp/icm/week-10-remix-taylor-swift)
