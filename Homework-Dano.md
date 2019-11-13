@@ -49,7 +49,7 @@
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
-   * Fanyi Pan -- [Blog Post](your address)
+   * Fanyi Pan -- [Week 10: Imagine Sound](https://fanyipan.wordpress.com/2019/11/13/week-10-imagine-sound/)
    * Hyunseo Lee -- [Blog Post](your address)
    * Sherry Liu -- [Week10](https://sherryliulxy.wixsite.com/itp2019/week-10-shape-of-you)
    * Yongkun Li -- [Blog Post](your address)
