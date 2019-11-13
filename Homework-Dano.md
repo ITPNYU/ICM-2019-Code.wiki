@@ -47,13 +47,13 @@
    * Monni Qian -- [Week 10: Sound Test](https://xinyueq.wordpress.com/portfolio/week-10-sound/)
    * Leo Ouyang -- [Remix Taylor Swift](https://leoouyang.com/itp/icm/week-10-remix-taylor-swift)
    * Caren Ye -- [Week10-Coding for electronic music performance](https://www.carenwenqingye.com/post/week10-coding-for-sound)
+   * Sherry Liu -- [Week10](https://sherryliulxy.wixsite.com/itp2019/week-10-shape-of-you)
+   * Fanyi Pan -- [Week 10: Imagine Sound](https://fanyipan.wordpress.com/2019/11/13/week-10-imagine-sound/)
    * Kevin Lee -- [Blog Post](your address)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
-   * Fanyi Pan -- [Week 10: Imagine Sound](https://fanyipan.wordpress.com/2019/11/13/week-10-imagine-sound/)
    * Hyunseo Lee -- [Blog Post](your address)
-   * Sherry Liu -- [Week10](https://sherryliulxy.wixsite.com/itp2019/week-10-shape-of-you)
    * Yongkun Li -- [Blog Post](your address)
 
 # Week 9
