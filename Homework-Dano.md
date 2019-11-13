@@ -54,7 +54,7 @@
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
-   * Yongkun Li -- [Blog Post](your address)
+   * Yongkun Li -- [Exploring FTT](http://www.jonysandyk.com/2019/11/07/icm.html)
 
 # Week 9
 
