@@ -3,17 +3,6 @@
 ***
 
 ## Week 10
-## Week 11
-* RESOURCES FROM CLASS:
-    * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)  
-    * [Project Guttenberg](https://www.gutenberg.org/) — [Moby Dick From Class](https://editor.p5js.org/dano/sketches/IOMFeerBZ)
-    * [Allison's Text and type](http://creative-coding.decontextualize.com/text-and-type/)
-    * [Allison's Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
-    * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
-    * [Data Curriculum](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_text.md) 
-    * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
-    * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
-    * [Regular Expressions](https://regexr.com/)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
@@ -495,19 +484,18 @@ https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 If you’re really into it, you can check out the additional videos listed below.
 
 ***
-
 ## Week 11
 * RESOURCES FROM CLASS:
     * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)  
-    * Media/blob/master/weeks/05_text.md#tutorials)
-    * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
     * [Project Guttenberg](https://www.gutenberg.org/) — [Moby Dick From Class](https://editor.p5js.org/dano/sketches/IOMFeerBZ)
     * [Allison's Text and type](http://creative-coding.decontextualize.com/text-and-type/)
     * [Allison's Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
-    * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_text.md) 
+    * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
+    * [Data Curriculum](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_text.md) 
     * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
     * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
     * [Regular Expressions](https://regexr.com/)
+
 
 
 * DO:
