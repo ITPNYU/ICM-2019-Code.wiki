@@ -51,7 +51,7 @@
    * Hanyi Zhang -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Hyunseo Lee -- [Blog Post](your address)
-   * Sherry Liu -- [Blog Post](your address)
+   * Sherry Liu -- [Week10](https://sherryliulxy.wixsite.com/itp2019/week-10-shape-of-you)
    * Yongkun Li -- [Blog Post](your address)
 
 # Week 9
