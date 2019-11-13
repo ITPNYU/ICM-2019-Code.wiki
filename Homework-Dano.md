@@ -42,7 +42,7 @@
 
    * Ruiqi Wang -- [Blog Post](your address)
    * Boo Song -- [week10](https://www.chunsongdesign.com/week10icm)
-   * Monni Qian -- [Blog Post](your address)
+   * Monni Qian -- [Week 10: Sound Test](https://xinyueq.wordpress.com/portfolio/week-10-sound/)
    * Leo Ouyang -- [Remix Taylor Swift](https://leoouyang.com/itp/icm/week-10-remix-taylor-swift)
    * Caren Ye -- [Week10-Coding for electronic music performance](https://www.carenwenqingye.com/post/week10-coding-for-sound)
    * Kevin Lee -- [Blog Post](your address)
@@ -525,7 +525,6 @@ If you’re really into it, you can check out the additional videos listed below
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
-
 
 
 
