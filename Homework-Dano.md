@@ -3,13 +3,17 @@
 ***
 
 ## Week 10
+## Week 11
 * RESOURCES FROM CLASS:
-   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md) and [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [p5.SoundFile](https://editor.p5js.org/dano/sketches/RjtbY6KW7)
-   - [Mic Level](https://editor.p5js.org/dano/sketches/cH0s_Z6ra)
-   - [Random Sine](https://editor.p5js.org/dano/sketches/M4AH8oUfM)
-   - [p5.FFT()](https://editor.p5js.org/dano/sketches/j0WTK0z_j)
-   - [Drum Machine](https://editor.p5js.org/dano/sketches/5KNYilFgF) control click to download:[Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
+    * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)  
+    * [Project Guttenberg](https://www.gutenberg.org/) — [Moby Dick From Class](https://editor.p5js.org/dano/sketches/IOMFeerBZ)
+    * [Allison's Text and type](http://creative-coding.decontextualize.com/text-and-type/)
+    * [Allison's Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
+    * [JSON Datasets](https://github.com/dariusk/corpora/tree/master/data) —  [Hamilton Example from Class](https://editor.p5js.org/dano/sketches/Wk6dEnMP2)
+    * [Data Curriculum](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_text.md) 
+    * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
+    * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+    * [Regular Expressions](https://regexr.com/)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13KmhAtzpWRFQZUguZLCzJWXhJutz_3aju1OEiVbuMAs/edit).
