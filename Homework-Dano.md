@@ -25,7 +25,6 @@
 
 
 #### Blog Posts
-
    * Ruiqi Wang -- [Blog Post](your address)
    * Boo Song -- [Blog Post](your address)
    * Monni Qian -- [Blog Post](your address)
