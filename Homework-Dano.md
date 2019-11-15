@@ -10,6 +10,19 @@
     * [NYT API Reference Page](https://developer.nytimes.com/) and [NY Times from Class](https://editor.p5js.org/dano/sketches/HJIHiWBoQ)
     * [JSON Paste in Formatter](https://jsonformatter.curiousconcept.com/) or  [JSON Formatter Browser Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
     * [Regular Expressions](https://regexr.com/)
+    *Examples From Further with Sound from Mimi
+       - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+       - [Sound Sample and Pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+       - [Melodies with Noisy Steps and Random Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+       - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+       - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+       - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+       - [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+       - Listening Examples
+             * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
+             * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
+             * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
+
 
 
 
