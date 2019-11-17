@@ -378,7 +378,7 @@ Look at the p5 DOM Reference (used to be external library now in core):
 * Boo Song --[week04](https://www.chunsongdesign.com/week04icm), [balloons](https://editor.p5js.org/boosong/sketches/UtghU_CAO)
 * Kevin Lee -- [week4](https://www.wawastudio.design/computational-media/2019/10/2/week-4), [Modularity & Reusability](https://editor.p5js.org/kevinhb92/sketches/g5LB7D6mZ)
 * Leo Ouyang -- [Week 4](https://leoouyang.com/itp/icm/week-4-simple-pattern-generator), [No More Gumball](https://editor.p5js.org/leoyouyang/sketches/Jy7qHizBi)
-* Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
+* Hanyi Zhang -- [[Blog Week 4](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019-codeweek-4-post)], [[Soccer Game](https://editor.p5js.org/Hanyi/sketches/CqbOp7xmI)]
 * Fanyi Pan -- [Week 4](https://wordpress.com/block-editor/post/fanyipan.wordpress.com/106), [Drag Russian Dance](https://editor.p5js.org/pan-can-code/sketches/q1X5u3LhH)
 * Hyunseo Lee -- [Week4](https://hyunseo100.wordpress.com/2019/10/02/week04-icm/), [update_bamboo](https://editor.p5js.org/hyunseo100/sketches/jruOkeNYt)
 * Sherry Liu -- [Week4](https://sherryliulxy.wixsite.com/itp2019/week-4-simple-snake-game), [SSG](https://editor.p5js.org/sherryliulxy/sketches/t2-DBWlLi)
