@@ -271,7 +271,7 @@
    * Nicole Ginelli -- [Week 6](https://www.notion.so/nicoleginelli/Class-6-f75d5ea9f2684f0f9a217cf8a1a81c54), [Cloud Talk](https://editor.p5js.org/nginelli/sketches/lPPTs7xrs)
    * Caren Ye -- [Week6](https://www.carenwenqingye.com/post/week-6-ghosty-interactive-video-part1), [Ghosty Audiovisual](https://editor.p5js.org/caren.y/sketches/fFzliAbae)
    * Boo Song --[week06](https://www.chunsongdesign.com/week06icm), [TV](https://editor.p5js.org/boosong/sketches/w9BsWVm3e) 
-   * Hanyi Zhang -- [Week 6](https://www.hanyizhang.com/icm-blog), [Spanning Dots](https://editor.p5js.org/Hanyi/sketches/bEzMfk10R)
+   * Hanyi Zhang -- [Week 6](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019-codeweek-6-post), [Spanning Dots](https://editor.p5js.org/Hanyi/sketches/bEzMfk10R)
    * Fanyi Pan -- [week6](https://fanyipan.wordpress.com/2019/10/16/week-6/), [Draw some shapes](https://editor.p5js.org/pan-can-code/sketches/b4x5sCU3D)
    * Hyunseo Lee -- [week06](https://hyunseo100.wordpress.com/2019/10/16/week06-icm/), [ Moon of the city](https://editor.p5js.org/hyunseo100/sketches/d60qV1ys7) 
    * Sherry Liu -- [Week6](https://sherryliulxy.wixsite.com/itp2019/week-7-impression-of-nyc), [:)](https://editor.p5js.org/sherryliulxy/sketches/y2JFJUDPn)
