@@ -496,7 +496,7 @@ function mousePressed(){
 * Sherry Liu -- [Week22](https://sherryliulxy.wixsite.com/itp2019/week-2-flying-in-the-sky), [Flying in the sky](https://editor.p5js.org/sherryliulxy/sketches/7auZZgTzP) -- any other comments
 * Sohaila Mosbeh -- [Try,trip and try again](https://www.sohailamosbeh.com/post/try-trip-and-try-again), [Trip](https://editor.p5js.org/soh-bot/sketches/49OkhYBWD) 
 * Caren Ye -- [Week2-animation](https://www.carenwenqingye.com/post/week2-animation), [color dynamics](https://editor.p5js.org/caren.y/sketches/ebydp4K4z) -- any other comments
-* Hanyi Zhang -- [Blog Week2](https://www.hanyizhang.com/itp-blog), [Smile Week 2](https://editor.p5js.org/Hanyi/sketches/oyC1Iu_C9)
+* Hanyi Zhang -- [Blog Week2](https://www.hanyizhang.com/itp-blog/itpnyuicm-2019-codeweek-2-post-1), [Smile Week 2](https://editor.p5js.org/Hanyi/sketches/oyC1Iu_C9)
 * Boo Song --[accidental](https://www.chunsongdesign.com/week02icm), [play with random mess](https://editor.p5js.org/boosong/sketches/ywdecZwyv) 
 * Kevin Lee -- [LOGOmation](https://wawastudio.design/computational-media/2019/9/16/week-2), [LOGO_2](https://editor.p5js.org/kevinhb92/sketches/HjVyMQ4jc)
 * Leo Ouyang -- [Week 2](https://leoouyang.com/itp/icm/week-2-gumballs-happiness-score), [Gumball's Happiness Score](https://editor.p5js.org/leoyouyang/sketches/V0aTbRuRc)
