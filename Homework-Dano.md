@@ -238,7 +238,7 @@
    * Kevin Lee -- [week7 - computational media as an artist perspective](https://www.wawastudio.design/computational-media)
    * Sohaila Mosbeh -- [Week_07 Whats the big picture?](https://www.sohailamosbeh.com/post/what-s-the-big-picture)
    * Nicole Ginelli -- [Blog Post](your address)
-   * Hanyi Zhang -- [Blog Post](your address)
+   * Hanyi Zhang -- [Week 7](https://www.hanyizhang.com/icm-blog/itpnyufabricationweek-7-post-make-up)
    * Fanyi Pan -- [Spatial and Digital](https://fanyipan.wordpress.com/2019/10/23/exploring-relationship-between-the-digital-image-and-space/)
    * Hyunseo Lee -- [week7](https://hyunseo100.wordpress.com/2019/10/23/icm-week-07/)
    * Sherry Liu -- [week7](https://sherryliulxy.wixsite.com/itp2019/week-7-computation-and-musical)
