@@ -198,7 +198,7 @@
    * Kevin Lee -- [In process](https://editor.p5js.org/kevinhb92/sketches/jlEXzvfqx)
    * Sohaila Mosbeh -- [Week_08_What's going on?](https://www.sohailamosbeh.com/post/what-is-going-on)
    * Nicole Ginelli -- [Week8](https://www.notion.so/nicoleginelli/Class-8-42a29edaa91f437395f0069e82dfeaee)
-   * Hanyi Zhang -- [Blog Post](your address)
+   * Hanyi Zhang -- [Week 08](https://www.hanyizhang.com/icm-blog/itpnyufabricationweek-8-post-makeup)
    * Fanyi Pan -- [Week 8: Another Mirror](https://fanyipan.wordpress.com/2019/10/30/week-8-playing-with-pixel/)
    * Hyunseo Lee -- [week8](https://hyunseo100.wordpress.com/2019/10/30/icm-week-08/)
    * Sherry Liu -- [week8](https://sherryliulxy.wixsite.com/itp2019/week-8-pixel)
