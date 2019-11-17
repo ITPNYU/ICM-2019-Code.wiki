@@ -443,7 +443,7 @@ function mousePressed(){
 * Kevin Lee -- [Week3](https://www.wawastudio.design/computational-media/2019/9/25/week-3), [WALL-E](https://editor.p5js.org/kevinhb92/sketches/43SVtbMQo)
 * Leo Ouyang -- [Week 3](https://leoouyang.com/itp/icm/week-3-feed-gumball), [Feed Gumball!](https://editor.p5js.org/leoyouyang/sketches/2Ezajwspn)
 * Hyunseo Lee -- [Week03](https://hyunseo100.wordpress.com/2019/09/24/week03/), [Bamboo Makes Panda Happy!](https://editor.p5js.org/hyunseo100/sketches/wwX88Pldk)
-* Hanyi Zhang -- [Title of Blog Post](Link to Blog Post),[Feed Gumball!](https://editor.p5js.org/Hanyi/sketches/vYWCSiWd0)
+* Hanyi Zhang -- [Week 03 blog](https://www.hanyizhang.com/icm-blog/itpnyufabricationweek-3-post-complement),[Feed Gumball!](https://editor.p5js.org/Hanyi/sketches/vYWCSiWd0)
 * Fanyi Pan -- [Week 3](https://fanyipan.wordpress.com/2019/09/25/week-3-2/), [Color Bounce](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
 * Sherry Liu -- [Week3](https://sherryliulxy.wixsite.com/itp2019), [Bounce Game collabrate with Fanyi](https://editor.p5js.org/pan-can-code/sketches/Z-zqXpOWi)
 * Ruiqi Wang -- [week 03](https://www.ruiqi.work/itp), [Bamboo Makes Panda Happy!](https://editor.p5js.org/rw1693/sketches/UDVmXgWjX)
