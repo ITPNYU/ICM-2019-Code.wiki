@@ -33,7 +33,7 @@
    * Sherry Liu -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Yongkun Li -- [Blog Post](your address)
-   * Kevin Lee -- [Blog Post](your address)
+   * Kevin Lee -- [In progress](https://editor.p5js.org/kevinhb92/sketches/ALr0sTtnD)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
