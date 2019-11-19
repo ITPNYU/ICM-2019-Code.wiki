@@ -116,6 +116,7 @@
    * Sherry Liu -- [Week10](https://sherryliulxy.wixsite.com/itp2019/week-10-shape-of-you)
    * Fanyi Pan -- [Week 10: Imagine Sound](https://fanyipan.wordpress.com/2019/11/13/week-10-imagine-sound/)
    * Yongkun Li -- [Exploring FTT](http://www.jonysandyk.com/2019/11/07/icm.html)
+   * Hanyi Zhang -- [Week 10](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-10-post)
 
 
 # Week 9
