@@ -37,7 +37,7 @@
    * Sohaila Mosbeh -- [What do you mean exactly?](https://www.sohailamosbeh.com/post/what-do-you-mean-exactly)
    * Nicole Ginelli -- [Movement is Visual](https://editor.p5js.org/nginelli/sketches/dQsPTM7XH)
    * Hanyi Zhang -- [Week 11](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-11-post)
-   * Hyunseo Lee -- [Blog Post](your address)
+   * Hyunseo Lee -- [week 11](https://editor.p5js.org/hyunseo100/sketches/5JWe9J4kG)
 
 
 * DO:
