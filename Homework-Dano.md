@@ -557,7 +557,7 @@ If you’re really into it, you can check out the additional videos listed below
 * Teachable Machines
    - [Overview Video](https://www.youtube.com/watch?v=T2qQGqZxkD0&feature=youtu.be)
    - [Teachable Machines Getting Started Web Page](https://teachablemachine.withgoogle.com/)
-   - [Teachable Machines Shiffman Videos] (https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aJwX0rFP-7ccA6ivsPDsK5)
+   - [Teachable Machines Shiffman Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aJwX0rFP-7ccA6ivsPDsK5)
 * ml5.js resources
    - [ml5 website](https://ml5js.org/)
    - [ml5 examples](https://github.com/ml5js/ml5-examples/)
@@ -568,9 +568,10 @@ If you’re really into it, you can check out the additional videos listed below
    - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
       * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
       * [Fill Out Form](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
-      * Try training a model or using a machine learning library.
+ 
 
 * DO:
-   - [Complete this Worksheet]
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+   - Try training a model or using a machine learning library.
+
 
