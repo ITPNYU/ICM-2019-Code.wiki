@@ -25,7 +25,7 @@
 
 
 #### Blog Posts
-   * Ruiqi Wang -- [Blog Post](your address)
+   * Ruiqi Wang -- [Week11](https://www.ruiqi.work/itp)
    * Boo Song -- [week11](https://www.chunsongdesign.com/week11icm)
    * Monni Qian -- [Heartbeat](https://xinyueq.wordpress.com/portfolio/week-11-sound/)
    * Leo Ouyang -- [What I Hear When I Am Wearing Headphones](https://leoouyang.com/itp/icm/week-11-what-i-hear-when-i-am-wearing-headphones)
