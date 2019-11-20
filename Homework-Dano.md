@@ -30,7 +30,7 @@
    * Monni Qian -- [Heartbeat](https://xinyueq.wordpress.com/portfolio/week-11-sound/)
    * Leo Ouyang -- [What I Hear When I Am Wearing Headphones](https://leoouyang.com/itp/icm/week-11-what-i-hear-when-i-am-wearing-headphones)
    * Caren Ye -- [work in progress](https://editor.p5js.org/caren.y/sketches/hcPimmPXQ)
-   * Sherry Liu -- [Blog Post](your address)
+   * Sherry Liu -- [Week11](https://sherryliulxy.wixsite.com/itp2019/week-11-bullet-screen)
    * Fanyi Pan -- [Blog Post](your address)
    * Yongkun Li -- [Blog Post](your address)
    * Kevin Lee -- [In progress](https://editor.p5js.org/kevinhb92/sketches/ALr0sTtnD)
