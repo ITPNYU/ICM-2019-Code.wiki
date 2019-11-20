@@ -29,7 +29,7 @@
    * Boo Song -- [Blog Post](your address)
    * Monni Qian -- [Blog Post](your address)
    * Leo Ouyang -- [What I Hear When I Am Wearing Headphones](https://leoouyang.com/itp/icm/week-11-what-i-hear-when-i-am-wearing-headphones)
-   * Caren Ye -- [Blog Post](your address)
+   * Caren Ye -- [work in progress](https://editor.p5js.org/caren.y/sketches/hcPimmPXQ)
    * Sherry Liu -- [Blog Post](your address)
    * Fanyi Pan -- [Blog Post](your address)
    * Yongkun Li -- [Blog Post](your address)
