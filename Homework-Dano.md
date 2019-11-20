@@ -36,7 +36,7 @@
    * Kevin Lee -- [Launchpad](https://www.wawastudio.design/computational-media/2019/11/20/week-11)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
-   * Hanyi Zhang -- [Blog Post](your address)
+   * Hanyi Zhang -- [Week 11](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-11-post)
    * Hyunseo Lee -- [Blog Post](your address)
 
 
