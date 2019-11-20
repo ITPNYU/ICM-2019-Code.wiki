@@ -35,7 +35,7 @@
    * Yongkun Li -- [Music Visualization finished](http://www.jonysandyk.com/2019/11/20/icm.html)
    * Kevin Lee -- [Launchpad](https://www.wawastudio.design/computational-media/2019/11/20/week-11)
    * Sohaila Mosbeh -- [What do you mean exactly?](https://www.sohailamosbeh.com/post/what-do-you-mean-exactly)
-   * Nicole Ginelli -- [Movement is Visual](https://editor.p5js.org/nginelli/sketches/dQsPTM7XH)
+   * Nicole Ginelli -- [Movement is Visual](https://editor.p5js.org/nginelli/sketches/dQsPTM7XH), [Simple Version](https://editor.p5js.org/nginelli/sketches/PpOa20lCa)
    * Hanyi Zhang -- [Week 11](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-11-post)
    * Hyunseo Lee -- [week 11](https://editor.p5js.org/hyunseo100/sketches/5JWe9J4kG)
 
