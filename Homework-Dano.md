@@ -26,7 +26,7 @@
 
 #### Blog Posts
    * Ruiqi Wang -- [Blog Post](your address)
-   * Boo Song -- [Blog Post](your address)
+   * Boo Song -- [week11](https://www.chunsongdesign.com/week11icm)
    * Monni Qian -- [Blog Post](your address)
    * Leo Ouyang -- [What I Hear When I Am Wearing Headphones](https://leoouyang.com/itp/icm/week-11-what-i-hear-when-i-am-wearing-headphones)
    * Caren Ye -- [work in progress](https://editor.p5js.org/caren.y/sketches/hcPimmPXQ)
