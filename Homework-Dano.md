@@ -27,7 +27,7 @@
 #### Blog Posts
    * Ruiqi Wang -- [Blog Post](your address)
    * Boo Song -- [week11](https://www.chunsongdesign.com/week11icm)
-   * Monni Qian -- [Blog Post](your address)
+   * Monni Qian -- [Heartbeat](https://xinyueq.wordpress.com/portfolio/week-11-sound/)
    * Leo Ouyang -- [What I Hear When I Am Wearing Headphones](https://leoouyang.com/itp/icm/week-11-what-i-hear-when-i-am-wearing-headphones)
    * Caren Ye -- [work in progress](https://editor.p5js.org/caren.y/sketches/hcPimmPXQ)
    * Sherry Liu -- [Blog Post](your address)
@@ -556,6 +556,5 @@ https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 If you’re really into it, you can check out the additional videos listed below.
 
 ***
-
 
 
