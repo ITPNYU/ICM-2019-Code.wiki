@@ -33,7 +33,7 @@
    * Sherry Liu -- [Week11](https://sherryliulxy.wixsite.com/itp2019/week-11-bullet-screen)
    * Fanyi Pan -- [Blog Post](your address)
    * Yongkun Li -- [Blog Post](your address)
-   * Kevin Lee -- [Launchpad](www.wawastudio.design/computational-media/2019/11/20/week-11)
+   * Kevin Lee -- [Launchpad](https://www.wawastudio.design/computational-media/2019/11/20/week-11)
    * Sohaila Mosbeh -- [Blog Post](your address)
    * Nicole Ginelli -- [Blog Post](your address)
    * Hanyi Zhang -- [Blog Post](your address)
