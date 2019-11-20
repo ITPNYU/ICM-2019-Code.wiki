@@ -1,7 +1,5 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
 
-
-
 ***
 
 ## Week 12
@@ -23,8 +21,6 @@
       * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
       * [Fill Out Form](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
  
-***
-
 * DO:
    - Try training a model or using a machine learning library.
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
@@ -69,7 +65,6 @@
    * Nicole Ginelli -- [Movement is Visual](https://editor.p5js.org/nginelli/sketches/dQsPTM7XH), [Simple Version](https://editor.p5js.org/nginelli/sketches/PpOa20lCa)
    * Hanyi Zhang -- [Week 11](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-11-post)
    * Hyunseo Lee -- [week 11](https://editor.p5js.org/hyunseo100/sketches/5JWe9J4kG)
-
 
 * DO:
    - Consider working in pairs. 
