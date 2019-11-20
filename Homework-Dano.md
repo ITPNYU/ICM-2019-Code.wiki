@@ -32,7 +32,7 @@
    * Caren Ye -- [Coding for sound performance](https://www.carenwenqingye.com/post/coding-for-sound-performance-complete-draft)
    * Sherry Liu -- [Week11](https://sherryliulxy.wixsite.com/itp2019/week-11-bullet-screen)
    * Fanyi Pan -- [Week 11](https://fanyipan.wordpress.com/2019/11/20/week-12location-and-sound/)
-   * Yongkun Li -- [Blog Post](your address)
+   * Yongkun Li -- [Music Visualization finished](http://www.jonysandyk.com/2019/11/20/icm.html)
    * Kevin Lee -- [Launchpad](https://www.wawastudio.design/computational-media/2019/11/20/week-11)
    * Sohaila Mosbeh -- [What do you mean exactly?](https://www.sohailamosbeh.com/post/what-do-you-mean-exactly)
    * Nicole Ginelli -- [Movement is Visual](https://editor.p5js.org/nginelli/sketches/dQsPTM7XH)
