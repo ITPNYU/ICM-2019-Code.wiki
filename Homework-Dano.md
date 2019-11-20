@@ -52,15 +52,8 @@
           - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc. 
 
    
-
 * READ AND WATCH:
    - https://itp.nyu.edu/classes/cc-f19-do/automation/
-
-### Questions | [Examples](Example-Questions)
-* Your question here
-
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
 
 
 
