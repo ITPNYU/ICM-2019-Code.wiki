@@ -571,7 +571,9 @@ If you’re really into it, you can check out the additional videos listed below
  
 
 * DO:
-   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
    - Try training a model or using a machine learning library.
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+   - Be prepared to show your final idea, preferably with some proof of concept in the next class.
+   
 
 
