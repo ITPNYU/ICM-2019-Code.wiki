@@ -1,4 +1,35 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
+
+
+
+***
+
+## Week 12
+* RESOURCES FROM CLASS:
+    - [But what is a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk&feature=youtu.be) Deep learning, chapter 1 – video from 3Blue1Brown
+    - [A Beginner’s Guide to Machine Learning with ml5.js – video tutorial](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+* Teachable Machines
+   - [Overview Video](https://www.youtube.com/watch?v=T2qQGqZxkD0&feature=youtu.be)
+   - [Teachable Machines Getting Started Web Page](https://teachablemachine.withgoogle.com/)
+   - [Teachable Machines Shiffman Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aJwX0rFP-7ccA6ivsPDsK5)
+* ml5.js resources
+   - [ml5 website](https://ml5js.org/)
+   - [ml5 examples](https://github.com/ml5js/ml5-examples/)
+   - [Example Nose Pose From Class](https://editor.p5js.org/dano/sketches/jYSiSoFh0) or [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD) and [General Posenet](https://learn.ml5js.org/docs/#/reference/posenet)
+   - [Example BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp) and [General BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix) and [Video For Similar UNet Library](https://www.youtube.com/watch?v=IgP67byNy4s&feature=youtu.be)
+
+* READ AND WATCH:
+   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+      * [Fill Out Form](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
+ 
+***
+
+* DO:
+   - Try training a model or using a machine learning library.
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+   - Be prepared to show your final idea, preferably with some proof of concept in the next class.
+   
 ## Week 11
 * RESOURCES FROM CLASS:
     * [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)  
@@ -548,32 +579,6 @@ https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 
 If you’re really into it, you can check out the additional videos listed below.
 
-***
 
-## Week 12
-* RESOURCES FROM CLASS:
-    - [But what is a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk&feature=youtu.be) Deep learning, chapter 1 – video from 3Blue1Brown
-    - [A Beginner’s Guide to Machine Learning with ml5.js – video tutorial](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
-* Teachable Machines
-   - [Overview Video](https://www.youtube.com/watch?v=T2qQGqZxkD0&feature=youtu.be)
-   - [Teachable Machines Getting Started Web Page](https://teachablemachine.withgoogle.com/)
-   - [Teachable Machines Shiffman Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aJwX0rFP-7ccA6ivsPDsK5)
-* ml5.js resources
-   - [ml5 website](https://ml5js.org/)
-   - [ml5 examples](https://github.com/ml5js/ml5-examples/)
-   - [Example Nose Pose From Class](https://editor.p5js.org/dano/sketches/jYSiSoFh0) or [Posenet Eye Angle](https://editor.p5js.org/dano/sketches/EsCxuFRkD) and [General Posenet](https://learn.ml5js.org/docs/#/reference/posenet)
-   - [Example BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp) and [General BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix) and [Video For Similar UNet Library](https://www.youtube.com/watch?v=IgP67byNy4s&feature=youtu.be)
-
-* READ AND WATCH:
-   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
-      * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
-      * [Fill Out Form](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
- 
-
-* DO:
-   - Try training a model or using a machine learning library.
-   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
-   - Be prepared to show your final idea, preferably with some proof of concept in the next class.
-   
 
 
