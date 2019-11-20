@@ -569,7 +569,7 @@ If you’re really into it, you can check out the additional videos listed below
       * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
       * [Complete the Thought Experiment on the Worksheet - Q3]
    - Option 2: Discuss Final Project Ideas
-      * [Complete Spreadsheet - 1 column per project.](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)
+      * [Fill Out Form](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
 
 * DO:
    - [Complete this Worksheet]
