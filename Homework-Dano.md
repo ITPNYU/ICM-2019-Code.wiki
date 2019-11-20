@@ -34,7 +34,7 @@
    * Fanyi Pan -- [Blog Post](your address)
    * Yongkun Li -- [Blog Post](your address)
    * Kevin Lee -- [Launchpad](https://www.wawastudio.design/computational-media/2019/11/20/week-11)
-   * Sohaila Mosbeh -- [Blog Post](your address)
+   * Sohaila Mosbeh -- [What do you mean exactly?](https://www.sohailamosbeh.com/post/what-do-you-mean-exactly)
    * Nicole Ginelli -- [Movement is Visual](https://editor.p5js.org/nginelli/sketches/dQsPTM7XH)
    * Hanyi Zhang -- [Week 11](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-11-post)
    * Hyunseo Lee -- [Blog Post](your address)
