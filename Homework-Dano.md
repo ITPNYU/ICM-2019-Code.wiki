@@ -22,7 +22,7 @@
  
 * DO:
    - Try training a model or using a machine learning library.
-   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. [Fill Out Form](https://docs.google.com/forms/d/e/1FAIpQLSfISLJMYbqls1n335dIO-GtJL0dxhQ5rbCvugD4T6WquOuclg/viewform)  and [See Others](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit#response=ACYDBNjGJeVwnXKmYEQVVwiYT1tK_-eroTzhmWmmqQdJ9fZZ5pF-O5X4tE3bePYfPCvLf04
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. [Fill Out Form](https://docs.google.com/forms/d/e/1FAIpQLSfISLJMYbqls1n335dIO-GtJL0dxhQ5rbCvugD4T6WquOuclg/viewform)  and [See Others](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit#response=ACYDBNjGJeVwnXKmYEQVVwiYT1tK_-eroTzhmWmmqQdJ9fZZ5pF-O5X4tE3bePYfPCvLf04)
    - Be prepared to show your final idea, preferably with some proof of concept in the next class.
 
 #### Your Work
