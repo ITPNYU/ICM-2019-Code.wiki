@@ -19,7 +19,7 @@
 * READ AND WATCH:
    - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
       * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
-      * [Fill Out Form](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
+      * [Fill Out Form](https://docs.google.com/forms/d/e/1FAIpQLSfISLJMYbqls1n335dIO-GtJL0dxhQ5rbCvugD4T6WquOuclg/viewform)  and [See Results](https://docs.google.com/forms/d/1BMDD-Dylg0Nv9z0zMh7bgHkY4T1IwCw9CA0SLi__UWk/edit?usp=sharing)
  
 * DO:
    - Try training a model or using a machine learning library.
