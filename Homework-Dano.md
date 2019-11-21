@@ -10,6 +10,7 @@
    - [Overview Video](https://www.youtube.com/watch?v=T2qQGqZxkD0&feature=youtu.be)
    - [Teachable Machines Getting Started Web Page](https://teachablemachine.withgoogle.com/)
    - [Teachable Machines Shiffman Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aJwX0rFP-7ccA6ivsPDsK5)
+   - [Example of Dano Covering Face and Reading From Class](https://editor.p5js.org/dano/sketches/dfdX6CyCi)  this won't work for you unless you look a lot like me but you can copy in your url from teachable machines and it should work.
 * ml5.js resources
    - [ml5 website](https://ml5js.org/)
    - [ml5 examples](https://github.com/ml5js/ml5-examples/)
