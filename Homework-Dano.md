@@ -17,8 +17,7 @@
    - [Example BodyPix Head](https://editor.p5js.org/dano/sketches/HUzdSQGkp) and [General BodyPix](https://learn.ml5js.org/docs/#/reference/bodypix) and [Video For Similar UNet Library](https://www.youtube.com/watch?v=IgP67byNy4s&feature=youtu.be)
 
 * READ AND WATCH:
-   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
-      * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+   - [Homo Deus](https://itp.nyu.edu/classes/cc-f19-do/files/2018/11/homo_deus5.pdf) (password= redburns) [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)[Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
 
  
 * DO:
