@@ -36,7 +36,7 @@
    * Fanyi Pan -- [ ]()
    * Yongkun Li -- [ ]()
    * Kevin Lee -- [ ]()
-   * Sohaila Mosbeh -- [ ]()
+   * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
    * Nicole Ginelli -- [ ]()
    * Hanyi Zhang -- [ ]()
    * Hyunseo Lee --[ ]()
