@@ -30,7 +30,7 @@
    * Ruiqi Wang -- [ ]()
    * Boo Song -- [ ]()
    * Monni Qian -- [ ]()
-   * Leo Ouyang -- [ ]()
+   * Leo Ouyang -- [Final Project Planning](https://leoouyang.com/itp/icm/week-12-final-project-planning-rock-paper-scissors)
    * Caren Ye -- [ ]()
    * Sherry Liu -- [ ]()
    * Fanyi Pan -- [ ]()
