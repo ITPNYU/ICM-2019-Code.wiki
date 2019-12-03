@@ -34,7 +34,7 @@
    * Caren Ye -- [ ]()
    * Sherry Liu -- [ ]()
    * Fanyi Pan -- [ ]()
-   * Yongkun Li -- [ ]()
+   * Yongkun Li -- [Final Idea](http://www.jonysandyk.com/2019/12/02/icm.html)
    * Kevin Lee -- [ ]()
    * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
    * Nicole Ginelli -- [ ]()
