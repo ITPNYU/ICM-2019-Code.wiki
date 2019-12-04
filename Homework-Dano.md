@@ -27,19 +27,20 @@
    - Be prepared to show your final idea, preferably with some proof of concept in the next class.
 
 #### Your Work
-   * Ruiqi Wang -- [ ]()
-   * Boo Song -- [ ]()
+
    * Monni Qian -- [Final Concept](https://xinyueq.wordpress.com/portfolio/icm-final-project-concept/)
    * Leo Ouyang -- [Final Project Planning](https://leoouyang.com/itp/icm/week-12-final-project-planning-rock-paper-scissors)
-   * Caren Ye -- [ ]()
-   * Sherry Liu -- [ ]()
    * Fanyi Pan -- [Final](https://fanyipan.wordpress.com/2019/12/04/week-13lost-memories/)
    * Yongkun Li -- [Final Idea](http://www.jonysandyk.com/2019/12/02/icm.html)
    * Kevin Lee -- [Final Project Planning](https://www.wawastudio.design/computational-media/2019/12/3/week-12)
    * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
-   * Nicole Ginelli -- [ ]()
    * Hanyi Zhang -- [Final Week Idea](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-12-post)
+   * Ruiqi Wang -- [ ]()
+   * Boo Song -- [ ]()
+   * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
+   * Caren Ye -- [ ]()
+   * Sherry Liu -- [ ]()
 
 ***
    
