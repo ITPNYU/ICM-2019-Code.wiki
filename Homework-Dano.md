@@ -598,6 +598,7 @@ If you’re really into it, you can check out the additional videos listed below
 
 ## Week 13
 * RESOURCES FROM CLASS:
+   - [Fill Out Course Eval](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1198/23021/T_ITP/10 ) must be signed into [Albert](http://albert.nyu.edu/) for that link to work 
    - [VS Code](https://code.visualstudio.com/)
    - [Data](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
    - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
