@@ -53,7 +53,7 @@
    * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
    * Hanyi Zhang -- [Final Week Idea](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-12-post)
    * Ruiqi Wang -- [Final WIP](https://www.ruiqi.work/itp)
-   * Sherry Liu -- [ ]()
+   * Sherry Liu -- [Final Idea](https://sherryliulxy.wixsite.com/itp2019/week-12-final-project-idea)
    * Boo Song -- [ ]()
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
