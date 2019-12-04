@@ -38,7 +38,7 @@
    * Kevin Lee -- [Final Project Planning](https://www.wawastudio.design/computational-media/2019/12/3/week-12)
    * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
    * Nicole Ginelli -- [ ]()
-   * Hanyi Zhang -- [ ]()
+   * Hanyi Zhang -- [Final Week Idea](https://www.hanyizhang.com/icm-blog/itpnyuicm-2019week-12-post)
    * Hyunseo Lee --[ ]()
 
 ***
