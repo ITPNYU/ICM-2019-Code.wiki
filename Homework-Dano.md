@@ -29,7 +29,7 @@
 #### Your Work
    * Ruiqi Wang -- [ ]()
    * Boo Song -- [ ]()
-   * Monni Qian -- [ ]()
+   * Monni Qian -- [Final concept](https://xinyueq.wordpress.com/portfolio/icm-final-project-concept/)
    * Leo Ouyang -- [Final Project Planning](https://leoouyang.com/itp/icm/week-12-final-project-planning-rock-paper-scissors)
    * Caren Ye -- [ ]()
    * Sherry Liu -- [ ]()
@@ -608,7 +608,6 @@ If you’re really into it, you can check out the additional videos listed below
       - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
       - If your project can only be demo'd outside of class, please show a short video (~2 minutes) of the experience. 
    - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
-
 
 
 
