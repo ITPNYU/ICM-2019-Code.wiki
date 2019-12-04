@@ -55,7 +55,7 @@
    * Ruiqi Wang -- [Final WIP](https://www.ruiqi.work/itp)
    * Sherry Liu -- [Final Idea](https://sherryliulxy.wixsite.com/itp2019/week-12-final-project-idea)
    * Boo Song -- [ ]()
-   * Nicole Ginelli -- [ ]()
+   * Nicole Ginelli -- [3D Fun/ Final Beginnings](https://www.notion.so/nicoleginelli/Class-13-26b6fd6dcd364e369c2d4db6cf6b2512)
    * Hyunseo Lee --[ ]()
    * Caren Ye -- [Final assignment idea ](https://www.carenwenqingye.com/post/final-assignment-idea)
 
