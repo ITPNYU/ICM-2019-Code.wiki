@@ -29,7 +29,7 @@
 #### Your Work
    * Ruiqi Wang -- [ ]()
    * Boo Song -- [ ]()
-   * Monni Qian -- [Final concept](https://xinyueq.wordpress.com/portfolio/icm-final-project-concept/)
+   * Monni Qian -- [Final Concept](https://xinyueq.wordpress.com/portfolio/icm-final-project-concept/)
    * Leo Ouyang -- [Final Project Planning](https://leoouyang.com/itp/icm/week-12-final-project-planning-rock-paper-scissors)
    * Caren Ye -- [ ]()
    * Sherry Liu -- [ ]()
