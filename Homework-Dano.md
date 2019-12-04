@@ -596,6 +596,7 @@ If you’re really into it, you can check out the additional videos listed below
 
 ## Week 13
 * RESOURCES FROM CLASS:
+   - [VS Code](https://code.visualstudio.com/)
    - [Data](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
    - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
    - [TOEFL Exam](https://www.ets.org/toefl_junior/prepare/standard_sample_questions/reading_comprehension)
