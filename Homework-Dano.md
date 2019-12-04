@@ -33,7 +33,7 @@
    * Leo Ouyang -- [Final Project Planning](https://leoouyang.com/itp/icm/week-12-final-project-planning-rock-paper-scissors)
    * Caren Ye -- [ ]()
    * Sherry Liu -- [ ]()
-   * Fanyi Pan -- [ ]()
+   * Fanyi Pan -- [Final](https://fanyipan.wordpress.com/2019/12/04/week-13lost-memories/)
    * Yongkun Li -- [Final Idea](http://www.jonysandyk.com/2019/12/02/icm.html)
    * Kevin Lee -- [Final Project Planning](https://www.wawastudio.design/computational-media/2019/12/3/week-12)
    * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
