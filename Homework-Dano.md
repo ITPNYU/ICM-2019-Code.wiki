@@ -57,7 +57,7 @@
    * Boo Song -- [ ]()
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
-   * Caren Ye -- [ ]()
+   * Caren Ye -- [Final assignment idea ](https://www.carenwenqingye.com/post/final-assignment-idea)
 
 
 ***
