@@ -35,7 +35,7 @@
    * Sherry Liu -- [ ]()
    * Fanyi Pan -- [ ]()
    * Yongkun Li -- [Final Idea](http://www.jonysandyk.com/2019/12/02/icm.html)
-   * Kevin Lee -- [ ]()
+   * Kevin Lee -- [Final Project Planning](https://www.wawastudio.design/computational-media/2019/12/3/week-12)
    * Sohaila Mosbeh -- [Let's try a bunch of stuff.](https://www.sohailamosbeh.com/post/class12)
    * Nicole Ginelli -- [ ]()
    * Hanyi Zhang -- [ ]()
