@@ -594,3 +594,21 @@ If you’re really into it, you can check out the additional videos listed below
 
 
 
+## Week 13
+* RESOURCES FROM CLASS:
+   - [Data](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
+   - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
+   - [TOEFL Exam](https://www.ets.org/toefl_junior/prepare/standard_sample_questions/reading_comprehension)
+   - [Turing Test](https://docs.google.com/document/d/1pE-rlcnH5d3DiDbpapp7MTf7Ic3RoYTkVc04Iz5J6JE/edit?usp=sharing) from [The Next Word](https://www.newyorker.com/magazine/2019/10/14/can-a-machine-learn-to-write-for-the-new-yorker)
+   - [Teachable Machine Example](https://editor.p5js.org/codingtrain/sketches/PoZXqbu4v)
+   - [ASMR Boyfriend](https://www.nytimes.com/2019/10/02/style/asmr-boyfriend-sleep-videos.html)
+* DO:
+   - Your final project! You can take something you did earlier this semester and expand it. You can combine it with your pcomp final. You can scratch a new itch. Remember it is essentially a 2 week assignment.
+   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects.
+      - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
+      - If your project can only be demo'd outside of class, please show a short video (~2 minutes) of the experience. 
+   - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
+
+
+
+
