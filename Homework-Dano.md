@@ -4,7 +4,7 @@
 
 
    * Monni Qian -- [ ]()
-   * Leo Ouyang -- [ ]()
+   * Leo Ouyang -- [Rock Paper Scissors!](https://leoouyang.com/itp/icm/week-13-final-project-rock-paper-scissors)
    * Fanyi Pan -- [ ]()
    * Yongkun Li -- [ ]()
    * Kevin Lee -- [ ]()
