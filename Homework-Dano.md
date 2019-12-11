@@ -1,6 +1,6 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
 
-Week 14;  Final
+## Week 14;  Final
 
 
    * Monni Qian -- [ ]()
