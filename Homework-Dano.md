@@ -11,7 +11,7 @@
    * Hanyi Zhang -- [ ]()
    * Fanyi Pan -- [ ]()
    * Ruiqi Wang -- [ ]()
-   * Sherry Liu -- [ ]()
+   * Sherry Liu -- [F ](https://sherryliulxy.wixsite.com/itp2019/week-13-fianl-project)
    * Boo Song -- [ ]()
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
