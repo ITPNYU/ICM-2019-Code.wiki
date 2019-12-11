@@ -3,7 +3,7 @@
 ## Week 14;  Final
 
 
-   * Monni Qian -- [ ]()
+   * Monni Qian -- [Final - Shadow PlayTech](https://xinyueq.wordpress.com/portfolio/icm-final-project-concept/)
    * Leo Ouyang -- [Rock Paper Scissors!](https://leoouyang.com/itp/icm/week-13-final-project-rock-paper-scissors)
    * Fanyi Pan -- [ ]()
    * Yongkun Li -- [ ]()
@@ -625,7 +625,6 @@ For Week 1, please watch the first 2 video tutorials listed on this page under t
 https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md
 
 If you’re really into it, you can check out the additional videos listed below.
-
 
 
 
