@@ -2,20 +2,20 @@
 
 ## Week 14;  Final
 
-
    * Monni Qian -- [Final - Shadow PlayTech](https://xinyueq.wordpress.com/portfolio/icm-final-project-concept/)
    * Leo Ouyang -- [Rock Paper Scissors!](https://leoouyang.com/itp/icm/week-13-final-project-rock-paper-scissors)
-   * Fanyi Pan -- [ ]()
    * Yongkun Li -- [Final](http://www.jonysandyk.com/2019/12/11/icm.html)
    * Kevin Lee -- [Final ](https://www.wawastudio.design/computational-media/2019/12/11/last-week-final)
    * Sohaila Mosbeh -- [Finally Final to finalize w/ Nicole Ginelli](https://www.sohailamosbeh.com/post/finally-final-to-finalize)
+   * Caren Ye -- [Sound visualization ](https://editor.p5js.org/caren.y/sketches/8qBvpmXCn)
    * Hanyi Zhang -- [ ]()
+   * Fanyi Pan -- [ ]()
    * Ruiqi Wang -- [ ]()
    * Sherry Liu -- [ ]()
    * Boo Song -- [ ]()
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
-   * Caren Ye -- [Sound visualization ](https://editor.p5js.org/caren.y/sketches/8qBvpmXCn)
+
 
 
 ## Week 13
