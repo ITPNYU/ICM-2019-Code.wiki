@@ -8,7 +8,7 @@
    * Kevin Lee -- [Final ](https://www.wawastudio.design/computational-media/2019/12/11/last-week-final)
    * Sohaila Mosbeh -- [Finally Final to finalize w/ Nicole Ginelli](https://www.sohailamosbeh.com/post/finally-final-to-finalize)
    * Caren Ye -- [Sound visualization ](https://editor.p5js.org/caren.y/sketches/8qBvpmXCn)
-   * Hanyi Zhang -- [ ]()
+   * Hanyi Zhang -- [week13](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [ ]()
    * Ruiqi Wang -- [ ]()
    * Sherry Liu -- [F ](https://sherryliulxy.wixsite.com/itp2019/week-13-fianl-project)
