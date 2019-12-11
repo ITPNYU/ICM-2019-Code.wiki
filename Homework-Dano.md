@@ -7,7 +7,7 @@
    * Leo Ouyang -- [Rock Paper Scissors!](https://leoouyang.com/itp/icm/week-13-final-project-rock-paper-scissors)
    * Fanyi Pan -- [ ]()
    * Yongkun Li -- [ ]()
-   * Kevin Lee -- [ ]()
+   * Kevin Lee -- [Final ](https://www.wawastudio.design/computational-media/2019/12/11/last-week-final)
    * Sohaila Mosbeh -- [ ]()
    * Hanyi Zhang -- [ ]()
    * Ruiqi Wang -- [ ]()
