@@ -12,7 +12,7 @@
    * Fanyi Pan -- [Future Memory ](https://editor.p5js.org/pan-can-code/sketches/u1ZQ6YtQd)
    * Ruiqi Wang -- [ ]()
    * Sherry Liu -- [F ](https://sherryliulxy.wixsite.com/itp2019/week-13-fianl-project)
-   * Boo Song -- [ ]()
+   * Boo Song -- [clock ](https://editor.p5js.org/boosong/sketches/Ci7x279jH)
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
 
