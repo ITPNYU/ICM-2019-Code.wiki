@@ -8,7 +8,7 @@
    * Fanyi Pan -- [ ]()
    * Yongkun Li -- [Final](http://www.jonysandyk.com/2019/12/11/icm.html)
    * Kevin Lee -- [Final ](https://www.wawastudio.design/computational-media/2019/12/11/last-week-final)
-   * Sohaila Mosbeh -- [Finally Final to finalize  ](https://www.sohailamosbeh.com/post/finally-final-to-finalize)
+   * Sohaila Mosbeh -- [Finally Final to finalize w/ Nicole Ginelli](https://www.sohailamosbeh.com/post/finally-final-to-finalize)
    * Hanyi Zhang -- [ ]()
    * Ruiqi Wang -- [ ]()
    * Sherry Liu -- [ ]()
