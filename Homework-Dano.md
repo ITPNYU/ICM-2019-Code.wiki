@@ -15,7 +15,7 @@
    * Boo Song -- [ ]()
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
-   * Caren Ye -- [ ]()
+   * Caren Ye -- [Sound visualization ](https://editor.p5js.org/caren.y/sketches/8qBvpmXCn)
 
 
 ## Week 13
