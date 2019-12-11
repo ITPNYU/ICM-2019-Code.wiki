@@ -1,5 +1,21 @@
 ## [SECOND HALF SYLLABUS](https://github.com/ITPNYU/ICM-2019-Media)
 
+Week 14;  Final
+
+
+   * Monni Qian -- [ ]()
+   * Leo Ouyang -- [ ]()
+   * Fanyi Pan -- [ ]()
+   * Yongkun Li -- [ ]()
+   * Kevin Lee -- [ ]()
+   * Sohaila Mosbeh -- [ ]()
+   * Hanyi Zhang -- [ ]()
+   * Ruiqi Wang -- [ ]()
+   * Sherry Liu -- [ ]()
+   * Boo Song -- [ ]()
+   * Nicole Ginelli -- [ ]()
+   * Hyunseo Lee --[ ]()
+   * Caren Ye -- [ ]()
 
 
 ## Week 13
