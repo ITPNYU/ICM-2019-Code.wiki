@@ -11,8 +11,8 @@
    * Hanyi Zhang -- [week13](https://www.hanyizhang.com/icm-blog)
    * Fanyi Pan -- [Future Memory ](https://editor.p5js.org/pan-can-code/sketches/u1ZQ6YtQd)
    * Sherry Liu -- [Final ](https://sherryliulxy.wixsite.com/itp2019/week-13-fianl-project)
-   * Ruiqi Wang -- [ ]()
    * Boo Song -- [clock ](https://editor.p5js.org/boosong/sketches/Ci7x279jH)
+   * Ruiqi Wang -- [ ]()
    * Nicole Ginelli -- [ ]()
    * Hyunseo Lee --[ ]()
 
