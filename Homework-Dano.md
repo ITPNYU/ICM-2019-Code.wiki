@@ -13,7 +13,7 @@
    * Sherry Liu -- [Final ](https://sherryliulxy.wixsite.com/itp2019/week-13-fianl-project)
    * Boo Song -- [clock ](https://editor.p5js.org/boosong/sketches/Ci7x279jH)
    * Ruiqi Wang -- [ ]()
-   * Nicole Ginelli -- [Final](https://www.notion.so/nicoleginelli/Class-14-85ff86e091a64ea19480f368642ddfd4)
+   * Nicole Ginelli -- [Final Thoughts](https://www.notion.so/nicoleginelli/Class-14-85ff86e091a64ea19480f368642ddfd4)
    * Hyunseo Lee --[ ]()
 
 
