@@ -14,7 +14,7 @@
    * Boo Song -- [clock ](https://editor.p5js.org/boosong/sketches/Ci7x279jH)
    * Ruiqi Wang -- [Final](https://www.ruiqi.work/itp)
    * Nicole Ginelli -- [Final Thoughts](https://www.notion.so/nicoleginelli/Class-14-85ff86e091a64ea19480f368642ddfd4)
-   * Hyunseo Lee --[ ]()
+   * Hyunseo Lee --[Final ](https://hyunseo100.wordpress.com/2019/12/11/icm-final/)
 
 
 
