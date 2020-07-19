@@ -14,7 +14,7 @@
 
 # Week 1-1: Variables
    * DO:
-      * [Complete this worksheet](https://docs.google.com/document/d/15sW-mupf93Or4FzsVU1F7cp1cCafs91J5VQoTYihbCc/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
+      * [Complete this worksheet](https://docs.google.com/document/d/1qbB-Ai493kMz0Kvf7PHYthlmHWKNKgzog8RS_XkuYDo/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
    * WATCH AND READ
       * Watch [Videos 1.5 - 1.6, 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~45 minutes) 
       * If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
