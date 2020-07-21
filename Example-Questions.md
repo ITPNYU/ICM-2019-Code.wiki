@@ -1,5 +1,8 @@
 Figuring out how to ask questions in a technical class can be a learning process all its own. Here's a breakdown with examples to get the process started. Try to be as specific as you can. 
 
+### I have a problem with my code.
+* In line 87 of my sketch (provide link), why does the rectangle not show up in the center of the canvas even though I am calling rectMode(CENTER) in line 86?
+
 ### I need a break down!
 * What does this error message mean exactly?
 
