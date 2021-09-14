@@ -33,3 +33,5 @@ print("Position: " + x);
 ```javascript
 quad(138, 131, 186, 120, 169, 263, 230, 276);
 ```
+
+### Can I use "reflective" function when I'm drawing a mirror image?
