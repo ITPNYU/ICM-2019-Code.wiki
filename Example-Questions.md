@@ -33,4 +33,4 @@ print("Position: " + x);
 ```javascript
 quad(138, 131, 186, 120, 169, 263, 230, 276);
 ```
-
+Bingrui - Why does the "noStroke" function changes all following codes after?
