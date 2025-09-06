@@ -35,5 +35,5 @@ quad(138, 131, 186, 120, 169, 263, 230, 276);
 ```
 Bingrui - Why does the "noStroke" function changes all following codes after?
 
-Yuechen - How exactly are the "start" and "stop" parameters in the **arc()** function calculated? I don’t really understand how to use them. I’ve just been guessing little by little. :(
+Yuechen - How exactly are the "start" and "stop" arguments in the **arc()** function calculated? I don’t really understand how to use them. I’ve just been guessing little by little. :(
 
